@@ -940,3 +940,21 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
   background-color: var(--accent-color);
   color: #ffffff;
 }
+
+/* Mobile 375px Horizontal Overflow Prevention */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+.category-pills {
+  max-width: 100%;
+  overflow-x: auto;
+}

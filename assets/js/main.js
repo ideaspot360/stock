@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <!-- 인터랙티브 스테이지 & 이미지 컨테이너 -->
       <div class="lightbox-stage">
         <div class="lightbox-pan-container">
-          <img class="lightbox-img" src="" alt="확대된 이미지" draggable="false" />
+          <img class="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="확대된 이미지" draggable="false" />
         </div>
       </div>
 

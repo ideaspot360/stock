@@ -131,7 +131,7 @@
           <button class="panzoom-btn" id="pz-close" title="${i18n.close}" style="margin-left: 6px; font-weight: bold;">✕</button>
         </div>
         <div class="panzoom-viewport" id="pz-viewport">
-          <img class="panzoom-image" id="pz-image" src="" alt="${i18n.defaultAlt}">
+          <img class="panzoom-image" id="pz-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="${i18n.defaultAlt}">
         </div>
         <div class="panzoom-hint">${i18n.hint}</div>
       `;

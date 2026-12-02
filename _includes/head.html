@@ -80,25 +80,64 @@
   <!-- KaTeX Math Rendering Support (Official CDN) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
-    onload="renderMathInElement(document.body, {
-      delimiters: [
-        {left: '$$', right: '$$', display: true},
-        {left: '$', right: '$', display: false}
-      ],
-      throwOnError: false
-    });"></script>
   <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      if (typeof renderMathInElement === 'function') {
-        renderMathInElement(document.body, {
-          delimiters: [
-            {left: '$$', right: '$$', display: true},
-            {left: '$', right: '$', display: false}
-          ],
-          throwOnError: false
-        });
+    function protectCurrencyDollars(root) {
+      if (!root) return;
+      var currencyRegex = /\$(?=\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d{2}(?=[\s,.)\/;:–—-]|$)|\d+(?:\.\d+)?(?:\s*(?:[BMKTbmkt]\b|billion\b|million\b|trillion\b|thousand\b|만|억|조|원|달러)))/g;
+      var skipTags = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, PRE: 1, CODE: 1, NOSCRIPT: 1, OPTION: 1 };
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+      var nodes = [];
+      var node;
+      while ((node = walker.nextNode())) {
+        if (!node.nodeValue || node.nodeValue.indexOf('$') === -1) continue;
+        var p = node.parentNode;
+        if (!p || skipTags[p.nodeName]) continue;
+        if (p.closest && p.closest('.katex, .currency-sign')) continue;
+        nodes.push(node);
       }
-    });
+      for (var i = 0; i < nodes.length; i++) {
+        var textNode = nodes[i];
+        var val = textNode.nodeValue;
+        currencyRegex.lastIndex = 0;
+        if (!currencyRegex.test(val)) continue;
+        currencyRegex.lastIndex = 0;
+        var frag = document.createDocumentFragment();
+        var lastIdx = 0;
+        var m;
+        while ((m = currencyRegex.exec(val)) !== null) {
+          if (m.index > lastIdx) {
+            frag.appendChild(document.createTextNode(val.slice(lastIdx, m.index)));
+          }
+          var span = document.createElement('span');
+          span.className = 'currency-sign';
+          span.textContent = '$';
+          frag.appendChild(span);
+          lastIdx = m.index + 1;
+        }
+        if (lastIdx < val.length) {
+          frag.appendChild(document.createTextNode(val.slice(lastIdx)));
+        }
+        textNode.parentNode.replaceChild(frag, textNode);
+      }
+    }
+
+    function renderAllBlogMath() {
+      if (typeof renderMathInElement !== 'function') return;
+      if (document.body.dataset.katexRendered === '1') return;
+      document.body.dataset.katexRendered = '1';
+      protectCurrencyDollars(document.body);
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: '$$', right: '$$', display: true},
+          {left: '$', right: '$', display: false},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+        ],
+        throwOnError: false
+      });
+    }
+    document.addEventListener("DOMContentLoaded", renderAllBlogMath);
   </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="renderAllBlogMath();"></script>
 </head>

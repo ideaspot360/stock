@@ -39,7 +39,7 @@ header_pages:
 
 # Ads & Analytics (Configurable)
 google_analytics: "G-BDB09QTVXM" # GA4 증시 블로그 전용 측정 ID
-google_adsense_client: "" # e.g. ca-pub-XXXXXXXXXXXXXXXX
+google_adsense_client: "ca-pub-9298402368500516" # Google AdSense Publisher ID
 
 # Plugins
 plugins:

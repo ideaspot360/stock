@@ -70,6 +70,11 @@
   </script>
   {% endif %}
 
+  {% if site.google_adsense_client and site.google_adsense_client != "" %}
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.google_adsense_client }}" crossorigin="anonymous"></script>
+  {% endif %}
+
   <!-- Stylesheet -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
   <link rel="stylesheet" href="{{ '/assets/css/layout-grid.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">

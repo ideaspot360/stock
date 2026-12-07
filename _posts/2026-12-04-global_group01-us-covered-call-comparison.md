@@ -4,7 +4,7 @@ title: "[2026년 12월] 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX 
 date: "2026-12-04 10:12:55 +09:00"
 status: RESERVED
 platform: stock
-category: 커버드콜 분석
+category: 미국 커버드콜
 tags: ["맥락트레이딩", "미국커버드콜", "GPIX", "SPYI", "JEPI", "XYLD", "S&P500", "백테스팅"]
 slug: global_group01-us-covered-call-comparison
 verification_date: "2026-12-02"

@@ -4,7 +4,7 @@ title: "[2026년 12월] 미국 나스닥 100 커버드콜 4대장 실측 비교:
 date: "2026-12-05 17:48:35 +09:00"
 status: RESERVED
 platform: stock
-category: 커버드콜 분석
+category: 미국 커버드콜
 tags: ["맥락트레이딩", "미국커버드콜", "JEPQ", "QQQI", "GPIQ", "QYLD", "나스닥100", "백테스팅"]
 slug: global_group02-us-covered-call-comparison
 verification_date: "2026-12-03"

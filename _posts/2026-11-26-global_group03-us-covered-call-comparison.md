@@ -4,8 +4,8 @@ title: "[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: 
 date: "2026-11-26 08:04:02 +09:00"
 status: RESERVED
 platform: stock
-category: 커버드콜 분석
-categories: ["커버드콜 분석"]
+category: 미국 커버드콜
+categories: ["미국 커버드콜"]
 tags: ["미국커버드콜", "배당성장", "DIVO", "KNG", "BALI", "QDVO", "SCHD", "월배당", "백테스팅"]
 slug: global_group03-us-covered-call-comparison
 author: 맥락트레이딩 리서치팀

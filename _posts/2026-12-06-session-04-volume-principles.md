@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[2026년 12월] [차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법"
+title: "[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법"
 date: "2026-12-06 08:56:31 +09:00"
 status: RESERVED
 platform: stock

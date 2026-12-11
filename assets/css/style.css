@@ -157,10 +157,13 @@ header.site-header {
 nav.site-nav {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 18px;
   flex-wrap: nowrap;
   flex: 1;
-  margin-left: 32px;
+}
+
+nav.site-nav a:first-child {
+  margin-left: auto;
 }
 
 nav.site-nav .theme-toggle {
@@ -888,6 +891,11 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
   nav.site-nav a,
   nav.site-nav .theme-toggle {
     flex-shrink: 0;
+  }
+
+  nav.site-nav a:first-child,
+  nav.site-nav .theme-toggle {
+    margin-left: 0;
   }
 
   .category-grid {

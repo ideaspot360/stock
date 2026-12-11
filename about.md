@@ -6,7 +6,7 @@ permalink: /about.html
 
 <article class="post-content">
   <header style="margin-bottom: 28px;">
-    <h1>맥락트레이딩 (Alpha Context) 소개</h1>
+    <h1>알파인컴 랩 (Alpha Income Lab) 소개</h1>
     <p style="color: var(--accent-color); font-weight: 600; font-size: 1.1rem; margin-top: 8px;">
       "{{ site.slogan }}"
     </p>
@@ -16,14 +16,14 @@ permalink: /about.html
   </header>
 
   <p>
-    <strong>『맥락트레이딩』(영문: Alpha Context, 유튜브 핸들: <a href="{{ site.youtube_channel_url }}" target="_blank" rel="noopener">@Alpha_Context</a>)</strong>은 감정이나 막연한 풍문에 기대지 않고, 철저한 백테스팅 데이터와 실전 분봉 차트 타점을 통해 투자자의 자산을 지키고 증식시키는 퀀트·트레이딩 미디어이자 리서치 랩입니다.
+    <strong>『알파인컴 랩』(영문: Alpha Income Lab)</strong>은 감정이나 막연한 풍문에 기대지 않고, 철저한 백테스팅 데이터와 실전 분봉 차트 타점을 통해 투자자의 자산을 지키고 증식시키는 퀀트·트레이딩 미디어이자 리서치 랩입니다.
   </p>
 
   <hr style="margin: 32px 0; border: none; border-top: 1px solid var(--border-color);">
 
   <h2>🔄 3-Pillar 자산 순환 플라이휠 ("스나이퍼 & 캐시카우" 아키텍처)</h2>
   <p>
-    맥락트레이딩은 단타의 조급증을 월배당 캐시카우로 방어하고, 단타로 창출한 알파 수익을 배당 자산으로 안전하게 락인하는 <strong>3-Pillar 플라이휠 시스템</strong>을 지향합니다.
+    알파인컴 랩은 단타의 조급증을 월배당 캐시카우로 방어하고, 단타로 창출한 알파 수익을 배당 자산으로 안전하게 락인하는 <strong>3-Pillar 플라이휠 시스템</strong>을 지향합니다.
   </p>
 
   <div style="display: flex; flex-direction: column; gap: 16px; margin: 24px 0;">
@@ -66,5 +66,4 @@ permalink: /about.html
 
   <h3>📩 문의 및 피드백</h3>
   <p>블로그 콘텐츠 및 제휴 문의: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  <p>유튜브 채널: <a href="{{ site.youtube_channel_url }}" target="_blank" rel="noopener">유튜브 『맥락트레이딩』 (Alpha Context)</a></p>
 </article>

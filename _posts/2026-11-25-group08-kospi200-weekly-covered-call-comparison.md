@@ -8,7 +8,7 @@ category: 커버드콜 분석
 categories: ["커버드콜 분석"]
 tags: ["커버드콜", "코스피200", "위클리옵션", "타겟커버드콜", "KODEX", "RISE", "SOL", "TIGER", "월배당", "백테스팅"]
 slug: group08-kospi200-weekly-covered-call-comparison
-author: 맥락트레이딩 리서치팀
+author: 알파인컴 랩 리서치팀
 excerpt: 순자산 5조 원을 돌파한 KODEX 200타겟위클리커버드콜의 독주 속에 RISE, SOL, TIGER 등 대형 운용사들이 저보수와 차별화된 목표 분배율을 무기로 참전했습니다. 국내 최대 커버드콜 격전지인 코스피 200 위클리 옵션 4대 ETF의 실측 성과와 역복리 드래그 현상을 객관적 데이터로 정밀 비교 해설합니다.
 verification_date: "2026-11-24"
 sources:

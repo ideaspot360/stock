@@ -4,7 +4,7 @@ title: "『맥락트레이딩』 공식 출범: 3-Pillar 플라이휠로 여는 
 date: 2026-11-12 09:00:00 +0900
 category: "공지사항"
 tags: [맥락트레이딩, AlphaContext, 3Pillar플라이휠, 차트이론, 기술적분석, 커버드콜, 백테스팅]
-author: "맥락트레이딩 리서치팀"
+author: "알파인컴 랩 리서치팀"
 excerpt: "유튜브 쇼츠의 초단기 시황 한계를 넘어, 정통 기술적 분석·차트이론과 월배당 커버드콜 ETF 실측 백테스팅을 아우르는 3-Pillar 자산 순환 플라이휠 공식 출범을 선언합니다."
 verification_date: "2026-11-23"
 sources:

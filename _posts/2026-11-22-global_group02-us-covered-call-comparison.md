@@ -8,7 +8,7 @@ category: 미국 커버드콜
 categories: ["미국 커버드콜"]
 tags: ["미국커버드콜", "나스닥100", "JEPQ", "QQQI", "GPIQ", "QYLD", "QQQ", "월배당", "백테스팅"]
 slug: global_group02-us-covered-call-comparison
-author: "맥락트레이딩 리서치팀"
+author: "알파인컴 랩 리서치팀"
 excerpt: "미국 나스닥 100 대표 커버드콜 ETF 4종(JEPQ, QQQI, GPIQ, QYLD)과 본주(QQQ)의 1년 실측 백테스팅 비교 분석. 단순 보유 vs 분배금 재투자 복리 성과, 역복리 드래그 현상 및 해외 직투 절세 가이드."
 verification_date: "2026-11-24"
 sources:

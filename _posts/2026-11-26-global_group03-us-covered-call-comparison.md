@@ -8,7 +8,7 @@ category: 미국 커버드콜
 categories: ["미국 커버드콜"]
 tags: ["미국커버드콜", "배당성장", "DIVO", "KNG", "BALI", "QDVO", "SCHD", "월배당", "백테스팅"]
 slug: global_group03-us-covered-call-comparison
-author: 맥락트레이딩 리서치팀
+author: 알파인컴 랩 리서치팀
 excerpt: 미국 증시를 대표하는 4대 배당성장 커버드콜 ETF(DIVO, KNG, BALI, QDVO)의 1년 실측 성과를 SCHD 및 SPY와 1:1 대조 분석합니다. 단순 보유와 재투자 복리 성과의 역복리 드래그 현상 및 세제/환율 핵심 가이드를 심층 제공합니다.
 verification_date: "2026-11-24"
 sources:

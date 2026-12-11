@@ -8,7 +8,7 @@ category: 커버드콜 분석
 categories: ["커버드콜 분석"]
 tags: ["커버드콜", "미국30년국채", "TLT", "TIGER", "KODEX", "SOL", "RISE", "월배당", "백테스팅"]
 slug: group07-tlt-covered-call-comparison
-author: "맥락트레이딩 리서치팀"
+author: "알파인컴 랩 리서치팀"
 excerpt: "국내 상장 미국 30년 국채 월배당 커버드콜 4종의 1년 실측 토탈리턴, 단순 보유(현금 수령) vs 분배금 전액 재투자 복리 성과, 환헤지형(H) vs 환노출형 실측 격차 및 본주(453850)와의 1:1 비교를 총결산합니다."
 verification_date: "2026-11-24"
 sources:

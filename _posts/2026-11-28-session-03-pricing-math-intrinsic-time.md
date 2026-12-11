@@ -8,7 +8,7 @@ category: 커버드콜 이론
 categories: ["커버드콜 이론"]
 tags: ["커버드콜이론", "옵션가격결정", "내재가치", "시간가치", "머니니스", "ITM", "ATM", "OTM", "세타소멸", "월배당", "파생생태계"]
 slug: session-03-pricing-math-intrinsic-time
-author: 맥락트레이딩 리서치팀
+author: 알파인컴 랩 리서치팀
 excerpt: 옵션 프리미엄의 금융공학적 2단 구조인 내재가치(Intrinsic Value)와 시간가치(Time Value)를 정밀 분해합니다. 내가격(ITM), 등가격(ATM), 외가격(OTM) 3대 머니니스 상태에 따른 시간가치 극대화 메커니즘과 만기 0원 수렴의 법칙, 그리고 커버드콜이 이 시간가치를 월배당 인컴으로 체계적으로 수확하는 구조적 원천을 해부합니다.
 verification_date: "2026-11-24"
 sources:

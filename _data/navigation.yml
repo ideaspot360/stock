@@ -27,11 +27,6 @@ main_menu:
         slug: "chart-theory"
         url: "/category/chart-theory/"
         badge: "교과서"
-  - id: official_channel
-    title: "유튜브 『맥락트레이딩』"
-    icon: "▶️"
-    url: "https://www.youtube.com/@Alpha_Context"
-    external: true
 
 special_tracks:
   - title: "🏆 월간 11회 라운드업 전편"

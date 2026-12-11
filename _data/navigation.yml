@@ -27,13 +27,3 @@ main_menu:
         slug: "chart-theory"
         url: "/category/chart-theory/"
         badge: "교과서"
-
-special_tracks:
-  - title: "🏆 월간 11회 라운드업 전편"
-    query: "라운드업"
-  - title: "📊 분기 배당재투자 TR 실측"
-    query: "재투자"
-  - title: "📐 10선 눌림목 & 분봉 단타"
-    query: "10선"
-  - title: "🔬 원금 잠식(NAV Decay) 해부"
-    query: "원금"

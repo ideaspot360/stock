@@ -49,19 +49,5 @@
       {% endfor %}
     </nav>
 
-    <!-- 스페셜 기획전 트랙 (SERIES & TRACKS) -->
-    {% if site.data.navigation.special_tracks %}
-    <div class="sidebar-nav-header" style="margin-top: 10px;">
-      <span class="nav-title">🔥 SERIES &amp; TRACKS (기획전)</span>
-    </div>
-    <div class="special-tracks-list">
-      {% for track in site.data.navigation.special_tracks %}
-        <a href="{{ '/' | relative_url }}#search={{ track.query | url_encode }}" class="track-item" data-track="{{ track.query }}">
-          <span class="track-title">{{ track.title }}</span>
-        </a>
-      {% endfor %}
-    </div>
-    {% endif %}
-
   </div>
 </aside>

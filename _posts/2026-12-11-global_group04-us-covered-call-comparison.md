@@ -11,6 +11,8 @@ fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — QDTE, XDTE, Q
 verification_date: "2026-12-10"
 ---
 
+> <strong>[비교 기준 안내 · 이중 본주 매칭(2:2)]</strong> 본 분석은 초단기 0DTE 옵션 ETF 4종을 비교하며, 기초지수가 2개 그룹으로 나뉩니다. <strong>QDTE·QQQY는 나스닥 100(QQQ)</strong>, <strong>XDTE·WDTE는 S&amp;P 500(SPY)</strong>을 추종하므로, 각각 대응되는 본주(<code>QQQ</code> 및 <code>SPY</code>)와 짝지어 성과를 해석하시기 바랍니다.
+
 미국 옵션 시장의 패러다임을 바꾼 **당일 만기(0DTE: Zero Days to Expiration)** 초단기 옵션을 활용해 매주(연 52회) 분배금을 지급하는 **미국 0DTE 초고배당 커버드콜** 4대장(**QDTE**, **XDTE**, **QQQY**, **WDTE**)의 최근 1년(`2025-12-10 ~ 2026-12-09`, 251거래일) 실측 성과를 비교 분석합니다.
 
 비교 대상 4종목은 모두 연 `24% ~ 33%`대에 달하는 높은 주배당을 지급하지만, **기초지수(나스닥 100 vs S&P 500)**와 **옵션 매도 엔진(Roundhill의 합성 롱 + 데일리 OTM 콜옵션 매도 vs Defiance의 기초지수 롱 포지션 + 데일리 크레딧 콜 스프레드 매도)**이 서로 다릅니다. 본 분석에서는 기초지수 왜곡을 배제하기 위해 나스닥 100 본주 **QQQ**(`QDTE`·`QQQY` 대응)와 S&P 500 본주 **SPY**(`XDTE`·`WDTE` 대응)를 모두 포함하여 단순 보유(Hold) 및 분배금 전액 재투자(Reinvest TR) 두 시나리오를 1:1 공정 대조했습니다.

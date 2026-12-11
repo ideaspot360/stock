@@ -1,14 +1,14 @@
-# 맥락트레이딩 (Alpha Context) & IdeaSpot360 Stock
+# 알파인컴 랩 (Alpha Income Lab) & IdeaSpot360 Stock
 
 > **"시황으로 맥락을 읽고, 차트로 타점을 잡으며, 백테스팅으로 계좌를 지킨다."**  
 > *(부제: "감정이 아닌 데이터로 매매하고, 단타의 알파를 월배당 캐시카우로 잠근다.")*
 
-유튜브 공식 채널 **『맥락트레이딩』(Alpha Context, `@Alpha_Context`)** 연계 공식 기술·리서치 블로그입니다.  
+유튜브 공식 채널 **『알파인컴 랩』(Alpha Income Lab)** 연계 공식 기술·리서치 블로그입니다.  
 투자자를 위한 정통 기술적 분석 및 차트이론 강의 노트와 월배당 커버드콜 ETF vs 본주 실측 성과 백테스팅 리포트를 공유합니다.
 
-- **공식 유튜브 채널**: 『맥락트레이딩』 (영문: `Alpha Context`, [`@Alpha_Context`](https://www.youtube.com/@Alpha_Context))
+- **공식 유튜브 채널**: 『알파인컴 랩』 (영문: `Alpha Income Lab`)
 - **공식 블로그 도메인**: [https://stock.ideaspot360.com](https://stock.ideaspot360.com)
-- **리서치 팀**: 맥락트레이딩 리서치팀 (`everhashk@gmail.com`)
+- **리서치 팀**: 알파인컴 랩 리서치팀 (`everhashk@gmail.com`)
 - **배포 환경**: GitHub Pages (Jekyll 기반)
 - **자동 빌드 스케줄러**: GitHub Actions 안티봇 랜덤 지터(Anti-Bot Jitter) 스케줄러 적용
 

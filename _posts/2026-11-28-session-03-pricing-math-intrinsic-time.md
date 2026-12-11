@@ -29,7 +29,7 @@ fact_check_sources:
 
 <div class="video-embed-banner" style="background: rgba(16, 185, 129, 0.1); border-left: 4px solid #10b981; padding: 16px; border-radius: 8px; margin-bottom: 24px;">
   <p style="margin: 0; font-weight: 600; color: #10b981;">📺 유튜브 심층 롱폼 영상으로 시청하기</p>
-  <a href="https://www.youtube.com/@Alpha_Context" target="_blank" style="font-size: 1.05rem; font-weight: 700; color: #f8fafc; text-decoration: none;">
+  <a href="https://www.youtube.com/Alpha Income Lab" target="_blank" style="font-size: 1.05rem; font-weight: 700; color: #f8fafc; text-decoration: none;">
     ▶ [03회차] 옵션 가격의 비밀: 내재가치와 시간가치 분해 (14분 풀영상) ➔
   </a>
 </div>
@@ -254,11 +254,11 @@ $$\Theta_{\text{call}} = -\frac{S \cdot \phi(d_1) \cdot \sigma}{2\sqrt{T}} - r K
 
 ## 5. 3-Pillar 자산 순환 플라이휠: 시간가치를 내 편으로 만드는 트레이딩 규율
 
-맥락트레이딩 생태계에서 옵션 가격의 수학적 분해는 단순한 이론 시험 공부가 아닙니다. 데이트레이더가 시장에서 계좌를 깡통으로 만들지 않고 거대한 자산가로 성장하기 위해 반드시 실천해야 하는 **'3-Pillar 자산 순환 플라이휠'**의 핵심 작동 원리입니다.
+알파인컴 랩 생태계에서 옵션 가격의 수학적 분해는 단순한 이론 시험 공부가 아닙니다. 데이트레이더가 시장에서 계좌를 깡통으로 만들지 않고 거대한 자산가로 성장하기 위해 반드시 실천해야 하는 **'3-Pillar 자산 순환 플라이휠'**의 핵심 작동 원리입니다.
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
-│              맥락트레이딩 3-Pillar 자산 순환 플라이휠 연계               │
+│              알파인컴 랩 3-Pillar 자산 순환 플라이휠 연계               │
 ├────────────────────────────────────────────────────────────────────────┤
 │ [Pillar 1: 나침반 (Compass)]                                           │
 │ 평일 07:00 / 15:40 데일리 1분 시황 쇼츠                                 │
@@ -294,7 +294,7 @@ Pillar 2 단타 트레이딩을 통해 벌어들인 피 같은 알파 수익은 
 
 금고로 들어간 자금은 차세대 커버드콜 ETF에 장기 투자되어, 매달 만기일에 전 세계 옵션 매수자들이 흘리는 시간가치 증발분을 따박따박 배당 현금으로 거두어들입니다. 
 
-시간이 흐를수록 내 계좌의 돈이 녹아내리는 매수자의 공포에서 벗어나, **"시간이 흐를수록 내 계좌로 현금이 쌓이는 옵션 매도자의 시간 중력"**을 소유하는 것. 이것이 바로 생활비 조급증을 원천 제거하고 트레이더로서의 완전한 경제적 자유를 완성하는 맥락트레이딩의 수학적 해법입니다.
+시간이 흐를수록 내 계좌의 돈이 녹아내리는 매수자의 공포에서 벗어나, **"시간이 흐를수록 내 계좌로 현금이 쌓이는 옵션 매도자의 시간 중력"**을 소유하는 것. 이것이 바로 생활비 조급증을 원천 제거하고 트레이더로서의 완전한 경제적 자유를 완성하는 알파인컴 랩의 수학적 해법입니다.
 
 ---
 
@@ -312,12 +312,12 @@ Pillar 2 단타 트레이딩을 통해 벌어들인 피 같은 알파 수익은 
 ---
 
 <div class="flywheel-cta-dock" style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.1); padding: 24px; border-radius: 12px; margin-top: 40px; text-align: center;">
-  <h3 style="color: #38bdf8; margin-top: 0;">🧭 맥락트레이딩 3-Pillar 플라이휠 안내</h3>
+  <h3 style="color: #38bdf8; margin-top: 0;">🧭 알파인컴 랩 3-Pillar 플라이휠 안내</h3>
   <p style="color: #94a3b8; font-size: 0.95rem;">
     시간가치의 마법을 활용하고, 단타의 알파를 월배당 커버드콜 금고로 안전하게 락인하세요.<br>
     매일 아침 07:00 / 15:40 정시 발행되는 <b>1분 증시 시황 쇼츠</b>와 <b>토요일 정규 백테스팅</b>을 함께 구독하세요.
   </p>
-  <a href="https://www.youtube.com/@Alpha_Context?sub_confirmation=1" target="_blank" class="cta-button" style="display: inline-block; background: #10b981; color: #0b0f19; font-weight: 700; padding: 10px 24px; border-radius: 6px; text-decoration: none;">
+  <a href="https://www.youtube.com/Alpha Income Lab?sub_confirmation=1" target="_blank" class="cta-button" style="display: inline-block; background: #10b981; color: #0b0f19; font-weight: 700; padding: 10px 24px; border-radius: 6px; text-decoration: none;">
     유튜브 채널 무료 구독하기 ➔
   </a>
 </div>
@@ -325,18 +325,4 @@ Pillar 2 단타 트레이딩을 통해 벌어들인 피 같은 알파 수익은 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>
   <em>본 콘텐츠는 금융공학, 시장 구조, ETF 및 파생상품에 대한 객관적 연구와 정보 제공을 목적으로 작성된 교육·분석 자료이며, 자본시장과 금융투자업에 관한 법률상 특정 금융투자상품의 매수·매도를 권유하거나 개별 자문을 제공하는 행위가 아닙니다. 본문에 수록된 시세, 분배금, 수익률, 총보수 및 백테스팅 지표는 작성 시점의 공개 시장 데이터와 공시 자료를 바탕으로 산출되었으나, 외부 데이터 제공처의 집계 시차, 배당락·수정주가 반영 방식, 세율·거래비용 가정 및 산출 기준의 차이 등으로 인해 실제 수치와 일부 상이하거나 예기치 않은 오차가 포함될 수 있습니다. 중요한 의사결정에 앞서서는 한국거래소(KRX), 금융감독원 전자공시시스템(DART) 및 각 자산운용사의 공식 공시·투자설명서를 통해 최신 원천 수치를 직접 확인하시기 바랍니다. 시장 변동성에 따라 원금의 일부 또는 전액 손실이 발생할 수 있으며, 과거의 성과나 백테스팅 결과가 미래의 수익을 보장하지 않습니다. 모든 의사결정과 그에 따른 결과 및 법적 책임은 독자 본인에게 귀속됩니다.</em>
-</div>
-
-<div class="post-tags">
-  <span class="tag-item">커버드콜이론</span>
-  <span class="tag-item">옵션가격결정</span>
-  <span class="tag-item">내재가치</span>
-  <span class="tag-item">시간가치</span>
-  <span class="tag-item">머니니스</span>
-  <span class="tag-item">ITM</span>
-  <span class="tag-item">ATM</span>
-  <span class="tag-item">OTM</span>
-  <span class="tag-item">세타소멸</span>
-  <span class="tag-item">월배당</span>
-  <span class="tag-item">파생생태계</span>
 </div>

@@ -4,7 +4,7 @@ title: '[2026년 11월] S&P 500 커버드콜 4대장 실측 맞대결: JEPI vs S
 date: 2026-11-19 09:00:00 +0900
 category: '미국 커버드콜'
 categories: ['미국 커버드콜']
-tags: [미국커버드콜, JEPI, SPYI, GPIX, XYLD, SPY, S&P500, 월배당, 백테스팅, 서학개미, 환율영향, ISA절세, 맥락트레이딩]
+tags: [미국커버드콜, JEPI, SPYI, GPIX, XYLD, SPY, S&P500, 월배당, 백테스팅, 서학개미, 환율영향, ISA절세, 알파인컴 랩]
 author: '알파인컴 랩 리서치팀'
 excerpt: '미국 월스트리트 대표 S&P 500 커버드콜 ETF 4종의 1년 실측 백테스팅 데이터 분석. 단순 보유 vs 배당 재투자 복리 성과, 원화 환율 변동 영향, 그리고 해외 직투 양도세(22%) vs 국내 절세계좌(ISA/연금저축) 1:1 세무 비교 총결산.'
 verification_date: "2026-11-23"
@@ -206,5 +206,3 @@ JEPI는 단순한 S&P 500 커버드콜이 아닙니다. 기초자산이 약 100~
   <strong>법적 고지 및 데이터 이용 안내</strong><br>
   <em>본 콘텐츠는 금융공학, 시장 구조, ETF 및 파생상품에 대한 객관적 연구와 정보 제공을 목적으로 작성된 교육·분석 자료이며, 자본시장과 금융투자업에 관한 법률상 특정 금융투자상품의 매수·매도를 권유하거나 개별 자문을 제공하는 행위가 아닙니다. 본문에 수록된 시세, 분배금, 수익률, 총보수 및 백테스팅 지표는 작성 시점의 공개 시장 데이터와 공시 자료를 바탕으로 산출되었으나, 외부 데이터 제공처의 집계 시차, 배당락·수정주가 반영 방식, 세율·거래비용 가정 및 산출 기준의 차이 등으로 인해 실제 수치와 일부 상이하거나 예기치 않은 오차가 포함될 수 있습니다. 중요한 의사결정에 앞서서는 한국거래소(KRX), 금융감독원 전자공시시스템(DART) 및 각 자산운용사의 공식 공시·투자설명서를 통해 최신 원천 수치를 직접 확인하시기 바랍니다. 시장 변동성에 따라 원금의 일부 또는 전액 손실이 발생할 수 있으며, 과거의 성과나 백테스팅 결과가 미래의 수익을 보장하지 않습니다. 모든 의사결정과 그에 따른 결과 및 법적 책임은 독자 본인에게 귀속됩니다.</em>
 </div>
-
-<div class="post-tags"><span class="tag-item">#미국커버드콜</span> <span class="tag-item">#JEPI</span> <span class="tag-item">#SPYI</span> <span class="tag-item">#GPIX</span> <span class="tag-item">#XYLD</span> <span class="tag-item">#SPY</span> <span class="tag-item">#월배당ETF</span> <span class="tag-item">#백테스팅</span> <span class="tag-item">#서학개미</span> <span class="tag-item">#원화환율영향</span> <span class="tag-item">#해외직투세금</span> <span class="tag-item">#ISA절세계좌</span> <span class="tag-item">#맥락트레이딩</span></div>

@@ -5,7 +5,7 @@ date: "2026-12-10 16:55:52 +09:00"
 status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
-tags: ["맥락트레이딩", "미국 커버드콜", "KNG", "BALI", "DIVO", "QDVO", "SPY", "토탈리턴"]
+tags: ["알파인컴 랩", "미국 커버드콜", "KNG", "BALI", "DIVO", "QDVO", "SPY", "토탈리턴"]
 slug: global_group03-us-covered-call-comparison
 verification_date: "2026-12-07"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공식 투자설명서 (sec.gov)", "First Trust · BlackRock iShares · Amplify ETFs 공식 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-05 ~ 2026-12-04)"]

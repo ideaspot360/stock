@@ -5,10 +5,10 @@ date: "2026-12-06 08:56:31 +09:00"
 status: RESERVED
 platform: stock
 category: 차트이론
-tags: ["맥락트레이딩", "차트이론", "거래량", "거래대금", "OBV", "다이버전스", "가짜돌파"]
+tags: ["알파인컴 랩", "차트이론", "거래량", "거래대금", "OBV", "다이버전스", "가짜돌파"]
 slug: session-04-volume-principles
 verification_date: "2026-12-03"
-sources: ["한국거래소(KRX) 정보데이터시스템 월별 일평균 거래대금 통계 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "조셉 그랜빌(Joseph E. Granville), OBV(On-Balance Volume) 산출 규격", "맥락트레이딩 실전 차트 아카데미 마스터 커리큘럼 (Session 04)"]
+sources: ["한국거래소(KRX) 정보데이터시스템 월별 일평균 거래대금 통계 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "조셉 그랜빌(Joseph E. Granville), OBV(On-Balance Volume) 산출 규격", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 04)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 거래대금 및 거래량 통계)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 유동성 및 공시 기준)"]
 ---
 

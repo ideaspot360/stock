@@ -157,8 +157,14 @@ header.site-header {
 nav.site-nav {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
   flex-wrap: nowrap;
+  flex: 1;
+  margin-left: 32px;
+}
+
+nav.site-nav .theme-toggle {
+  margin-left: auto;
 }
 
 nav.site-nav a {

@@ -18,8 +18,8 @@
   --pre-text: #f8fafc;
   --accent-color: #3b82f6;
   --accent-light: #eff6ff;
-  --callout-bg: #f8fafc;
-  --callout-border: #3b82f6;
+  --callout-bg: #f0f9ff;
+  --callout-border: #bae6fd;
   --tag-bg: #e0e7ff;
   --tag-text: #3730a3;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
@@ -40,8 +40,8 @@
   --pre-text: #e6edf3;
   --accent-color: #58a6ff;
   --accent-light: #0d1d30;
-  --callout-bg: #161b22;
-  --callout-border: #58a6ff;
+  --callout-bg: #0c2338;
+  --callout-border: #0369a1;
   --tag-bg: #1f293d;
   --tag-text: #79c0ff;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
@@ -762,6 +762,7 @@ pre code {
 
 /* Callouts / Alerts & Blockquote */
 blockquote {
+  border: 1px solid var(--callout-border);
   border-left: 4px solid var(--accent-color);
   background-color: var(--callout-bg);
   padding: 16px 20px;

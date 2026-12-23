@@ -205,8 +205,8 @@ description: "장중 HTS나 MTS 화면에서 붉은색 장대양봉이 수직으
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
-- [[차트이론] 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/02/session-03-moving-averages-trend.html)
+- [차트이론 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
+- [차트이론 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/02/session-03-moving-averages-trend.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

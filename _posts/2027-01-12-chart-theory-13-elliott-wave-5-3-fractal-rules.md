@@ -107,8 +107,8 @@ image: "/assets/img/posts/chart_theory_13_elliott_anatomy.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 다우이론(Dow Theory)과 와이코프(Wyckoff) 사이클의 해부: 지수 상호 확인과 매집·분산 거래량 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/10/chart-theory-12-dow-theory-wyckoff-cycle.html)
-- [[차트이론] 평균진폭(ATR)과 샹들리에 엑시트(3×ATR)의 해부: 갭 리스크 포착과 변동성 기반 포지션 사이징 실측](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/14/chart-theory-14-atr-chandelier-exit-position-sizing.html)
+- [차트이론 다우이론(Dow Theory)과 와이코프(Wyckoff) 사이클의 해부: 지수 상호 확인과 매집·분산 거래량 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/10/chart-theory-12-dow-theory-wyckoff-cycle.html)
+- [차트이론 평균진폭(ATR)과 샹들리에 엑시트(3×ATR)의 해부: 갭 리스크 포착과 변동성 기반 포지션 사이징 실측](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/14/chart-theory-14-atr-chandelier-exit-position-sizing.html)
 
 
 <div class="post-disclaimer">

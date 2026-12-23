@@ -70,8 +70,8 @@ image: "/assets/img/posts/chart_theory_12_dow_wyckoff_cycle.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 피보나치 되돌림(0.382·0.5·0.618)과 확장의 해부: 황금비 수학과 추세 눌림목 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/08/chart-theory-11-fibonacci-retracement-extension.html)
-- [[차트이론] 엘리엇 파동이론(Elliott Wave) 5-3 프랙탈 구조와 절대 불가침 3원칙: 코스피·삼성전자 1년 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/12/chart-theory-13-elliott-wave-5-3-fractal-rules.html)
+- [차트이론 피보나치 되돌림(0.382·0.5·0.618)과 확장의 해부: 황금비 수학과 추세 눌림목 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/08/chart-theory-11-fibonacci-retracement-extension.html)
+- [차트이론 엘리엇 파동이론(Elliott Wave) 5-3 프랙탈 구조와 절대 불가침 3원칙: 코스피·삼성전자 1년 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/12/chart-theory-13-elliott-wave-5-3-fractal-rules.html)
 
 
 <div class="post-disclaimer">

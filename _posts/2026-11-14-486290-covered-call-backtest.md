@@ -95,8 +95,8 @@ TIGER 미국나스닥100타겟데일리커버드콜은 나스닥 100의 높은 �
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 실측] TIGER 미국S&P500타겟데일리커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/482730-covered-call-backtest.html)
-- [[커버드콜 실측] KODEX 미국나스닥100데일리커버드콜OTM vs TIGER 미국나스닥100 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/494300-covered-call-backtest.html)
+- [커버드콜 실측 TIGER 미국S&P500타겟데일리커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/482730-covered-call-backtest.html)
+- [커버드콜 실측 KODEX 미국나스닥100데일리커버드콜OTM vs TIGER 미국나스닥100 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/494300-covered-call-backtest.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

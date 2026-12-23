@@ -76,8 +76,8 @@ description: "개별 종목 중 가장 높은 변동성을 보이는 테슬라(T
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/11/group04-ai-tech-covered-call-comparison.html)
-- [[2026년 12월] 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/13/group06-pltr-nvda-covered-call-comparison.html)
+- [2026년 12월 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/11/group04-ai-tech-covered-call-comparison.html)
+- [2026년 12월 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/13/group06-pltr-nvda-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

@@ -95,8 +95,8 @@ $$\text{DX} = 100 \times \frac{\left|+\text{DI}_{14} - (-\text{DI}_{14})\right|}
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 평균진폭(ATR)과 샹들리에 엑시트(3×ATR)의 해부: 갭 리스크 포착과 변동성 기반 포지션 사이징 실측](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/14/chart-theory-14-atr-chandelier-exit-position-sizing.html)
-- [[차트이론] OBV와 MFI(자금흐름지수)의 해부: 거래량 가중 수급 확인과 가격-거래량 괴리 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/18/chart-theory-16-obv-mfi-volume-money-flow-divergence.html)
+- [차트이론 평균진폭(ATR)과 샹들리에 엑시트(3×ATR)의 해부: 갭 리스크 포착과 변동성 기반 포지션 사이징 실측](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/14/chart-theory-14-atr-chandelier-exit-position-sizing.html)
+- [차트이론 OBV와 MFI(자금흐름지수)의 해부: 거래량 가중 수급 확인과 가격-거래량 괴리 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/18/chart-theory-16-obv-mfi-volume-money-flow-divergence.html)
 
 
 ## 참고 출처

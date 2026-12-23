@@ -94,8 +94,8 @@ $$D > P(K, T) + K\left(1 - e^{-rT}\right)$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 15] 만기 구조의 수학: 먼슬리(30DTE)·위클리(7DTE)·초단기(1DTE) 옵션의 세타 수확과 감마 리스크 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/15/covered-call-theory-15-dte-theta-gamma-expiration-math.html)
-- [[커버드콜 이론] 상방 캡과 경로 의존성의 수학: 횡보장·V자 반등장·실측 SPY·QQQ 롤오버 분석](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/19/covered-call-theory-17-path-dependency-whipsaw-math.html)
+- [커버드콜 이론 15 만기 구조의 수학: 먼슬리(30DTE)·위클리(7DTE)·초단기(1DTE) 옵션의 세타 수확과 감마 리스크 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/15/covered-call-theory-15-dte-theta-gamma-expiration-math.html)
+- [커버드콜 이론 상방 캡과 경로 의존성의 수학: 횡보장·V자 반등장·실측 SPY·QQQ 롤오버 분석](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/19/covered-call-theory-17-path-dependency-whipsaw-math.html)
 
 
 ## 참고 출처

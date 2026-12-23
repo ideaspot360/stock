@@ -95,8 +95,8 @@ image: "/assets/img/posts/group11_sector_niche_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 국내 배당·밸류업 커버드콜 4종 비교: TIGER 배당액티브 vs KODEX 금융TOP10 vs RISE 밸류업 vs PLUS 고배당](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/21/group10-dividend-valueup-covered-call-comparison.html)
-- [[2026년 12월 총정리 결산] 국내 커버드콜 11개 그룹 41종 실측 완결판: 코스피200·배당·미국지수·채권혼합까지](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/25/domestic_monthly_summary-202612-covered-call-roundup.html)
+- [2026년 12월 국내 배당·밸류업 커버드콜 4종 비교: TIGER 배당액티브 vs KODEX 금융TOP10 vs RISE 밸류업 vs PLUS 고배당](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/21/group10-dividend-valueup-covered-call-comparison.html)
+- [2026년 12월 총정리 결산 국내 커버드콜 11개 그룹 41종 실측 완결판: 코스피200·배당·미국지수·채권혼합까지](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/25/domestic_monthly_summary-202612-covered-call-roundup.html)
 
 
 <div class="post-disclaimer">

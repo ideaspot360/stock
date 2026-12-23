@@ -84,8 +84,8 @@ description: "미국 옵션 시장의 패러다임을 바꾼 당일 만기(0DTE:
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 배당성장 커버드콜 4대장 실측 비교: KNG vs BALI vs DIVO vs QDVO — 배당귀족 vs 전술적 개별주 옵션](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/10/global_group03-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
+- [2026년 12월 미국 배당성장 커버드콜 4대장 실측 비교: KNG vs BALI vs DIVO vs QDVO — 배당귀족 vs 전술적 개별주 옵션](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/10/global_group03-us-covered-call-comparison.html)
+- [2026년 12월 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

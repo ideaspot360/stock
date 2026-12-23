@@ -84,8 +84,8 @@ $$\Theta_{\text{call}} = -\frac{S \phi(d_1)\sigma}{2\sqrt{T}} - r K e^{-rT} N(d_
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 11] 콜옵션 매도 비중(20%·50%·100%)과 행사가(ATM·OTM) 설계에 따른 업사이드·프리미엄 트레이드오프](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/07/covered-call-theory-11-overwrite-ratio-strike-design.html)
-- [[커버드콜 이론 13] 커버드콜 vs 현금확보 풋매도의 수학적 등가성과 은퇴 인출(SORR) 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/11/covered-call-theory-13-cash-secured-put-equivalence-sorr.html)
+- [커버드콜 이론 11 콜옵션 매도 비중(20%·50%·100%)과 행사가(ATM·OTM) 설계에 따른 업사이드·프리미엄 트레이드오프](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/07/covered-call-theory-11-overwrite-ratio-strike-design.html)
+- [커버드콜 이론 13 커버드콜 vs 현금확보 풋매도의 수학적 등가성과 은퇴 인출(SORR) 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/11/covered-call-theory-13-cash-secured-put-equivalence-sorr.html)
 
 
 <div class="post-disclaimer">

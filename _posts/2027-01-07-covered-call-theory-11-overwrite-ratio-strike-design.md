@@ -88,8 +88,8 @@ $$R_{\text{CC}}(R_S) = R_S + w \cdot \left( P_K - \max(R_S - k, \, 0) \right)$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 10] 합성 커버드콜(Synthetic)의 해부: 현물 보유 vs 풋-콜 패리티 합성 포지션과 포트폴리오 비중 설계](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/05/covered-call-theory-10-synthetic-parity-portfolio-allocation.html)
-- [[커버드콜 이론 12] 커버드콜 롤오버(Rollover)와 만기 관리(Rolling Up & Out)의 수학: 델타 방어와 시간가치 재수확 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/09/covered-call-theory-12-rollover-rolling-up-and-out.html)
+- [커버드콜 이론 10 합성 커버드콜(Synthetic)의 해부: 현물 보유 vs 풋-콜 패리티 합성 포지션과 포트폴리오 비중 설계](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/05/covered-call-theory-10-synthetic-parity-portfolio-allocation.html)
+- [커버드콜 이론 12 커버드콜 롤오버(Rollover)와 만기 관리(Rolling Up & Out)의 수학: 델타 방어와 시간가치 재수확 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/09/covered-call-theory-12-rollover-rolling-up-and-out.html)
 
 
 <div class="post-disclaimer">

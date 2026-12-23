@@ -84,8 +84,8 @@ $$C - P = S - K e^{-rT}$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 09] 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
-- [[커버드콜 이론 11] 콜옵션 매도 비중(20%·50%·100%)과 행사가(ATM·OTM) 설계에 따른 업사이드·프리미엄 트레이드오프](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/07/covered-call-theory-11-overwrite-ratio-strike-design.html)
+- [커버드콜 이론 09 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
+- [커버드콜 이론 11 콜옵션 매도 비중(20%·50%·100%)과 행사가(ATM·OTM) 설계에 따른 업사이드·프리미엄 트레이드오프](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/07/covered-call-theory-11-overwrite-ratio-strike-design.html)
 
 
 <div class="post-disclaimer">

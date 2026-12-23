@@ -98,8 +98,8 @@ image: "/assets/img/posts/group10_dividend_valueup_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 코스피 200 액티브 커버드콜 4종 비교: KODEX·TIGER·PLUS·SOL 0.5% 보수 실측 성적표](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/19/group09-kospi200-active-covered-call-comparison.html)
-- [[2026년 12월] 반도체·국제금·코스닥 커버드콜 4종 비교: TIGER vs KODEX vs SOL vs KIWOOM 실측](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/23/group11-semiconductor-gold-kosdaq-covered-call-comparison.html)
+- [2026년 12월 코스피 200 액티브 커버드콜 4종 비교: KODEX·TIGER·PLUS·SOL 0.5% 보수 실측 성적표](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/19/group09-kospi200-active-covered-call-comparison.html)
+- [2026년 12월 반도체·국제금·코스닥 커버드콜 4종 비교: TIGER vs KODEX vs SOL vs KIWOOM 실측](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/23/group11-semiconductor-gold-kosdaq-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

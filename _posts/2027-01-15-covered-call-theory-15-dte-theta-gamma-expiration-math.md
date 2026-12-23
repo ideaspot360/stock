@@ -96,8 +96,8 @@ $$C_{\text{ATM}} \propto S \cdot \sigma \cdot \sqrt{T}, \qquad \Gamma_{\text{ATM
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 14] 변동성 위험 프리미엄(VRP)과 내재변동성(IV) vs 실현변동성(RV)의 수학: 옵션 매도 기대수익의 원천](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/13/covered-call-theory-14-volatility-risk-premium-iv-rv.html)
-- [[커버드콜 이론 16] 배당락(Ex-Dividend)과 조기행사(Early Assignment) 위험: 풋-콜 패리티 경계와 수익 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/17/covered-call-theory-16-ex-dividend-early-assignment-parity.html)
+- [커버드콜 이론 14 변동성 위험 프리미엄(VRP)과 내재변동성(IV) vs 실현변동성(RV)의 수학: 옵션 매도 기대수익의 원천](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/13/covered-call-theory-14-volatility-risk-premium-iv-rv.html)
+- [커버드콜 이론 16 배당락(Ex-Dividend)과 조기행사(Early Assignment) 위험: 풋-콜 패리티 경계와 수익 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/17/covered-call-theory-16-ex-dividend-early-assignment-parity.html)
 
 
 ## 참고 출처

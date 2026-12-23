@@ -111,8 +111,8 @@ KODEX 200타겟위클리커버드콜(498400)은 부분 매도형 타겟 프리�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 실측] RISE 200위클리커버드콜 vs KODEX 200 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/15/475720-covered-call-backtest.html)
-- [[커버드콜 실측] RISE 미국S&P500데일리고정커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/16/0138T0-covered-call-backtest.html)
+- [커버드콜 실측 RISE 200위클리커버드콜 vs KODEX 200 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/15/475720-covered-call-backtest.html)
+- [커버드콜 실측 RISE 미국S&P500데일리고정커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/16/0138T0-covered-call-backtest.html)
 
 
 <div class="post-disclaimer">

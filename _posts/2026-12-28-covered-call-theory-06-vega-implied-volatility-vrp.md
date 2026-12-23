@@ -74,8 +74,8 @@ $$\mathcal{V} = \frac{\partial C}{\partial \sigma} = S \phi(d_1) \sqrt{T}$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 05] 델타(Delta)와 감마(Gamma)의 역학: 상방 캡핑 메커니즘과 0DTE 숏 감마 리스크](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/26/covered-call-theory-05-delta-and-gamma-dynamics.html)
-- [[커버드콜 이론 07] 원금 잠식(NAV Decay)과 역복리(Reverse Compounding)의 수학: ROC 분배금 착시와 총수익(TR) 보존 조건](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/30/covered-call-theory-07-nav-decay-reverse-compounding.html)
+- [커버드콜 이론 05 델타(Delta)와 감마(Gamma)의 역학: 상방 캡핑 메커니즘과 0DTE 숏 감마 리스크](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/26/covered-call-theory-05-delta-and-gamma-dynamics.html)
+- [커버드콜 이론 07 원금 잠식(NAV Decay)과 역복리(Reverse Compounding)의 수학: ROC 분배금 착시와 총수익(TR) 보존 조건](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/30/covered-call-theory-07-nav-decay-reverse-compounding.html)
 
 
 <div class="post-disclaimer">

@@ -81,8 +81,8 @@ $$\text{MACD} = \text{EMA}_{12}(P) - \text{EMA}_{26}(P), \qquad \text{Histogram}
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 거래량 프로파일(Volume Profile)의 해부: POC·밸류에어리어(VA)와 매물대 진공(LVN) 구간 돌파 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/31/session-07-volume-profile-poc-value-area.html)
-- [[차트이론] 볼린저 밴드(Bollinger Bands)와 변동성 스퀴즈(Squeeze): 2표준편차 통계학 및 추세 추종(Band Walk) 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/04/session-09-bollinger-bands-volatility-squeeze.html)
+- [차트이론 거래량 프로파일(Volume Profile)의 해부: POC·밸류에어리어(VA)와 매물대 진공(LVN) 구간 돌파 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/31/session-07-volume-profile-poc-value-area.html)
+- [차트이론 볼린저 밴드(Bollinger Bands)와 변동성 스퀴즈(Squeeze): 2표준편차 통계학 및 추세 추종(Band Walk) 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/04/session-09-bollinger-bands-volatility-squeeze.html)
 
 
 <div class="post-disclaimer">

@@ -84,8 +84,8 @@ description: "국내 서학개미 사이에서 연 19% ~ 42%에 달하는 파격
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
-- [[2026년 12월] 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/16/global_group09-us-covered-call-comparison.html)
+- [2026년 12월 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
+- [2026년 12월 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/16/global_group09-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

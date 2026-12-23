@@ -109,8 +109,8 @@ ACE 미국500데일리타겟커버드콜(합성)은 전통적인 월간 커버�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 실측] RISE 미국S&P500데일리고정커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/16/0138T0-covered-call-backtest.html)
-- [[2026년 11월] 나스닥 100 커버드콜 4대장 실측 비교: TIGER 타겟 15% vs KODEX 1% OTM vs RISE vs TIGER 합성](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/18/group01-nasdaq100-covered-call-comparison.html)
+- [커버드콜 실측 RISE 미국S&P500데일리고정커버드콜 vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/16/0138T0-covered-call-backtest.html)
+- [2026년 11월 나스닥 100 커버드콜 4대장 실측 비교: TIGER 타겟 15% vs KODEX 1% OTM vs RISE vs TIGER 합성](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/18/group01-nasdaq100-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

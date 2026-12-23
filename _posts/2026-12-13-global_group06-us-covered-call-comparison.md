@@ -89,8 +89,8 @@ description: "고금리 장기화와 채권 금리 변동성 속에서 장기 �
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
+- [2026년 12월 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
+- [2026년 12월 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

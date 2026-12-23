@@ -97,8 +97,8 @@ $$\text{매수 수량} = \left\lfloor \frac{\text{총자산} \times \text{허용
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 엘리엇 파동이론(Elliott Wave) 5-3 프랙탈 구조와 절대 불가침 3원칙: 코스피·삼성전자 1년 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/12/chart-theory-13-elliott-wave-5-3-fractal-rules.html)
-- [[차트이론] ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
+- [차트이론 엘리엇 파동이론(Elliott Wave) 5-3 프랙탈 구조와 절대 불가침 3원칙: 코스피·삼성전자 1년 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/12/chart-theory-13-elliott-wave-5-3-fractal-rules.html)
+- [차트이론 ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
 
 
 ## 참고 출처

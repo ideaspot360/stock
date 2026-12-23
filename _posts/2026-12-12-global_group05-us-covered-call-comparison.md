@@ -79,8 +79,8 @@ description: "미국 빅테크와 인공지능(AI) 테마에 투자하면서 연
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/11/global_group04-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/13/global_group06-us-covered-call-comparison.html)
+- [2026년 12월 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/11/global_group04-us-covered-call-comparison.html)
+- [2026년 12월 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/13/global_group06-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

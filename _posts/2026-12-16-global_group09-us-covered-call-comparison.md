@@ -78,8 +78,8 @@ description: "미국 대형 기술주(나스닥 100·S&P 500)에 편중된 서�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 서학개미가 열광한 크립토·비트코인 커버드콜 4대장 실측: BTCI vs MSTY vs CONY vs YBIT — 하락장 역복리와 원화 환산 리스크](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/15/global_group08-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 50% 성장참여 · 데일리 커버드콜 4파전: ISPY vs QYLG vs XYLG vs DJIA 실측 비교 (연말 배당락과 세후 현금흐름)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/18/global_group10-us-50pct-growth-daily-overwrite-comparison.html)
+- [2026년 12월 서학개미가 열광한 크립토·비트코인 커버드콜 4대장 실측: BTCI vs MSTY vs CONY vs YBIT — 하락장 역복리와 원화 환산 리스크](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/15/global_group08-us-covered-call-comparison.html)
+- [2026년 12월 미국 50% 성장참여 · 데일리 커버드콜 4파전: ISPY vs QYLG vs XYLG vs DJIA 실측 비교 (연말 배당락과 세후 현금흐름)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/18/global_group10-us-50pct-growth-daily-overwrite-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

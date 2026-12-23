@@ -77,8 +77,8 @@ $$S - C = PV(K) - P - PV(D)$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 12] 커버드콜 롤오버(Rollover)와 만기 관리(Rolling Up & Out)의 수학: 델타 방어와 시간가치 재수확 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/09/covered-call-theory-12-rollover-rolling-up-and-out.html)
-- [[커버드콜 이론 14] 변동성 위험 프리미엄(VRP)과 내재변동성(IV) vs 실현변동성(RV)의 수학: 옵션 매도 기대수익의 원천](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/13/covered-call-theory-14-volatility-risk-premium-iv-rv.html)
+- [커버드콜 이론 12 커버드콜 롤오버(Rollover)와 만기 관리(Rolling Up & Out)의 수학: 델타 방어와 시간가치 재수확 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/09/covered-call-theory-12-rollover-rolling-up-and-out.html)
+- [커버드콜 이론 14 변동성 위험 프리미엄(VRP)과 내재변동성(IV) vs 실현변동성(RV)의 수학: 옵션 매도 기대수익의 원천](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/13/covered-call-theory-14-volatility-risk-premium-iv-rv.html)
 
 
 <div class="post-disclaimer">

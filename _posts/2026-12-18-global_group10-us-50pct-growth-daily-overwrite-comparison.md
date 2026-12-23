@@ -104,8 +104,8 @@ image: "/assets/img/posts/global_group10_us_50pct_overwrite_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/16/global_group09-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 원자재·차이나 커버드콜 4종 비교: GLDI vs SLVO vs USOI vs KLIP 실측 (ETN 신용위험과 역복리 함정)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/20/global_group11-commodities-china-covered-call-comparison.html)
+- [2026년 12월 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/16/global_group09-us-covered-call-comparison.html)
+- [2026년 12월 미국 원자재·차이나 커버드콜 4종 비교: GLDI vs SLVO vs USOI vs KLIP 실측 (ETN 신용위험과 역복리 함정)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/20/global_group11-commodities-china-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

@@ -95,8 +95,8 @@ image: "/assets/img/posts/group09_kospi200_active_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/17/group08-kospi200-weekly-covered-call-comparison.html)
-- [[2026년 12월] 국내 배당·밸류업 커버드콜 4종 비교: TIGER 배당액티브 vs KODEX 금융TOP10 vs RISE 밸류업 vs PLUS 고배당](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/21/group10-dividend-valueup-covered-call-comparison.html)
+- [2026년 12월 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/17/group08-kospi200-weekly-covered-call-comparison.html)
+- [2026년 12월 국내 배당·밸류업 커버드콜 4종 비교: TIGER 배당액티브 vs KODEX 금융TOP10 vs RISE 밸류업 vs PLUS 고배당](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/21/group10-dividend-valueup-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

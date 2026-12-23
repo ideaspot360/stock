@@ -95,8 +95,8 @@ $$TV \propto \sqrt{T} \implies \Theta \propto -\frac{1}{2\sqrt{T}}$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 03] 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
-- [[커버드콜 이론 05] 델타(Delta)와 감마(Gamma)의 역학: 상방 캡핑 메커니즘과 0DTE 숏 감마 리스크](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/26/covered-call-theory-05-delta-and-gamma-dynamics.html)
+- [커버드콜 이론 03 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
+- [커버드콜 이론 05 델타(Delta)와 감마(Gamma)의 역학: 상방 캡핑 메커니즘과 0DTE 숏 감마 리스크](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/26/covered-call-theory-05-delta-and-gamma-dynamics.html)
 
 
 ## 참고 문헌 및 공인 출처

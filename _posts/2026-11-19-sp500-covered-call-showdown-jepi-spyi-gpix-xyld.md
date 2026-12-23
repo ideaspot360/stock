@@ -207,8 +207,8 @@ JEPI는 단순한 S&P 500 커버드콜이 아닙니다. 기초자산이 약 100~
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 미국 나스닥 100 커버드콜 4대장 실측 비교: JEPQ vs QQQI vs GPIQ vs QYLD](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/22/global_group02-us-covered-call-comparison.html)
-- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+- [2026년 11월 미국 나스닥 100 커버드콜 4대장 실측 비교: JEPQ vs QQQI vs GPIQ vs QYLD](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/22/global_group02-us-covered-call-comparison.html)
+- [2026년 11월 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

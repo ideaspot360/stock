@@ -98,8 +98,8 @@ $$\text{Channel Width} = P_{\text{upper}}(t) - P_{\text{lower}}(t) = \Delta P_{\
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 지지선과 저항선의 본질: 역할 전환(Role Reversal)과 매물대의 심리 역학](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/27/session-05-support-resistance-role-reversal.html)
-- [[차트이론] 거래량 프로파일(Volume Profile)의 해부: POC·밸류에어리어(VA)와 매물대 진공(LVN) 구간 돌파 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/31/session-07-volume-profile-poc-value-area.html)
+- [차트이론 지지선과 저항선의 본질: 역할 전환(Role Reversal)과 매물대의 심리 역학](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/27/session-05-support-resistance-role-reversal.html)
+- [차트이론 거래량 프로파일(Volume Profile)의 해부: POC·밸류에어리어(VA)와 매물대 진공(LVN) 구간 돌파 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/31/session-07-volume-profile-poc-value-area.html)
 
 
 <div class="post-disclaimer">

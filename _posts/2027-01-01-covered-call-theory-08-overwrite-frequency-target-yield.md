@@ -83,8 +83,8 @@ $$|\Theta_{\text{ATM}}| \approx \frac{S \cdot \sigma}{2\sqrt{2\pi T}}, \qquad \G
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 07] 원금 잠식(NAV Decay)과 역복리(Reverse Compounding)의 수학: ROC 분배금 착시와 총수익(TR) 보존 조건](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/30/covered-call-theory-07-nav-decay-reverse-compounding.html)
-- [[커버드콜 이론 09] 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
+- [커버드콜 이론 07 원금 잠식(NAV Decay)과 역복리(Reverse Compounding)의 수학: ROC 분배금 착시와 총수익(TR) 보존 조건](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/30/covered-call-theory-07-nav-decay-reverse-compounding.html)
+- [커버드콜 이론 09 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
 
 
 <div class="post-disclaimer">

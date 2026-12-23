@@ -70,8 +70,8 @@ image: "/assets/img/posts/chart_05_role_reversal_diagram.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/06/session-04-volume-principles.html)
-- [[차트이론] 추세선과 가격 채널의 해부: 유효 추세선 3점 검증과 가짜 돌파(Fakeout) 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/29/session-06-trendlines-channels-fakeout.html)
+- [차트이론 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/06/session-04-volume-principles.html)
+- [차트이론 추세선과 가격 채널의 해부: 유효 추세선 3점 검증과 가짜 돌파(Fakeout) 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/29/session-06-trendlines-channels-fakeout.html)
 
 
 <div class="post-disclaimer">

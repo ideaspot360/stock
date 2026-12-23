@@ -262,7 +262,7 @@ $$\Pi_{\text{Covered Call}}(S_T) = \underbrace{(S_T - S_0)}_{\text{본주 매수
 ## 연계 리서치 (내부 참고 글)
 
 - [고배당 커버드콜 ETF의 구조와 콜옵션 매도의 본질: 상방 제한과 하방 노출 메커니즘 객관적 분석](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/15/covered-call-theory-part1-mechanics.html)
-- [[커버드콜 이론 03] 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
+- [커버드콜 이론 03 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

@@ -111,8 +111,8 @@ Yahoo Finance의 수정 전 일별 고가·저가·종가·거래량(거래량 0
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] OBV와 MFI(자금흐름지수)의 해부: 거래량 가중 수급 확인과 가격-거래량 괴리 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/18/chart-theory-16-obv-mfi-volume-money-flow-divergence.html)
-- [[차트이론] ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
+- [차트이론 OBV와 MFI(자금흐름지수)의 해부: 거래량 가중 수급 확인과 가격-거래량 괴리 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/18/chart-theory-16-obv-mfi-volume-money-flow-divergence.html)
+- [차트이론 ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
 
 
 ## 참고 출처

@@ -257,8 +257,8 @@ description: "시중 주식 서적이나 기술적 분석 입문서를 읽은 �
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 캔들의 해부학: 시가·종가와 꼬리가 말해주는 매수·매도 세력의 치열한 공방 심리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/23/session-01-candlestick-anatomy.html)
-- [[차트이론] 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/02/session-03-moving-averages-trend.html)
+- [차트이론 캔들의 해부학: 시가·종가와 꼬리가 말해주는 매수·매도 세력의 치열한 공방 심리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/23/session-01-candlestick-anatomy.html)
+- [차트이론 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/02/session-03-moving-averages-trend.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

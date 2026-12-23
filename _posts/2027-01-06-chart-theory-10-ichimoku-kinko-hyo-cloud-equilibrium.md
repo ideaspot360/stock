@@ -93,8 +93,8 @@ image: "/assets/img/posts/chart_theory_10_ichimoku_anatomy.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 볼린저 밴드(Bollinger Bands)와 변동성 스퀴즈(Squeeze): 2표준편차 통계학 및 추세 추종(Band Walk) 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/04/session-09-bollinger-bands-volatility-squeeze.html)
-- [[차트이론] 피보나치 되돌림(0.382·0.5·0.618)과 확장의 해부: 황금비 수학과 추세 눌림목 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/08/chart-theory-11-fibonacci-retracement-extension.html)
+- [차트이론 볼린저 밴드(Bollinger Bands)와 변동성 스퀴즈(Squeeze): 2표준편차 통계학 및 추세 추종(Band Walk) 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/04/session-09-bollinger-bands-volatility-squeeze.html)
+- [차트이론 피보나치 되돌림(0.382·0.5·0.618)과 확장의 해부: 황금비 수학과 추세 눌림목 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/08/chart-theory-11-fibonacci-retracement-extension.html)
 
 
 <div class="post-disclaimer">

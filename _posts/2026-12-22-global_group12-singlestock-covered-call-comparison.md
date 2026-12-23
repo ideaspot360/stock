@@ -90,8 +90,8 @@ image: "/assets/img/posts/global_group12_singlestock_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 원자재·차이나 커버드콜 4종 비교: GLDI vs SLVO vs USOI vs KLIP 실측 (ETN 신용위험과 역복리 함정)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/20/global_group11-commodities-china-covered-call-comparison.html)
-- [[2026년 12월 총정리 결산] 미국 커버드콜 12개 그룹 48종 1년 실측 완결판: S&P500부터 싱글스탁·원자재까지](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/24/global_monthly_summary-202612-us-covered-call-roundup.html)
+- [2026년 12월 미국 원자재·차이나 커버드콜 4종 비교: GLDI vs SLVO vs USOI vs KLIP 실측 (ETN 신용위험과 역복리 함정)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/20/global_group11-commodities-china-covered-call-comparison.html)
+- [2026년 12월 총정리 결산 미국 커버드콜 12개 그룹 48종 1년 실측 완결판: S&P500부터 싱글스탁·원자재까지](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/24/global_monthly_summary-202612-us-covered-call-roundup.html)
 
 
 <div class="post-disclaimer">

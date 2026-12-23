@@ -108,8 +108,8 @@ description: "2026년 12월 현재 미국 증시에 상장된 대표 S&P 500 커
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 나스닥 100 커버드콜 4대장 실측 비교: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/05/global_group02-us-covered-call-comparison.html)
+- [2026년 11월 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+- [2026년 12월 미국 나스닥 100 커버드콜 4대장 실측 비교: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/05/global_group02-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

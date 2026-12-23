@@ -89,8 +89,8 @@ $$\text{주가} < \text{5일선} < \text{10일선} < \text{20일선} < \text{60�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
-- [[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/06/session-04-volume-principles.html)
+- [차트이론 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
+- [차트이론 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/06/session-04-volume-principles.html)
 
 
 ## 참고 문헌 및 공인 출처

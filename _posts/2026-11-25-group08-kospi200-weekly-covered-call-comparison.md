@@ -169,8 +169,8 @@ description: "국내 상장 ETF 시장에서 단일 종목 순자산 5조 원을
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 미국 30년 국채 커버드콜 4대장 실측 비교: TIGER vs KODEX vs SOL vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/21/group07-tlt-covered-call-comparison.html)
-- [[2026년 12월] 나스닥 100 커버드콜 4대장 실측 비교: RISE 데일리고정 vs TIGER 타겟 15% vs TIGER 합성 vs KODEX 1% OTM](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/03/group01-nasdaq100-covered-call-comparison.html)
+- [2026년 11월 미국 30년 국채 커버드콜 4대장 실측 비교: TIGER vs KODEX vs SOL vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/21/group07-tlt-covered-call-comparison.html)
+- [2026년 12월 나스닥 100 커버드콜 4대장 실측 비교: RISE 데일리고정 vs TIGER 타겟 15% vs TIGER 합성 vs KODEX 1% OTM](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/03/group01-nasdaq100-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

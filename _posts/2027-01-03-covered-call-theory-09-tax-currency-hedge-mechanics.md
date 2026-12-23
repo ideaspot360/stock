@@ -85,8 +85,8 @@ $$1 + R_{\text{KRW}}^{\text{UH}} = (1 + R_{\text{USD}})(1 + R_{\text{FX}}) \appr
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 08] 데일리(0DTE)·위클리·먼슬리 오버라이트 비교와 목표 프리미엄(Target Yield) 구조의 수학](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/01/covered-call-theory-08-overwrite-frequency-target-yield.html)
-- [[커버드콜 이론 10] 합성 커버드콜(Synthetic)의 해부: 현물 보유 vs 풋-콜 패리티 합성 포지션과 포트폴리오 비중 설계](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/05/covered-call-theory-10-synthetic-parity-portfolio-allocation.html)
+- [커버드콜 이론 08 데일리(0DTE)·위클리·먼슬리 오버라이트 비교와 목표 프리미엄(Target Yield) 구조의 수학](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/01/covered-call-theory-08-overwrite-frequency-target-yield.html)
+- [커버드콜 이론 10 합성 커버드콜(Synthetic)의 해부: 현물 보유 vs 풋-콜 패리티 합성 포지션과 포트폴리오 비중 설계](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/05/covered-call-theory-10-synthetic-parity-portfolio-allocation.html)
 
 
 <div class="post-disclaimer">

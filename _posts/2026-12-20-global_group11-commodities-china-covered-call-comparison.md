@@ -96,8 +96,8 @@ image: "/assets/img/posts/global_group11_commodities_hold_202612.png"
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 50% 성장참여 · 데일리 커버드콜 4파전: ISPY vs QYLG vs XYLG vs DJIA 실측 비교 (연말 배당락과 세후 현금흐름)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/18/global_group10-us-50pct-growth-daily-overwrite-comparison.html)
-- [[2026년 12월] 미국 싱글스탁 커버드콜 4종 비교: AMDY vs GOOY vs APLY vs MSFO 실측 (주간 분배와 환율·세후 전략)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/22/global_group12-singlestock-covered-call-comparison.html)
+- [2026년 12월 미국 50% 성장참여 · 데일리 커버드콜 4파전: ISPY vs QYLG vs XYLG vs DJIA 실측 비교 (연말 배당락과 세후 현금흐름)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/18/global_group10-us-50pct-growth-daily-overwrite-comparison.html)
+- [2026년 12월 미국 싱글스탁 커버드콜 4종 비교: AMDY vs GOOY vs APLY vs MSFO 실측 (주간 분배와 환율·세후 전략)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/22/global_group12-singlestock-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

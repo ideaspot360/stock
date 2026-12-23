@@ -176,8 +176,8 @@ description: "미국 빅테크 M7 기업들을 중심으로 글로벌 증시의 
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] S&P 500 커버드콜 4대장 실측 맞대결: JEPI vs SPYI vs GPIX vs XYLD — 동적 오버라이트는 시장을 이겼는가?](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/19/sp500-covered-call-showdown-jepi-spyi-gpix-xyld.html)
-- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+- [2026년 11월 S&P 500 커버드콜 4대장 실측 맞대결: JEPI vs SPYI vs GPIX vs XYLD — 동적 오버라이트는 시장을 이겼는가?](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/19/sp500-covered-call-showdown-jepi-spyi-gpix-xyld.html)
+- [2026년 11월 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

@@ -160,8 +160,8 @@ description: "정기적인 인컴(현금흐름)을 목적으로 주식 시장에
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 미국 나스닥 100 커버드콜 4대장 실측 비교: JEPQ vs QQQI vs GPIQ vs QYLD](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/22/global_group02-us-covered-call-comparison.html)
-- [[2026년 12월] 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX vs SPYI vs XYLD vs JEPI — 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/04/global_group01-us-covered-call-comparison.html)
+- [2026년 11월 미국 나스닥 100 커버드콜 4대장 실측 비교: JEPQ vs QQQI vs GPIQ vs QYLD](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/22/global_group02-us-covered-call-comparison.html)
+- [2026년 12월 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX vs SPYI vs XYLD vs JEPI — 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/04/global_group01-us-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

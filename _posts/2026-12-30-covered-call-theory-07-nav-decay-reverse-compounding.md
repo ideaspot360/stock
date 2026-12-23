@@ -82,8 +82,8 @@ $$\text{NAV Growth} \approx \text{TR}_{\text{annual}} - \text{Distribution Yield
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 06] 베가(Vega)와 내재변동성(IV)의 역설: 변동성 매도와 VRP 수확의 본질](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/28/covered-call-theory-06-vega-implied-volatility-vrp.html)
-- [[커버드콜 이론 08] 데일리(0DTE)·위클리·먼슬리 오버라이트 비교와 목표 프리미엄(Target Yield) 구조의 수학](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/01/covered-call-theory-08-overwrite-frequency-target-yield.html)
+- [커버드콜 이론 06 베가(Vega)와 내재변동성(IV)의 역설: 변동성 매도와 VRP 수확의 본질](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/28/covered-call-theory-06-vega-implied-volatility-vrp.html)
+- [커버드콜 이론 08 데일리(0DTE)·위클리·먼슬리 오버라이트 비교와 목표 프리미엄(Target Yield) 구조의 수학](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/01/covered-call-theory-08-overwrite-frequency-target-yield.html)
 
 
 <div class="post-disclaimer">

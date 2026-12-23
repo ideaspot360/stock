@@ -110,8 +110,8 @@ description: "2026년 12월 현재 국내 상장 미국 나스닥 100 커버드�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
-- [[2026년 12월] S&P 500 커버드콜 4대장 실측 비교: TIGER 타겟데일리 vs RISE 데일리고정 vs KODEX 데일리OTM vs ACE 데일리타겟](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/04/group02-sp500-covered-call-comparison.html)
+- [2026년 11월 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
+- [2026년 12월 S&P 500 커버드콜 4대장 실측 비교: TIGER 타겟데일리 vs RISE 데일리고정 vs KODEX 데일리OTM vs ACE 데일리타겟](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/04/group02-sp500-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 실측 출처

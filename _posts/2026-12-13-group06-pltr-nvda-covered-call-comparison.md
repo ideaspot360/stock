@@ -79,8 +79,8 @@ AI 소프트웨어와 반도체 대표 주도주인 <strong>팔란티어(Palanti
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/12/group05-tesla-bond-covered-call-comparison.html)
-- [[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
+- [2026년 12월 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/12/group05-tesla-bond-covered-call-comparison.html)
+- [2026년 12월 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

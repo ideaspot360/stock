@@ -108,8 +108,8 @@ KODEX 200커버드콜액티브는 코스피 박스권 장세에 특화된 인컴
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 실측] KODEX 미국나스닥100데일리커버드콜OTM vs TIGER 미국나스닥100 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/494300-covered-call-backtest.html)
-- [[커버드콜 실측] RISE 200위클리커버드콜 vs KODEX 200 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/15/475720-covered-call-backtest.html)
+- [커버드콜 실측 KODEX 미국나스닥100데일리커버드콜OTM vs TIGER 미국나스닥100 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/14/494300-covered-call-backtest.html)
+- [커버드콜 실측 RISE 200위클리커버드콜 vs KODEX 200 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/15/475720-covered-call-backtest.html)
 
 
 <div class="post-disclaimer">

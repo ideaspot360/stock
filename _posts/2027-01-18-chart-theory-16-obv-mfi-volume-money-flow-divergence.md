@@ -99,8 +99,8 @@ $$\text{MFR} = \frac{\sum_{i=1}^{14} \text{PMF}_i}{\sum_{i=1}^{14} \text{NMF}_i}
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
-- [[차트이론] VWAP와 앵커드 VWAP의 해부: 거래량 가중 평균 단가와 표준편차 밴드 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/20/chart-theory-17-vwap-anchored-vwap-std-bands.html)
+- [차트이론 ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
+- [차트이론 VWAP와 앵커드 VWAP의 해부: 거래량 가중 평균 단가와 표준편차 밴드 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/20/chart-theory-17-vwap-anchored-vwap-std-bands.html)
 
 
 ## 참고 출처

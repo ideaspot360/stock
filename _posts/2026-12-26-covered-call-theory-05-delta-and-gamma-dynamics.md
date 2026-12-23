@@ -82,8 +82,8 @@ Cboe와 OCC의 거래 구조상, 0DTE 또는 초단기 위클리 커버드콜이
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[커버드콜 이론 04] 세타(Theta) 감가상각의 비선형 절벽: 시간이 흐를수록 가속되는 가치 증발](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/05/session-04-theta-decay-cliff.html)
-- [[커버드콜 이론 06] 베가(Vega)와 내재변동성(IV)의 역설: 변동성 매도와 VRP 수확의 본질](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/28/covered-call-theory-06-vega-implied-volatility-vrp.html)
+- [커버드콜 이론 04 세타(Theta) 감가상각의 비선형 절벽: 시간이 흐를수록 가속되는 가치 증발](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/05/session-04-theta-decay-cliff.html)
+- [커버드콜 이론 06 베가(Vega)와 내재변동성(IV)의 역설: 변동성 매도와 VRP 수확의 본질](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/28/covered-call-theory-06-vega-implied-volatility-vrp.html)
 
 
 <div class="post-disclaimer">

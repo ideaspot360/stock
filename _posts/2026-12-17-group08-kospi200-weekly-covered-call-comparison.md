@@ -115,8 +115,8 @@ description: "국내 상장 커버드콜 시장에서 단일 상품 기준 최�
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
-- [[2026년 12월] 코스피 200 액티브 커버드콜 4종 비교: KODEX·TIGER·PLUS·SOL 0.5% 보수 실측 성적표](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/19/group09-kospi200-active-covered-call-comparison.html)
+- [2026년 12월 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
+- [2026년 12월 코스피 200 액티브 커버드콜 4종 비교: KODEX·TIGER·PLUS·SOL 0.5% 보수 실측 성적표](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/19/group09-kospi200-active-covered-call-comparison.html)
 
 
 ## 참고 문헌 및 공인 출처

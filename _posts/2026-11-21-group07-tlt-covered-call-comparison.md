@@ -205,8 +205,8 @@ $$\frac{\Delta P}{P} \approx -D_{\text{mod}} \times \Delta y$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[2026년 11월] 미국 배당다우존스(SCHD) 커버드콜 4대장 실측 비교: TIGER 타겟 7% vs TIGER 10% 데일리 vs KODEX vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/20/group03-schd-covered-call-comparison.html)
-- [[2026년 11월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
+- [2026년 11월 미국 배당다우존스(SCHD) 커버드콜 4대장 실측 비교: TIGER 타겟 7% vs TIGER 10% 데일리 vs KODEX vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/20/group03-schd-covered-call-comparison.html)
+- [2026년 11월 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
 
 
 <div class="post-disclaimer">

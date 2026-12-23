@@ -75,8 +75,8 @@ $$\sum_{p \in [\text{VAL},\, \text{VAH}]} V(p) \ge 0.70 \times \sum_{p} V(p)$$
 
 ## 연계 리서치 (내부 참고 글)
 
-- [[차트이론] 추세선과 가격 채널의 해부: 유효 추세선 3점 검증과 가짜 돌파(Fakeout) 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/29/session-06-trendlines-channels-fakeout.html)
-- [[차트이론] 모멘텀 오실레이터(RSI·MACD)와 다이버전스(Divergence)의 해부: 과매수·과매도 함정과 추세 반전 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/02/session-08-rsi-macd-divergence.html)
+- [차트이론 추세선과 가격 채널의 해부: 유효 추세선 3점 검증과 가짜 돌파(Fakeout) 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/29/session-06-trendlines-channels-fakeout.html)
+- [차트이론 모멘텀 오실레이터(RSI·MACD)와 다이버전스(Divergence)의 해부: 과매수·과매도 함정과 추세 반전 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/02/session-08-rsi-macd-divergence.html)
 
 
 <div class="post-disclaimer">

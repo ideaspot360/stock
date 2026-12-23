@@ -15,9 +15,9 @@ description: "미국 빅테크와 인공지능(AI) 테마에 투자하면서 연
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(테마·재간접 혼합)]</strong> <code>FEPI</code>(FANG+ 동일가중), <code>AIPI</code>(AI 인프라), <code>YMAG</code>(M7 재간접), <code>YMAX</code>(60여 개 단일주식 ETF 재간접)는 <strong>포트폴리오 구성이 완전히 다릅니다.</strong> <code>QQQ</code>는 기술주 시장 대비 상대 성과를 참고하기 위한 <strong>참고 기준선</strong>이며, 각 상품의 고유한 분산/집중 리스크를 비교하는 데 목적이 있습니다.
 
-미국 빅테크와 인공지능(AI) 테마에 투자하면서 연 `22% ~ 35%`대의 고배당을 추구하는 **미국 빅테크·AI 테마 커버드콜** 4대장(**FEPI**, **AIPI**, **YMAX**, **YMAG**)의 최근 1년(`2025-12-11 ~ 2026-12-09`, 250거래일) 실측 성과를 비교 분석합니다.
+연 <code>22% ~ 35%</code> 분배금을 내건 AI·빅테크 커버드콜 4종(<strong>FEPI</strong>, <strong>AIPI</strong>, <strong>YMAX</strong>, <strong>YMAG</strong>)은 겉보기엔 한 그룹 같아도 운용 구조와 보수가 완전히 다릅니다. <strong>REX Shares 진영 (<code>FEPI</code>, <code>AIPI</code>)</strong>은 실물 주식을 보유하고 개별주 OTM 콜을 매도하는 반면, <strong>YieldMax 진영 (<code>YMAX</code>, <code>YMAG</code>)</strong>은 단일종목 합성 커버드콜 ETF를 다시 묶은 펀드오브펀즈(FoF)입니다.
 
-네 종목은 모두 기술주 중심의 고분배 인컴을 목표로 하지만, 운용 방식은 두 진영으로 갈립니다. <strong>REX Shares 진영(`FEPI`, `AIPI`)</strong>은 실물 주식을 균등 가중으로 보유한 채 개별주 OTM 콜옵션을 매도하는 반면, <strong>YieldMax 진영(`YMAX`, `YMAG`)</strong>은 단일종목 합성 커버드콜 ETF들을 묶은 펀드오브펀즈(FoF) 형태입니다. 본 분석에서는 나스닥 100 본주 **QQQ**와 함께 단순 보유(Hold) 및 분배금 전액 재투자(Reinvest TR) 두 시나리오를 1:1 대칭으로 검증했습니다.
+최근 1년(<code>2025-12-11 ~ 2026-12-09</code>, 250거래일) 실측 데이터를 <code>QQQ</code> 참고 기준선과 나란히 놓고, 단순 보유(Hold)와 전액 재투자(Reinvest TR) 양쪽 결과를 비교했습니다.
 
 ---
 

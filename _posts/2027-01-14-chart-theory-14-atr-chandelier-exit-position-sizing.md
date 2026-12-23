@@ -15,9 +15,9 @@ description: "J. 웰스 와일더의 실제 진폭(TR)과 평활 ATR(14) 공식�
 image: "/assets/img/posts/chart_theory_14_atr_comparison_sizing.png"
 ---
 
-차트 분석에서 가장 흔히 저지르는 실수 중 하나는 종목의 변동성을 무시한 채 모든 종목에 똑같은 고정 퍼센트 손절선(예: 무조건 `-5%`)이나 똑같은 매수 금액을 적용하는 것입니다. 일평균 `1%` 남짓 움직이는 대형 지수 ETF와 하루에 `5% ~ 6%`씩 출렁이는 대형 반도체 종목에 동일한 `-5%` 손절선을 적용하면, 한쪽은 추세가 꺾인 뒤에도 너무 늦게 빠져나오고 다른 한쪽은 일상적 잡음(노이즈)에 수시로 털리게 됩니다.
+하루 <code>1%</code> 움직이는 지수 ETF와 하루 <code>5% ~ 6%</code>씩 출렁이는 대형 반도체 종목에 똑같이 <code>-5%</code> 손절선을 그어 두면 어떻게 될까요? 한쪽은 추세가 꺾인 뒤에도 늦게 나가고, 다른 쪽은 평범한 일중 흔들림에 수시로 털립니다.
 
-이 문제를 해결하기 위해 1978년 J. 웰스 와일더(J. Welles Wilder)가 고안한 지표가 바로 **평균진폭** (Average True Range, 이하 ATR)입니다. 본 편에서는 단순 일중 변동폭(고가-저가)이 놓치는 **시가 갭(Gap) 위험**을 포착하는 실제 진폭(TR) 공식과 <strong>샹들리에 엑시트(22일, 3×ATR)</strong> 추적 손절선, 그리고 변동성 기반 <strong>1% 리스크 포지션 사이징</strong> 원리를 정리한 뒤, 최근 1년(`2025-12-19 ~ 2026-12-18`) **코스피 지수** (`^KS11`)·**삼성전자** (`005930.KS`)·**S&P 500 ETF** (`SPY`) 일봉 OHLC 실측 데이터로 검증합니다.
+1978년 J. 웰스 와일더의 <strong>ATR (평균진폭)</strong>은 시가 갭(Gap)까지 포함한 실제 진폭(TR)으로 종목별 호흡을 재는 도구입니다. 최근 1년(<code>2025-12-19 ~ 2026-12-18</code>) <strong>코스피 (<code>^KS11</code>)</strong>·<strong>삼성전자 (<code>005930.KS</code>)</strong>·<strong>S&amp;P 500 (<code>SPY</code>)</strong> 일봉 데이터에 <strong>샹들리에 엑시트 (22일, 3×ATR)</strong>와 <strong>1% 리스크 포지션 사이징</strong>을 직접 적용해 보았습니다.
 
 > 출처: [Investopedia (Average True Range 공식)](https://www.investopedia.com/terms/a/atr.asp), Yahoo Finance (`^KS11`, `005930.KS`, `SPY` 일봉 OHLC 데이터)
 

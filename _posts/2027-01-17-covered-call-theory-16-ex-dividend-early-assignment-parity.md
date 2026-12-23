@@ -15,9 +15,9 @@ description: "미국형 콜옵션의 배당락 전일 조기행사(Early Assignm
 image: "/assets/img/posts/covered_call_theory_16_exdiv_mechanics_cards.png"
 ---
 
-국내 상장 코스피200 옵션이나 대부분의 주가지수 옵션은 만기일에만 행사할 수 있는 **유럽형 옵션** (European Option)이지만, 미국 개별 주식과 `SPY`·`QQQ` 등 미국 상장 ETF 옵션은 만기 전 언제든 행사할 수 있는 **미국형 옵션** (American Option)입니다. 따라서 해외 자산에 직접 커버드콜을 구축하거나 미국 옵션 구조를 이해할 때는 <strong>"만기 전인데도 갑자기 주식이 매도(조기 배정)될 수 있는가?"</strong>라는 질문을 반드시 짚고 넘어가야 합니다.
+코스피200 옵션처럼 만기일에만 행사하는 <strong>유럽형 옵션</strong>에 익숙하다면 놓치기 쉬운 함정이 하나 있습니다. 미국 개별주와 <code>SPY</code>·<code>QQQ</code> 옵션은 만기 전 언제든 행사할 수 있는 <strong>미국형 옵션 (American Option)</strong>이어서, 조건만 맞으면 만기 전에 보유 주식이 갑자기 배정(매도)될 수 있습니다.
 
-결론부터 말하면, 무배당 주식의 미국형 콜옵션은 원칙적으로 조기행사가 불리합니다. 그러나 배당을 지급하는 주식·ETF에서는 단 하루, 바로 <strong>배당락 직전 영업일(Ex-Dividend D-1) 장 마감 시점</strong>에 깊은 내가격(ITM) 콜옵션의 조기행사가 집중 발생합니다. 본 편에서는 **풋-콜 패리티** (Put-Call Parity)로부터 조기행사 수학적 임계점을 유도하고, `2026-12-21` 종가 기준 `SPY` 실측 모수(`$731.48`, 최근 분기 배당 `$2.34`, `^VIX` `17.00%`, `^IRX` `4.30%`)로 만기별(`7DTE`·`14DTE`·`30DTE`) 위험 구간을 정량 검증합니다.
+무배당 주식이라면 조기행사가 대체로 손해지만, 배당주·배당 ETF에서는 딱 하루—<strong>배당락 직전 영업일 (Ex-Dividend D-1) 장 마감 시점</strong>—에 깊은 ITM 콜옵션 조기행사가 몰립니다. <strong>풋-콜 패리티 (Put-Call Parity)</strong>로 그 경계 조건을 구하고, <code>2026-12-21</code> 종가 기준 <code>SPY</code> 실측 모수(<code>$731.48</code>, 분기 배당 <code>$2.34</code>, <code>^VIX</code> <code>17.00%</code>, <code>^IRX</code> <code>4.30%</code>)로 <code>7DTE</code>·<code>14DTE</code>·<code>30DTE</code> 위험 구간을 계산해 보았습니다.
 
 > 출처: [Options Industry Council (조기행사 및 배정 FAQ)](https://www.optionseducation.org/referencelibrary/faq/options-exercise-assignment), Yahoo Finance (`SPY` 주가·배당 내역, `^VIX`, `^IRX` `2026-12-21` 실측 모수)
 

@@ -16,9 +16,9 @@ description: "조 그랜빌의 OBV(누적 거래량)와 진 퀑·애브럼 수�
 image: "/assets/img/posts/chart_theory_16_obv_mfi_samsung.png"
 ---
 
-가격 지표만으로는 주가 상승이 얇은 호가 위에서 일어난 일시적 반등인지, 아니면 대규모 거래량을 동반한 실질적 자금 유입인지 구분하기 어렵습니다. 기술적 분석의 고전 명제인 <strong>"거래량은 가격에 선행한다"</strong>를 정량화한 대표 지표가 바로 1963년 조 그랜빌(Joe Granville)의 **OBV** (On-Balance Volume)와, 거래량 가중 RSI로 불리는 **MFI** (Money Flow Index, 자금흐름지수)입니다.
+가격 선만 쳐다봐서는 오늘 상승이 얇은 호가 위 반등인지, 큰 자금이 실제로 실린 매집인지 구별되지 않습니다. <strong>"거래량은 가격에 선행한다"</strong>는 고전 명제를 숫자로 옮긴 대표 도구가 1963년 조 그랜빌의 <strong>OBV (On-Balance Volume)</strong>와, 거래량 가중 RSI로 불리는 <strong>MFI (Money Flow Index, 자금흐름지수)</strong>입니다.
 
-본 편에서는 누적 수급선인 `OBV`와 `0 ~ 100` 범위의 유계 오실레이터인 `MFI(14)`의 산출 공식을 단계별로 정리하고, 최근 1년(`2025-12-22 ~ 2026-12-22`, 미국은 `2026-12-21`) **삼성전자** (`005930.KS`)·**코스피** (`^KS11`)·**S&P 500 ETF** (`SPY`) 일봉 OHLCV 실측 데이터를 통해 수급 확인과 괴리(다이버전스)가 실제로 어떻게 나타났는지 검증합니다.
+누적 수급선 <code>OBV</code>와 <code>0 ~ 100</code> 오실레이터 <code>MFI(14)</code>의 계산 구조를 살펴본 뒤, 최근 1년(<code>2025-12-22 ~ 2026-12-22</code>, 미국은 <code>2026-12-21</code>) <strong>삼성전자 (<code>005930.KS</code>)</strong>·<strong>코스피 (<code>^KS11</code>)</strong>·<strong>S&amp;P 500 ETF (<code>SPY</code>)</strong> 일봉 OHLCV 데이터에서 가격-거래량 확인과 괴리(다이버전스)가 실제로 어떻게 나타났는지 확인해 보겠습니다.
 
 > 출처: [Investopedia (OBV 공식)](https://www.investopedia.com/terms/o/onbalancevolume.asp), [Investopedia (MFI 공식)](https://www.investopedia.com/terms/m/mfi.asp), Yahoo Finance (`005930.KS`, `^KS11`, `SPY` 일봉 OHLCV 데이터)
 

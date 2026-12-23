@@ -15,9 +15,9 @@ description: "J. 웰스 와일더의 방향성 지수(DMI: +DI, -DI)와 평균�
 image: "/assets/img/posts/chart_theory_15_adx_dmi_kospi.png"
 ---
 
-이동평균선 교차나 돌파 매매 같은 추세 추종 기법이 실전에서 가장 자주 손실을 보는 구간은 '추세가 없는 박스권 횡보장'입니다. 반대로 오실레이터 역추세 기법이 크게 깨지는 구간은 '방향이 한쪽으로 강하게 쏠린 추세장'입니다. 결국 기술적 분석의 첫 번째 질문은 "오를까, 내릴까?"가 아니라 <strong>"지금 시장에 추세가 존재하는가?"</strong>여야 합니다.
+추세 매매가 가장 자주 털리는 곳은 방향이 없는 박스권이고, 역추세 오실레이터가 무너지는 곳은 한쪽으로 쏠린 강한 추세장입니다. 그래서 차트를 열 때 가장 먼저 던져야 할 질문은 "오를까, 내릴까?"가 아니라 <strong>"지금 추세가 있긴 한가?"</strong>입니다.
 
-1978년 J. 웰스 와일더(J. Welles Wilder)가 ATR과 함께 설계한 **평균방향성지수** (Average Directional Index, 이하 ADX) 및 **방향성 지수** (Directional Movement Index, 이하 DMI)는 바로 이 문제를 풀기 위해 **추세의 방향** (`+DI`, `-DI`)과 **추세의 강도** (`ADX`)를 수학적으로 분리합니다. 본 편에서는 `ADX/DMI(14)`의 산출 공식을 단계별로 정리하고, 최근 1년(`2025-12-22 ~ 2026-12-22`, 미국은 `2026-12-21`) **코스피** (`^KS11`)·**삼성전자** (`005930.KS`)·**S&P 500 ETF** (`SPY`) 일봉 OHLC 실측 데이터로 구간별 비중과 변동성을 검증합니다.
+1978년 J. 웰스 와일더가 만든 <strong>ADX (평균방향성지수)</strong>와 <strong>DMI (방향성 지수)</strong>는 <strong>추세 방향 (<code>+DI</code>, <code>-DI</code>)</strong>과 <strong>추세 강도 (<code>ADX</code>)</strong>를 깔끔하게 떼어내 보여줍니다. 최근 1년(<code>2025-12-22 ~ 2026-12-22</code>, 미국은 <code>2026-12-21</code>) <strong>코스피 (<code>^KS11</code>)</strong>·<strong>삼성전자 (<code>005930.KS</code>)</strong>·<strong>S&amp;P 500 (<code>SPY</code>)</strong> 일봉 데이터로 구간별 비중과 변동성 차이를 직접 확인해 보겠습니다.
 
 > 출처: [Investopedia (ADX 지표 공식 및 해석)](https://www.investopedia.com/terms/a/adx.asp), Yahoo Finance (`^KS11`, `005930.KS`, `SPY` 일봉 OHLC 데이터)
 

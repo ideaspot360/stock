@@ -15,9 +15,9 @@ description: "블랙-숄즈 모형과 시간의 제곱근 법칙(√T)을 바탕
 image: "/assets/img/posts/covered_call_theory_15_dte_theta_gamma.png"
 ---
 
-커버드콜 ETF 시장은 전통적인 월간 만기(먼슬리, `30DTE`) 중심에서 주간 만기(위클리, `7DTE`)와 초단기(`1DTE`·`0DTE`) 옵션 매도 구조로 빠르게 진화했습니다. 투자자들이 초단기 만기 상품에 열광하는 이유는 단순합니다. <strong>"한 달에 한 번 파는 것보다 매주·매일 만기가 돌아오는 콜옵션을 팔면 시간가치(세타)를 훨씬 빨리 쓸어 담을 수 있지 않을까?"</strong>라는 직관 때문입니다.
+한 달에 한 번 팔던 콜옵션을 매주, 나아가 매일 팔면 시간가치(세타)를 훨씬 빨리 거둘 수 있지 않을까요? <strong>절반만 맞습니다.</strong> 블랙-숄즈 모형에서 만기가 짧아질수록 일일 세타 수확이 $1/\sqrt{T}$로 빨라지지만, 동시에 <strong>감마 리스크 (Gamma Risk)</strong>도 정확히 같은 $1/\sqrt{T}$ 속도로 커지기 때문입니다.
 
-그 직관은 절반만 맞습니다. 블랙-숄즈 모형에서 ATM(등가격) 옵션의 일일 세타 수확 속도는 만기가 짧아질수록 $1/\sqrt{T}$에 비례해 가파르게 빨라지지만, 바로 그 순간 **감마 리스크** (Gamma Risk) 역시 똑같은 $1/\sqrt{T}$ 속도로 폭발하기 때문입니다. 본 편에서는 `2026-12-18` 종가 기준 실측 모수(`SPY` `$727.39`, `^VIX` `17.39%`, `^IRX` `4.29%`)를 블랙-숄즈 정밀 공식에 대입해 `30DTE`·`14DTE`·`7DTE`·`1DTE`의 그릭스(Greeks)를 비교하고, 최근 1년(`2025-12-19 ~ 2026-12-18`) `SPY` 상승 돌파 빈도로 실전 한계를 검증합니다.
+<code>2026-12-18</code> 종가 기준 <code>SPY</code> 실측 모수(<code>$727.39</code>, <code>^VIX</code> <code>17.39%</code>, <code>^IRX</code> <code>4.29%</code>)로 <code>30DTE</code>·<code>14DTE</code>·<code>7DTE</code>·<code>1DTE</code> 그릭스를 비교하고, 최근 1년(<code>2025-12-19 ~ 2026-12-18</code>) <code>SPY</code> 상승 돌파 빈도로 초단기 매도의 실제 부담을 짚어봅니다.
 
 > 출처: [Cboe Global Markets (VIX 지수)](https://www.cboe.com/tradable_products/vix/), Yahoo Finance (`SPY`, `^VIX`, `^IRX` `2025-12-19 ~ 2026-12-18` 실측 모수 기반 블랙-숄즈 정밀 산출)
 

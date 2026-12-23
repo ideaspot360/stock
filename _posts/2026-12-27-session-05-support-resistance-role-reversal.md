@@ -13,9 +13,9 @@ description: "지지선과 저항선이 형성되는 시장 참여자의 심리 
 image: "/assets/img/posts/chart_05_role_reversal_diagram.png"
 ---
 
-지난 4편에서 우리는 "거래량은 가격에 선행한다"는 기술적 분석의 대원칙을 살펴보았습니다. 그렇다면 그 거래량이 **특정 가격대에 집중적으로 쌓였을 때** 차트 위에는 어떤 흔적이 남을까요? 바로 기술적 분석의 가장 기초이자 실전 매매의 뼈대인 <strong>지지선(Support)</strong>과 <strong>저항선(Resistance)</strong>입니다.
+거래량이 가격에 선행한다는 원칙을 받아들인다면, 다음 질문은 자연스럽습니다. 그 거래량이 **특정 가격대에 집중적으로 쌓였을 때** 차트 위에는 어떤 흔적이 남을까요? 바로 기술적 분석의 가장 기초이자 실전 매매의 뼈대인 <strong>지지선(Support)</strong>과 <strong>저항선(Resistance)</strong>입니다.
 
-존 머피(John J. Murphy)가 정립한 정통 기술적 분석 체계에서 지지와 저항은 주술적인 선이 아니라, 시장 참여자들의 **공포·탐욕·후회와 본전 심리**가 집단적으로 충돌하는 가격 구간을 의미합니다 [출처: John J. Murphy, Technical Analysis of the Financial Markets]. 이번 5편에서는 지지·저항이 형성되는 3대 심리 메커니즘과 <strong>역할 전환(Role Reversal)</strong>, 그리고 실제 한국 시장 데이터로 확인한 <strong>매물대(Volume Profile)</strong>의 위력을 해부합니다.
+존 머피(John J. Murphy)가 정립한 정통 기술적 분석 체계에서 지지와 저항은 주술적인 선이 아니라, 시장 참여자들의 **공포·탐욕·후회와 본전 심리**가 집단적으로 충돌하는 가격 구간을 뜻합니다 [출처: John J. Murphy, Technical Analysis of the Financial Markets]. 지지·저항이 만들어지는 3대 심리 메커니즘과 <strong>역할 전환(Role Reversal)</strong>의 원리를 짚고, 실제 한국 시장 데이터로 <strong>매물대(Volume Profile)</strong>가 어떻게 작동했는지 확인해 봅니다.
 
 ---
 

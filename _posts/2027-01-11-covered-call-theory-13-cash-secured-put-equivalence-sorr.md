@@ -16,9 +16,9 @@ description: "풋-콜 패리티를 통해 커버드콜(BuyWrite)과 현금확보
 image: "/assets/img/posts/cc_theory_13_putwrite_vs_buywrite.png"
 ---
 
-개인 투자자와 증권사 계좌 규정에서는 흔히 **커버드콜** (Covered Call, 주식 보유 + 콜옵션 매도)을 '보수적 인컴 전략'으로, **현금확보 풋매도** (Cash-Secured Put, 단기 국채·현금 담보 + 풋옵션 매도)를 '위험한 파생 매도'로 다르게 분류합니다. 그러나 한스 스톨(Hans Stoll, 1969)이 정립한 **풋-콜 패리티** (Put-Call Parity) 방정식에 따르면, 동일한 기초자산·동일한 행사가·동일한 만기를 가진 두 전략의 만기 손익 곡선은 수학적으로 완전히 동일합니다 [출처: Cboe / CFA Institute].
+증권사 계좌 규정에서는 <strong>커버드콜</strong>을 '보수적 인컴 전략', <strong>현금확보 풋매도</strong>를 '위험한 옵션 매도'로 따로 분류하는 경우가 많습니다. 그런데 <strong>풋-콜 패리티 (Put-Call Parity)</strong>에 대입해 보면, 같은 기초자산·행사가·만기를 쓴 두 전략의 만기 손익 곡선은 완전히 포개집니다 [출처: Cboe / CFA Institute].
 
-나아가 커버드콜 ETF를 은퇴 후 생활비 인출 수단으로 활용할 때는 표면 분배율(`8%–12%`)이 곧 안전 인출률을 의미하지 않습니다. 기초자산의 실질 총수익률(`TR`)보다 높은 비율을 매달 인출하면 **수익률 순서 위험** (SORR, Sequence of Returns Risk)과 **순자산가치(NAV) 잠식**이 동시에 가속화됩니다. 본 편에서는 `^PUT`(Cboe S&P 500 풋매도 지수)과 `PBP`·`XYLD`·`JEPI`·`SPY`의 최근 1년(`2025-12-17 ~ 2026-12-17`, 252거래일) 실측 데이터를 바탕으로 등가성 원리와 `4%`·`8%`·`12%` 은퇴 인출 임계점을 검증합니다.
+또 하나 놓치기 쉬운 사실이 있습니다. 연 <code>8%–12%</code> 분배율이 곧 은퇴 안전 인출률을 뜻하지는 않는다는 점입니다. 총수익(TR)보다 많이 빼 쓰면 <strong>수익률 순서 위험 (SORR)</strong>이 원금을 빠르게 깎아냅니다. <code>^PUT</code>, <code>PBP</code>, <code>XYLD</code>, <code>JEPI</code>, <code>SPY</code> 최근 1년(<code>2025-12-17 ~ 2026-12-17</code>, 252거래일) 실측치로 등가성과 <code>4%</code>·<code>8%</code>·<code>12%</code> 인출 시뮬레이션을 점검해 보았습니다.
 
 ---
 

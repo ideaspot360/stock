@@ -304,17 +304,6 @@ Pillar 2 단타 트레이딩을 통해 벌어들인 피 같은 알파 수익은 
 
 ---
 
-<div class="flywheel-cta-dock" style="background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(255,255,255,0.1); padding: 24px; border-radius: 12px; margin-top: 40px; text-align: center;">
-  <h3 style="color: #38bdf8; margin-top: 0;">🧭 알파인컴 랩 3-Pillar 플라이휠 안내</h3>
-  <p style="color: #94a3b8; font-size: 0.95rem;">
-    시간가치의 마법을 활용하고, 단타의 알파를 월배당 커버드콜 금고로 안전하게 락인하세요.<br>
-    매일 아침 07:00 / 15:40 정시 발행되는 <b>1분 증시 시황 쇼츠</b>와 <b>토요일 정규 백테스팅</b>을 함께 구독하세요.
-  </p>
-  <a href="https://www.youtube.com/Alpha Income Lab?sub_confirmation=1" target="_blank" class="cta-button" style="display: inline-block; background: #10b981; color: #0b0f19; font-weight: 700; padding: 10px 24px; border-radius: 6px; text-decoration: none;">
-    유튜브 채널 무료 구독하기 ➔
-  </a>
-</div>
-
 
 ## 연계 리서치 (내부 참고 글)
 

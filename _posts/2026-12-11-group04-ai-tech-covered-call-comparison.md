@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+"
 date: "2026-12-11 09:19:13 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 분석
 tags: ["커버드콜", "미국 빅테크", "AI ETF", "490590", "483280", "474220", "480020", "분배금", "토탈리턴"]
@@ -10,7 +10,7 @@ slug: group04-ai-tech-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 490590.KS, 483280.KS, 474220.KS, 480020.KS, 381170.KS 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-10"
 image: "/assets/img/posts/group04_ai_tech_covered_call_comparison_202612.png"
-description: "미국 빅테크와 인공지능(AI) 밸류체인에 집중 투자하면서 월배당 인컴을 추구하는 국내 상장 미국 빅테크·AI 커버드콜 4대장(RISE 미국AI밸류체인데일리고정커버드콜, KODEX 미국AI테크TOP10타겟커버드콜, TIGER 미국테크TOP10타겟커버드콜, ACE..."
+description: "[2026년 12월] 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+ — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(테마 라운드업 참고용)]</strong> 본 분석의 4종 ETF(<code>490590</code>, <code>483280</code>, <code>474220</code>, <code>480020</code>)는 AI 밸류체인, AI테크TOP10, 미국테크TOP10, 빅테크7+ 등 <strong>서로 다른 기초지수와 구성 종목</strong>을 보유합니다. 함께 제시된 본주(<code>381170</code> 등)는 4종의 공통 1:1 본주가 아니라 빅테크 시장 흐름을 가늠하기 위한 <strong>참고 기준선</strong>이며, 각 상품의 섹터 집중도 차이를 함께 비교하는 데 목적이 있습니다.

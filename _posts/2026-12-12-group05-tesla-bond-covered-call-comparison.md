@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차"
 date: "2026-12-12 16:59:34 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 분석
 tags: ["커버드콜", "테슬라", "채권혼합", "475080", "0132K0", "0013R0", "TSLA", "분배금", "토탈리턴"]
@@ -10,7 +10,7 @@ slug: group05-tesla-bond-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 475080.KS, 0132K0.KS, 0013R0.KS, TSLA, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group05_tesla_bond_covered_call_comparison_202612.png"
-description: "개별 종목 중 가장 높은 변동성을 보이는 테슬라(Tesla, TSLA)의 옵션 프리미엄을 수취하면서, 전체 포트폴리오의 약 70%를 채권으로 채워 하방 위험을 완충하는 테슬라 채권혼합 커버드콜 3파전(KODEX 테슬라커버드콜채권혼합액티브, PLUS..."
+description: "[2026년 12월] 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(채권혼합형 참고 비교)]</strong> 본 분석의 3종 ETF(<code>475080</code>, <code>0132K0</code>, <code>0013R0</code>)는 테슬라 단일주식에 <strong>국채/채권 70~80%가 혼합</strong>된 구조이며, 상품마다 주식:채권 비중(20:80 vs 30:70)과 채권 만기가 다릅니다. 따라서 차트와 표에 함께 표시된 테슬라(TSLA)는 1:1 복제 대상이 아닌 <strong>기초주식 변동성 참고용</strong>으로 해석하시기 바랍니다.

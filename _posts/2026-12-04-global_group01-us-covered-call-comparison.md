@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX vs SPYI vs XYLD vs JEPI — 동적 옵션 vs ELN"
 date: "2026-12-04 10:12:55 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
 tags: ["알파인컴 랩", "미국커버드콜", "GPIX", "SPYI", "JEPI", "XYLD", "S&P500", "백테스팅"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-02"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공시 시스템 (sec.gov)", "Cboe Global Markets 옵션 규격 (cboe.com)", "Goldman Sachs·NEOS·JPMorgan·Global X 공식 ETF 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 투자설명서)", "https://www.cboe.com (Cboe S&P 500 옵션 및 BuyWrite 지수 규격)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
 image: "/assets/img/posts/global_group01_sp500_covered_call_comparison_ko_v2.png"
-description: "2026년 12월 현재 미국 증시에 상장된 대표 S&P 500 커버드콜 ETF 4대장(JEPI, SPYI, GPIX, XYLD)의 합산 순자산(AUM)은 약 680억 달러(원화 약 90조 원 이상)를 넘어섰습니다. 국내 투자자들의 미국 직투 및 연금 계좌에서도..."
+description: "[2026년 12월] 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX vs SPYI vs XYLD vs JEPI — 동적 옵션 vs ELN — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>SPYI</code>, <code>GPIX</code>, <code>XYLD</code>는 S&amp;P 500 지수를 직접 추종하지만, <strong>JEPI는 액티브 저변동성 주식 바스켓에 ELN을 결합</strong>한 구조여서 <code>SPY</code>와 보유 종목 비중이 다릅니다. 본주 <code>SPY</code> 대비 분석 시 <code>JEPI</code>의 방어적 주식 선별 효과가 함께 반영되어 있음을 감안하시기 바랍니다.

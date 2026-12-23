@@ -2,7 +2,7 @@
 layout: post
 title: "[차트이론] 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘"
 date: "2026-12-02 17:21:03 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 차트이론
 tags: ["알파인컴 랩", "차트이론", "이동평균선", "정배열", "역배열", "20일선", "60일수급선"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-02"
 sources: ["한국거래소(KRX) 시장 거래일 기준 및 지수 산출 규격 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 03)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 영업일 및 시계열 가격 기준)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 분기·반기 실적 주기 기준)"]
 image: "/assets/img/posts/chart_session03_ma_timeframe_psychology_matrix.png"
-description: "차트를 처음 펼쳤을 때 캔들 사이를 가로지르는 알록달록한 선들이 바로 이동평균선(Moving Average, MA)입니다. 많은 시장 참여자가 이동평균선을 단순히 과거 주가의 평균치로만 여기거나, 반대로 두 선이 교차하는 골든크로스 신호만 보고 기계적으로..."
+description: "[차트이론] 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 골든크로스 하나만 보고 매수했다가 고점에 물려 본 경험, 한 번쯤 있으실 겁니다. <strong>이동평균선 (Moving Average, MA)</strong>을 단순한 과거 주가 평균이나 교차 신호로만 보면 후행성에 휘둘리기 쉽습니다. 진짜 핵심은 이동평균선이 <strong>특정 기간 동안 그 종목을 사 모은 참여자들의 평균 매입 단가(손익분기점)</strong>를 비추는 선이라는 데 있습니다.

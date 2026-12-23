@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)"
 date: "2026-12-14 18:48:30 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 분석
 tags: ["커버드콜", "미국30년국채", "TLT", "476550", "481060", "473330", "472830", "환헤지", "환노출"]
@@ -10,7 +10,7 @@ slug: group07-tlt-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 476550.KS, 481060.KS, 473330.KS, 472830.KS, TLT, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group07_tlt_covered_call_comparison_202612.png"
-description: "미국 20년 이상 장기국채(TLT)를 기초자산으로 매월 0.7% ~ 1% 수준의 분배금을 지급하는 미국 30년 장기국채 커버드콜 4대장(TIGER 미국30년국채커버드콜액티브(H), KODEX 미국30년국채타겟커버드콜(합성 H), SOL..."
+description: "[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출) — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치(환헤지 차이)]</strong> 본 분석의 4종 ETF(<code>476550</code>, <code>481060</code>, <code>473330</code>, <code>472830</code>)는 기초자산이 모두 미국 30년 장기국채로 동일합니다. 단, <code>476550</code>·<code>481060</code>은 <strong>환헤지(H)</strong> 상품이고 <code>473330</code>·<code>472830</code>은 <strong>환노출</strong> 상품이므로, 성과 차이는 옵션 전략뿐 아니라 원/달러 환율 변동 반영 여부가 크게 작용한다는 점을 유의하시기 바랍니다.

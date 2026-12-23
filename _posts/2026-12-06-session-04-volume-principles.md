@@ -2,7 +2,7 @@
 layout: post
 title: "[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법"
 date: "2026-12-06 08:56:31 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 차트이론
 tags: ["알파인컴 랩", "차트이론", "거래량", "거래대금", "OBV", "다이버전스", "가짜돌파"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-03"
 sources: ["한국거래소(KRX) 정보데이터시스템 월별 일평균 거래대금 통계 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "조셉 그랜빌(Joseph E. Granville), OBV(On-Balance Volume) 산출 규격", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 04)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 거래대금 및 거래량 통계)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 유동성 및 공시 기준)"]
 image: "/assets/img/posts/chart_session04_volume_4rules_matrix.png"
-description: "지난 제3강 이동평균선에서 살펴본 이동평균선이 시장 참여자들의 '평균 매입 단가'를 보여준다면, 거래량(Volume)과 거래대금(Trading Value)은 그 가격대에 실제로 얼마나 많은 자금이 투입되었는지를 증명하는 지표입니다. 한국거래소(KRX) 통계에..."
+description: "[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 이동평균선이 참여자들의 '평균 매입 단가'를 보여준다면, <strong>거래량(Volume)과 거래대금(Trading Value)</strong>은 그 가격에 실제로 얼마만큼의 현금이 실렸는지 증명하는 영수증입니다. 앞선 [제3강 이동평균선](https://stock.ideaspot360.com/category/chart/session-03-moving-averages-trend)을 실제 차트에 대입할 때 가장 먼저 같이 봐야 할 지표이기도 합니다. 한국거래소(KRX) 집계 기준 2026년 코스피 일평균 거래대금은 3월(<code>32조 2,340억 원</code>)·6월(<code>약 50조 3,471억 원</code>) 고점 대비 11월 <code>17조 7,784억 원</code>까지 줄었습니다. 유동성이 얇아질수록 캔들 모양만 믿기보다 거래량과 거래대금으로 자금 유입을 먼저 확인해야 속임수를 줄일 수 있습니다.

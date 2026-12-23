@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석"
 date: "2026-12-13 10:01:20 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
 tags: ["미국 커버드콜", "채권 커버드콜", "TLTW", "LQDW", "BNDI", "HYGW", "해외 직투", "세금 절세"]
@@ -10,7 +10,7 @@ slug: global_group06-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — TLTW, LQDW, BNDI, HYGW, TLT, HYG, LQD, AGG 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — BlackRock iShares 및 NEOS 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group06_bond_buywrite_comparison_ko_202612.png"
-description: "고금리 장기화와 채권 금리 변동성 속에서 장기 국채나 회사채에 콜옵션(또는 SPX 풋 스프레드)을 매도해 월간 현금흐름을 창출하는 미국 채권 BuyWrite 커버드콜 4대장(TLTW, LQDW, BNDI, HYGW)의 최근 1년(2025-12-11 ~..."
+description: "[2026년 12월] 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(이종 채권 비교)]</strong> 본 분석의 4종은 <strong>장기국채(TLTW), 투자등급 회사채(LQDW), 종합채권+SPX풋(BNDI), 하이일드 채권(HYGW)</strong>으로 금리 듀레이션과 신용위험이 모두 다릅니다. 함께 표시된 <code>TLT</code>는 1:1 본주가 아닌 <strong>미국 장기국채 금리 흐름 참고 기준선</strong>으로 해석하시기 바랍니다.

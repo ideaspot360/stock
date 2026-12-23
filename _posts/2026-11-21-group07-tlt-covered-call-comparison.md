@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 11월] 미국 30년 국채 커버드콜 4대장 실측 비교: TIGER vs KODEX vs SOL vs RISE"
 date: "2026-11-21 18:42:52 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 분석
 categories: ["커버드콜 분석"]

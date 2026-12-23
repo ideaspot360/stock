@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석"
 date: "2026-12-16 17:39:40 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
 tags: ["미국 커버드콜", "러셀2000", "소형주 ETF", "RYLD", "IWMI", "RDTE", "IWMY", "해외 직투", "세금 절세"]
@@ -10,7 +10,7 @@ slug: global_group09-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, RDTE, IWMY, IWM, KRW=X 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Global X, NEOS, Roundhill, Defiance 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group09_russell_income_comparison_ko_202612.png"
-description: "미국 대형 기술주(나스닥 100·S&P 500)에 편중된 서학개미의 인컴 포트폴리오를 중소형주 영역으로 확장해 주는 러셀 2000 소형주 커버드콜 4대장(RYLD, IWMI, RDTE, IWMY)의 최근 1년(2025-12-11 ~ 2026-12-10..."
+description: "[2026년 12월] 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>)는 모두 미국 중소형주 대표 지수인 <strong>러셀 2000(Russell 2000)</strong>을 기초자산으로 삼습니다. 따라서 본주 <code>IWM</code> 대비 성과 차이는 순수하게 옵션 만기(월간 vs 0DTE/위클리)와 매도 전략 차이에서 비롯된 결과로 해석하실 수 있습니다.

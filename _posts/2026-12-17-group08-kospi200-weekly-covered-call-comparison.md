@@ -17,7 +17,7 @@ fact_check_sources:
   - "https://www.soletf.com"
   - "https://www.tigeretf.com"
 verification_date: "2026-12-14"
-description: "국내 상장 커버드콜 시장에서 단일 상품 기준 최대 순자산 규모를 형성하고 있는 전장은 단연 코스피 200 위클리 커버드콜 섹터입니다. 매월 한 번 만기가 도래하는 전통 월간 옵션 대신 매주 두 차례 돌아오는 위클리(주간) 옵션을 매도해 프리미엄 수취 빈도를..."
+description: "국내 코스피 200 위클리 커버드콜 4종(KODEX 498400, RISE 475720, SOL 0167B0, TIGER 0104N0)과 본주 KODEX 200(069500)의 공통 상장 구간 실측 수익률, 분배금 재투자 역복리 드래그, MDD를 객관적 데이터로 비교 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>498400</code>, <code>475720</code>, <code>0167B0</code>, <code>0104N0</code>)는 모두 국내 코스피 200 지수를 기초자산으로 사용합니다. 동일 지수 위에서 <strong>위클리 옵션 매도 비중·행사가(ATM/OTM)·목표 분배율</strong>에 따른 성과 차이를 1:1로 비교하기 위한 분석입니다.

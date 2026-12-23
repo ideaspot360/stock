@@ -19,7 +19,7 @@ fact_check_sources:
   - "https://indexes.nasdaqomx.com (Nasdaq Global Indices - Nasdaq 100 15% Daily Covered Call Index Methodology)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/486290_comparison.png"
-description: "기술주 중심의 나스닥 100 지수에 투자하면서도 연 15% 수준의 높은 월배당 현금흐름을 기대하는 투자자들에게 TIGER 미국나스닥100타겟데일리커버드콜(486290)은 국내 상장 커버드콜 중 가장 큰 규모(순자산 2조 5천억 원 이상)를 형성하고 있는 대표적인..."
+description: "TIGER 미국나스닥100타겟데일리커버드콜의 1년 실측 종합수익률(TR), 누적 분배금, 샤프 지수, 최대 낙폭(MDD)을 본주와 1:1 비교하고 옵션 구조의 원인을 정밀 분석합니다."
 ---
 
 순자산 2조 5천억 원을 넘는 국내 최대 규모 커버드콜 <code>TIGER 미국나스닥100타겟데일리커버드콜 (486290)</code>은 나스닥 100 위에서 연 15% 목표 프리미엄을 노립니다. 변동성이 큰 기술주 지수에 데일리 옵션을 얹었을 때 지난 1년 실측 총수익(TR)과 주가 방어력이 어땠는지 본주와 나란히 검증했습니다.

@@ -2,7 +2,7 @@
 layout: post
 title: "[차트이론] 캔들의 해부학: 시가·종가와 꼬리가 말해주는 매수·매도 세력의 치열한 공방 심리"
 date: "2026-11-23 09:09:45 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 차트이론
 categories: ["차트이론"]
@@ -24,7 +24,7 @@ fact_check_sources:
   - "Charles D. Kirkpatrick II, Julie R. Dahlquist, 'Technical Analysis: The Complete Resource for Financial Market Technicians'"
   - "Steve Nison, 'Japanese Candlestick Charting Techniques'"
 image: "/assets/img/posts/chart_session01_candlestick_anatomy.png"
-description: "장중 HTS나 MTS 화면에서 붉은색 장대양봉이 수직으로 치솟을 때, 수많은 개인 투자자들은 극심한 포모(FOMO, 고립공포감)에 사로잡혀 무의식적으로 시장가 매수 버튼에 손을 얹습니다. '지금 올라타지 않으면 오늘 상한가를 놓친다'는 심리적 압박감은 이성을..."
+description: "빨간색 양봉의 외형에 속아 고점에 물리는 데이트레이더를 위한 캔들 해부학. 시가·종가의 주체별 형성 심리와 윗꼬리가 폭로하는 매도 세력의 가격 거부 메커니즘, 그리고 10이평선 눌림목과 연계한 -1.5% 기계적 칼손절 생존 원칙을 심층 분석합니다."
 ---
 
 빨간 장대양봉을 뒤쫓아 눌렀는데 마감 후 열어 보니 계좌가 파랗게 질려 있는 날이 있습니다. 캔들의 색깔만 보고 들어갔다가 긴 윗꼬리 매도벽을 그대로 받아낸 탓입니다. 캔들은 단순한 막대그래프가 아니라 장중 6시간 30분 동안 매수·매도가 싸워 남긴 기록입니다. 시가·종가·고가·저가가 품은 심리적 위계와 가격 거부(Price Rejection) 흔적을 읽는 법부터 정리했습니다.

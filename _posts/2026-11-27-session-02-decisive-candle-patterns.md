@@ -2,7 +2,7 @@
 layout: post
 title: "[차트이론] 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석"
 date: "2026-11-27 16:56:36 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 차트이론
 categories: ["차트이론"]
@@ -24,7 +24,7 @@ fact_check_sources:
   - "John J. Murphy, 'Technical Analysis of the Financial Markets'"
   - "Steve Nison, 'Japanese Candlestick Charting Techniques'"
 image: "/assets/img/posts/chart_session02_decisive_candle_patterns.png"
-description: "시중 주식 서적이나 기술적 분석 입문서를 읽은 초보 트레이더들이 실전 매매에서 가장 빈번하게 겪는 비극 중 하나는 '배운 대로 했는데 정반대의 결과가 나온다'는 좌절감입니다. 교과서에 적힌 대로 아래로 길게 꼬리를 달고 올라온 망치형(Hammer) 캔들을 확인한..."
+description: "동일한 외형이라도 위치에 따라 정반대의 결과를 낳는 캔들의 비밀. 장대양봉·망치형·교수형·십자도지의 심리학적 역학과 세력의 휩소(속임수) 판독법, 그리고 익일 시가 지지 룰과 -1.5% 기계적 칼손절 생존 헌법을 심층 분석합니다."
 ---
 
 교과서에서 본 망치형 캔들을 믿고 들어갔다가 다음 날 갭하락을 맞은 적이 있다면, 십중팔구 모양만 보고 <strong>위치 (Location)와 직전 추세</strong>를 놓쳤기 때문입니다. 존 머피가 지적했듯 같은 짧은 몸통·긴 아랫꼬리라도 하락 추세 끝에서는 매수 방어(망치형)지만, 급등 끝자락에서는 첫 균열(교수형)로 뒤바뀝니다.

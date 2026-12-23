@@ -19,7 +19,7 @@ fact_check_sources:
   - "https://indexes.nasdaqomx.com (Nasdaq Global Indices - Nasdaq-100 Daily Covered Call 101 Index Methodology)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/494300_comparison.png"
-description: "KODEX 미국나스닥100데일리커버드콜OTM(494300)은 나스닥 100 지수를 추종하면서 매일 외가격(OTM) 콜옵션을 매도하여 연 20% 내외의 높은 분배 재원을 확보하도록 설계된 대표적인 데일리 커버드콜 ETF입니다. 1일 만기(0DTE) 옵션을 활용하여..."
+description: "KODEX 미국나스닥100데일리커버드콜OTM의 1년 실측 종합수익률(TR), 누적 분배금, 샤프 지수, 최대 낙폭(MDD)을 본주와 1:1 비교하고 옵션 구조의 원인을 정밀 분석합니다."
 ---
 
 매일 외가격(OTM) 콜옵션을 매도해 연 20% 안팎 분배 재원을 만드는 <code>KODEX 미국나스닥100데일리커버드콜OTM (494300)</code>은 상방 참여 기회를 매일 다시 열어둔다는 점이 특징입니다. <code>2025-11-13 ~ 2026-11-13</code> 1년간 본주(<code>TIGER 미국나스닥100</code>) 대비 총수익(TR), 현금 분배액, 원금 잠식 여부를 실측했습니다.

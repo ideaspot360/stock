@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측"
 date: "2026-12-11 17:21:19 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
 tags: ["미국 커버드콜", "0DTE", "주배당 ETF", "QDTE", "XDTE", "QQQY", "WDTE", "해외 직투", "세금 절세"]
@@ -10,7 +10,7 @@ slug: global_group04-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — QDTE, XDTE, QQQY, WDTE, QQQ, SPY 일별 종가 및 주배당 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Roundhill 및 Defiance ETF 공식 투자설명서)"]
 verification_date: "2026-12-10"
 image: "/assets/img/posts/global_group04_0dte_comparison_ko_202612.png"
-description: "미국 옵션 시장의 패러다임을 바꾼 당일 만기(0DTE: Zero Days to Expiration) 초단기 옵션을 활용해 매주(연 52회) 분배금을 지급하는 미국 0DTE 초고배당 커버드콜 4대장(QDTE, XDTE, QQQY, WDTE)의 최근..."
+description: "[2026년 12월] 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 이중 본주 매칭(2:2)]</strong> 본 분석은 초단기 0DTE 옵션 ETF 4종을 비교하며, 기초지수가 2개 그룹으로 나뉩니다. <strong>QDTE·QQQY는 나스닥 100(QQQ)</strong>, <strong>XDTE·WDTE는 S&amp;P 500(SPY)</strong>을 추종하므로, 각각 대응되는 본주(<code>QQQ</code> 및 <code>SPY</code>)와 짝지어 성과를 해석하시기 바랍니다.

@@ -2,7 +2,7 @@
 layout: post
 title: "[커버드콜 이론 04] 세타(Theta) 감가상각의 비선형 절벽: 시간이 흐를수록 가속되는 가치 증발"
 date: "2026-12-05 18:19:26 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 이론
 tags: ["알파인컴 랩", "커버드콜이론", "세타", "Theta", "시간가치소멸", "0DTE", "블랙숄즈"]
@@ -11,7 +11,7 @@ verification_date: "2026-12-02"
 sources: ["Cboe Global Markets Options Specifications & 0DTE Microstructure (cboe.com)", "Black-Scholes-Merton Option Pricing Model (Continuous-Time Greeks)", "알파인컴 랩 커버드콜 이론 마스터 커리큘럼 (Episode 04)"]
 fact_check_sources: ["https://www.cboe.com (Cboe Global Markets 옵션 만기 및 0DTE 시장 규격)", "https://data.krx.co.kr (한국거래소 파생상품시장 옵션 최종거래일 규격)"]
 image: "/assets/img/posts/theory_session04_theta_decay_cliff.png"
-description: "커버드콜 ETF가 매달 높은 현금 분배금을 지급할 수 있는 핵심 원천은 무엇일까요? 주식을 단순히 보유할 때와 달리, 콜옵션을 매도(Short Call)한 포지션은 기초자산 가격이 제자리에 머물러도 시간이 흐를수록 옵션 프리미엄이 녹아내리며 확정적인 이익이..."
+description: "[커버드콜 이론 04] 세타(Theta) 감가상각의 비선형 절벽: 시간이 흐를수록 가속되는 가치 증발 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 주가가 제자리에 머물러도 커버드콜 ETF가 매달 분배금을 쌓을 수 있는 비결은 무엇일까요? 콜옵션 매도(Short Call) 포지션에서는 주가 방향과 별개로 <strong>시간이 지날수록 옵션의 시간가치가 녹아내리며 그 소멸분(세타)이 수익으로 누적</strong>되기 때문입니다. (물론 주가가 급락하면 원금 손실이 이를 상쇄할 수 있습니다.) 시간 경과에 따른 옵션 가격 하락 속도를 재는 그릭스 지표가 바로 <strong>세타 (Theta, $$\Theta$$)</strong>입니다.

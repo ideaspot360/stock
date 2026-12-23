@@ -19,7 +19,7 @@ fact_check_sources:
   - "https://www.spglobal.com (S&P Dow Jones Indices - S&P 500 10% Daily Premium Covered Call Index Methodology)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/482730_comparison.png"
-description: "미국 증시의 대표 지수인 S&P 500에 투자하면서도 연 10% 안팎의 안정적인 월배당 현금흐름을 동시에 누리고자 하는 투자자들에게 TIGER 미국S&P500타겟데일리커버드콜(482730)은 출시 이후 꾸준한 관심을 받아온 상품입니다. 기존 전통적 커버드콜이 한..."
+description: "TIGER 미국S&P500타겟데일리커버드콜의 1년 실측 종합수익률(TR), 누적 분배금, 샤프 지수, 최대 낙폭(MDD)을 본주와 1:1 비교하고 옵션 구조의 원인을 정밀 분석합니다."
 ---
 
 S&amp;P 500에 투자하면서 연 10%대 월배당을 노리는 <code>TIGER 미국S&amp;P500타겟데일리커버드콜 (482730)</code>은 하루짜리 0DTE 옵션으로 월간 매도의 상방 소외를 줄이겠다는 설계입니다. 과연 지난 1년 실측에서 배당과 원금 보전 두 마리 토끼를 얼마나 지켜냈는지 본주와 대조해 보았습니다.

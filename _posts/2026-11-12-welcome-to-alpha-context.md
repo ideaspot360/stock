@@ -25,7 +25,7 @@ image: "/assets/images/author.png"
 
 안녕하세요, <strong>『알파인컴 랩』 (Alpha Income Lab)</strong>입니다.
 
-공개 시장 데이터와 정통 기술적 분석, 그리고 국내외 커버드콜 ETF 실측 백테스팅을 한곳에서 검증할 수 있도록 <strong>독립 금융 리서치 포털 ([stock.ideaspot360.com](https://stock.ideaspot360.com))</strong>을 운영합니다.
+공개 시장 데이터와 정통 기술적 분석, 그리고 국내외 커버드콜 ETF 실측 백테스팅을 한곳에서 검증할 수 있도록 <strong>독립 금융 리서치 포털 (<a href="https://stock.ideaspot360.com">stock.ideaspot360.com</a>)</strong>을 운영합니다.
 
 ---
 

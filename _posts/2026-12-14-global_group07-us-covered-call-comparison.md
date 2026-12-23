@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학"
 date: "2026-12-14 11:18:03 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 미국 커버드콜
 tags: ["미국 커버드콜", "YieldMax", "NVDY", "TSLY", "AMZY", "FBY", "해외 직투", "세금 절세"]
@@ -10,7 +10,7 @@ slug: global_group07-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, AMZY, FBY, NVDA, TSLA, AMZN, META 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Tidal Trust II / YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group07_single_stock_comparison_ko_202612.png"
-description: "미국 대형 기술주 단일 종목을 기초자산으로 합성 FLEX 옵션과 단기 콜옵션 매도를 결합해 기초가(2025-12-11) 기준 연 31% ~ 37%대 주배당을 지급하는 미국 단일주식 초고배당 커버드콜 4대장(NVDY, TSLY, AMZY, FBY)의 최근..."
+description: "[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 개별 단일주식 기초자산(참고용)]</strong> 본 분석의 4종 ETF는 각각 <strong>엔비디아(NVDY), 테슬라(TSLY), 아마존(AMZY), 메타(FBY)</strong>라는 서로 다른 단일주식을 기초자산으로 합니다. 단일 본주와 1:1로 비교하는 그룹이 아니라, 초고배당 단일주식 합성 커버드콜 전략이 개별 변동성에 따라 어떻게 작동하는지 비교하는 참고 분석입니다.

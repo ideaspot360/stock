@@ -20,7 +20,7 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BXM BuyWrite Index Methodology)"
   - "https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR - ETF Registration Statements)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
-description: "매월 중순 무렵 증권사 계좌로 입금되는 월배당 알림은 투자자에게 심리적 안정감을 제공합니다."
+description: "매달 지급되는 고배당 분배금의 이면에 존재하는 콜옵션 매도 계약 구조를 부동산 비유와 수학적 메커니즘을 통해 객관적으로 분석합니다. 상방 제한과 하방 노출, 그리고 원금 잠식(NAV Decay)의 구조적 특성을 해부합니다."
 image: "/assets/images/author.png"
 ---
 

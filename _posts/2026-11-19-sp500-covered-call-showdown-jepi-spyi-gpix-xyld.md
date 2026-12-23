@@ -22,7 +22,7 @@ fact_check_sources:
   - "https://www.cboe.com (Cboe - S&P 500 지수 옵션 거래량 및 섹션 1256 계약 규격)"
   - "대한민국 소득세법 제118조의2 (국외자산 양도소득의 범위) 및 조세특례제한법 제91조의18"
 image: "/assets/img/posts/group01_sp500_covered_call_comparison_v2.png"
-description: "월스트리트의 파생 결합형 인컴 ETF 시장은 최근 3년간 가파른 양적 성장을 기록했습니다. 미국 ETF 생태계 내에서 S&P 500 지수를 기반으로 콜옵션을 매도하는 커버드콜 전략의 총 순자산(AUM) 규모만 이미 680억 달러(한화 약 95조 원)를..."
+description: "미국 월스트리트 대표 S&P 500 커버드콜 ETF 4종의 1년 실측 백테스팅 데이터 분석. 단순 보유 vs 배당 재투자 복리 성과, 원화 환율 변동 영향, 그리고 해외 직투 양도세(22%) vs 국내 절세계좌(ISA/연금저축) 1:1 세무 비교 총결산."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>SPYI</code>, <code>GPIX</code>, <code>XYLD</code>는 S&amp;P 500 지수를 직접 추종하지만, <strong>JEPI는 액티브 저변동성 주식 바스켓에 ELN을 결합</strong>한 구조여서 <code>SPY</code>와 보유 종목 비중이 다릅니다. 본주 <code>SPY</code> 대비 분석 시 <code>JEPI</code>의 방어적 주식 선별 효과가 함께 반영되어 있음을 감안하시기 바랍니다.

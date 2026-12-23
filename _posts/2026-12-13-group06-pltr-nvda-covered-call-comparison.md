@@ -2,7 +2,7 @@
 layout: post
 title: "[2026년 12월] 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스"
 date: "2026-12-13 17:50:49 +09:00"
-status: RESERVED
+status: PUBLISHED
 platform: stock
 category: 커버드콜 분석
 tags: ["커버드콜", "팔란티어", "엔비디아", "채권혼합", "0040Y0", "0040X0", "0000D0", "PLTR", "NVDA"]
@@ -10,7 +10,7 @@ slug: group06-pltr-nvda-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 0040Y0.KS, 0040X0.KS, 0000D0.KS, PLTR, NVDA, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group06_pltr_nvda_covered_call_comparison_202612.png"
-description: "AI 소프트웨어와 반도체 대표 주도주인 팔란티어(Palantir, PLTR) 및 엔비디아(NVIDIA, NVDA) 단일 종목에 약 30% 비중으로 투자하고 나머지 70%를 채권으로 채운 팔란티어·엔비디아 채권혼합 커버드콜 3파전(SOL..."
+description: "[2026년 12월] 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스 — 공개 시장 데이터와 실측 수치를 바탕으로 구조·수익률·리스크를 분석합니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(이종 종목 혼합 참고용)]</strong> 본 분석은 AI 주도주 채권혼합 상품인 <strong>팔란티어 기반 2종(0040Y0, 0040X0)과 엔비디아 기반 1종(0000D0)</strong>을 한데 묶어 비교합니다. 기초 단일종목과 채권 비중이 서로 다르므로, 절대 수익률의 단순 우열보다 <strong>AI 대표 단일주 채권혼합 상품 간 방어력 및 인컴 구조 차이</strong>를 살피는 참고용 분석으로 보시기 바랍니다.

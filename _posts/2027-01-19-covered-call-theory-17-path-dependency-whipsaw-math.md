@@ -17,7 +17,7 @@ image: "/assets/img/posts/covered_call_theory_17_path_dependency_3paths.png"
 
 주식 단순 보유 전략은 마르코프 성질에 가까워, 중간에 어떤 출렁임을 겪었든 배당 재투자와 거래비용이 같다면 <strong>시작가 ($S_0$)</strong>와 <strong>종료가 ($S_T$)</strong>만으로 최종 누적 수익률이 결정됩니다. 반면 매월 콜옵션을 매도하고 만기마다 행사가를 새로 설정하는 커버드콜 전략은 <strong>경로 의존성 (Path Dependency)</strong>을 갖습니다. 같은 100으로 출발해 같은 100으로 돌아왔더라도, 중간에 V자 급락과 급등이 반복되면 계좌 원금이 계단식으로 훼손될 수 있습니다.
 
-똑같이 100에서 출발해 100으로 끝난 주가라도 중간에 V자 급락과 급등을 몇 번 거쳤느냐에 따라 커버드콜 계좌는 크게 깎일 수 있습니다. 먼저 그 비대칭 복리 훼손이 왜 생기는지 수식과 3가지 통제 경로(6개월)로 확인해 보고, 이어서 실제 <code>SPY</code>·<code>QQQ</code>·<code>^VIX</code>·<code>^VXN</code>·<code>^IRX</code> 12개월 월간 롤오버 시뮬레이션에서는 어떤 결과가 나왔는지 따져봅니다.
+먼저 그 비대칭 복리 훼손이 왜 생기는지 수식과 3가지 통제 경로(6개월)로 확인해 보고, 이어서 실제 <code>SPY</code>·<code>QQQ</code>·<code>^VIX</code>·<code>^VXN</code>·<code>^IRX</code> 12개월 월간 롤오버 시뮬레이션에서는 어떤 결과가 나왔는지 따져봅니다.
 
 ---
 

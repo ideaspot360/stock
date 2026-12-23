@@ -22,17 +22,17 @@ fact_check_sources:
 description: "안녕하세요, 『알파인컴 랩』(Alpha Income Lab, Alpha Income Lab)입니다."
 ---
 
-안녕하세요, **『알파인컴 랩』(Alpha Income Lab, [Alpha Income Lab](https://www.youtube.com/Alpha Income Lab))**입니다.
+안녕하세요, <strong>『알파인컴 랩』 (Alpha Income Lab)</strong>입니다.
 
-매일 장 마감 후 숨 가쁘게 전해드렸던 데일리 1분 쇼츠 시황에 이어, 구독자 및 투자자 여러분의 지속 가능한 계좌 성장과 실전 매매 독립을 위해 **공식 기술·리서치 블로그 ([stock.ideaspot360.com](https://stock.ideaspot360.com))**를 새 브랜드 체계에 맞춰 전면 개편하고 공식 출범을 선언합니다.
+공개 시장 데이터와 정통 기술적 분석, 그리고 국내외 커버드콜 ETF 실측 백테스팅을 한곳에서 검증할 수 있도록 <strong>독립 금융 리서치 포털 ([stock.ideaspot360.com](https://stock.ideaspot360.com))</strong>을 운영합니다.
 
 ---
 
-## 🏛️ 공식 브랜드 및 채널 비전 선언
+## 🏛️ 공식 브랜드 및 리서치 방향
 
-* **국문 공식 채널명**: **『알파인컴 랩』**
-* **영문 공식 채널명 & 핸들**: **`Alpha Income Lab` ([Alpha Income Lab](https://www.youtube.com/Alpha Income Lab))**
-* **공식 슬로건**:
+* <strong>국문 브랜드명</strong>: <strong>『알파인컴 랩』</strong>
+* <strong>영문 브랜드명</strong>: <code>Alpha Income Lab</code>
+* <strong>공식 슬로건</strong>:
   > **"시황으로 맥락을 읽고, 차트로 타점을 잡으며, 백테스팅으로 계좌를 지킨다."**  
   > *(부제: "감정이 아닌 데이터로 매매하고, 단기 매매의 알파를 월배당 캐시카우로 잠근다.")*
 

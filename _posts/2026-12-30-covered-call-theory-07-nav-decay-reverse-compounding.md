@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/QYLD/"
   - "https://finance.yahoo.com/quote/TSLY/"
 description: "초고배당 커버드콜 ETF에서 발생하는 손실 비대칭성과 역복리(Reverse Compounding) 메커니즘, SEC Rule 19a-1 자본반환(ROC)의 회계적 본질, 그리고 QQQ·JEPI·QYLD·TSLY 1년 실측 주가(NAV) 대 총수익(TR) 괴리를 수학적으로 해부합니다."
+image: "/assets/img/posts/cc_theory_07_nav_decay_math.png"
 ---
 
 월배당·주배당 커버드콜 ETF를 접하는 투자자들이 가장 빈번하게 마주하는 의문은 <strong>"연 20%~50%에 달하는 높은 분배율을 수령하고 있는데, 왜 계좌의 원금(순자산가치, NAV)은 시간이 갈수록 줄어드는가"</strong>입니다. 앞선 5편과 6편에서 살펴본 델타·감마의 상방 캡핑(Upside Capping)과 베가(Vega) 기반 변동성 매도 구조는, 기초자산이 상승 추세를 탈 때 수익을 제한하는 반면 하락 시에는 손실을 거의 그대로 흡수하는 비대칭 손익 구조를 만듭니다.

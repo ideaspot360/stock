@@ -25,6 +25,7 @@ fact_check_sources:
   - "Fisher Black & Myron Scholes (1973), 'The Pricing of Options and Corporate Liabilities', Journal of Political Economy"
   - "John C. Hull, 'Options, Futures, and Other Derivatives'"
   - "Lawrence G. McMillan, 'Options as a Strategic Investment'"
+image: "/assets/img/posts/theory_session03_option_pricing_decomposition.png"
 ---
 
 <div class="video-embed-banner" style="background: rgba(16, 185, 129, 0.1); border-left: 4px solid #10b981; padding: 16px; border-radius: 8px; margin-bottom: 24px;">

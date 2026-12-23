@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EKS11/"
   - "https://www.schwab.com/learn/story/fibonacci-retracements"
 description: "피보나치 수열과 황금비(0.618·1.618)에서 도출된 되돌림(0.236·0.382·0.500·0.618·0.786) 및 확장(1.272·1.618) 공식을 분해하고, SPY·삼성전자·코스피 1년 실제 파동에서의 지지·이탈 사례를 실측 검증합니다."
+image: "/assets/img/posts/chart_theory_11_fibonacci_anatomy.png"
 ---
 
 추세장에서 주가가 한 차례 강한 상승 파동을 그린 뒤 조정을 받을 때, 시장 참여자들이 가장 먼저 차트에 긋는 도구가 바로 **피보나치 되돌림** (Fibonacci Retracement)입니다. 이동평균선이 시간에 따른 평균 가격을 추적한다면, 피보나치는 순수하게 **파동의 고점($H$)과 저점($L$) 사이의 가격 진폭**을 수학적 황금 비율로 분할하여 눌림목 지지대와 목표가를 계측합니다.

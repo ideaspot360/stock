@@ -23,6 +23,7 @@ fact_check_sources:
   - "https://www.fss.or.kr (금융감독원 - 금융투자상품 거래 유의사항 및 리스크 관리 기준)"
   - "Charles D. Kirkpatrick II, Julie R. Dahlquist, 'Technical Analysis: The Complete Resource for Financial Market Technicians'"
   - "Steve Nison, 'Japanese Candlestick Charting Techniques'"
+image: "/assets/img/posts/chart_session01_candlestick_anatomy.png"
 ---
 
 장중 HTS나 MTS 화면에서 붉은색 장대양봉이 수직으로 치솟을 때, 수많은 개인 투자자들은 극심한 포모(FOMO, 고립공포감)에 사로잡혀 무의식적으로 시장가 매수 버튼에 손을 얹습니다. "지금 올라타지 않으면 오늘 상한가를 놓친다"는 심리적 압박감은 이성을 마비시키고 원칙 없는 추격 매수를 촉발합니다. 그러나 매수 체결 알림이 울리는 순간, 주가는 거짓말처럼 상승세를 멈추고 급격히 꺾여 내려앉으며 길게 늘어진 윗꼬리를 남기기 일쑤입니다. 장 마감 후 계좌를 열어보면 분명 붉은색 양봉으로 끝난 종목임에도 불구하고 당일 계좌에는 -5%에서 -8%에 달하는 치명적인 손실이 찍혀 있습니다.

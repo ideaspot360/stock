@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/XYLD/"
   - "https://finance.yahoo.com/quote/JEPI/"
 description: "풋-콜 패리티를 통해 커버드콜(BuyWrite)과 현금확보 풋매도(PutWrite)의 수학적 등가성을 증명하고, ^PUT·PBP·XYLD·JEPI·SPY 1년 실측 데이터와 연 4%·8%·12% 은퇴 인출 시뮬레이션으로 수익률 순서 위험(SORR)을 분석합니다."
+image: "/assets/img/posts/cc_theory_13_putwrite_vs_buywrite.png"
 ---
 
 개인 투자자와 증권사 계좌 규정에서는 흔히 **커버드콜** (Covered Call, 주식 보유 + 콜옵션 매도)을 '보수적 인컴 전략'으로, **현금확보 풋매도** (Cash-Secured Put, 단기 국채·현금 담보 + 풋옵션 매도)를 '위험한 파생 매도'로 다르게 분류합니다. 그러나 한스 스톨(Hans Stoll, 1969)이 정립한 **풋-콜 패리티** (Put-Call Parity) 방정식에 따르면, 동일한 기초자산·동일한 행사가·동일한 만기를 가진 두 전략의 만기 손익 곡선은 수학적으로 완전히 동일합니다 [출처: Cboe / CFA Institute].

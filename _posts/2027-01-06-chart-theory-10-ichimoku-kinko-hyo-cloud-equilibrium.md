@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005930.KS/"
   - "https://www.investopedia.com/terms/i/ichimoku-cloud.asp"
 description: "호소다 고이치의 9·26·52 시간론에서 출발한 일목균형표 5대 균형선의 수학적 구조, 삼역호전·삼역역전 판별 기준, 그리고 코스피·삼성전자 1년 일봉 구름대 구간별 실측 통계를 분석합니다."
+image: "/assets/img/posts/chart_theory_10_ichimoku_anatomy.png"
 ---
 
 이동평균선이 일정 기간의 종가를 산술 평균해 추세의 중심을 따라가는 지표라면, **일목균형표** (Ichimoku Kinko Hyo)는 고가와 저가의 **중간값** (Midpoint)을 시간축의 과거와 미래로 동시에 투영해 '한눈에 시장의 균형 상태를 파악하는' 입체적 차트 체계입니다. 1930년대 후반 일본의 경제 저널리스트 호소다 고이치(필명 일목산인)가 고안해 1969년 정식 출간한 이 기법은, 당시 주 6일제 거래 달력을 반영한 <strong>9일(1.5주)·26일(1개월)·52일(2개월)</strong>의 시간론을 핵심 골격으로 삼고 있습니다.

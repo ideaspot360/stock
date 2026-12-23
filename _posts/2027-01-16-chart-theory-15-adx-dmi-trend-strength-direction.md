@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005930.KS/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "J. 웰스 와일더의 방향성 지수(DMI: +DI, -DI)와 평균방향성지수(ADX) 공식을 단계별로 해부하고, 최근 1년 코스피(^KS11)·삼성전자(005930.KS)·S&P 500(SPY) 실측 데이터를 통해 횡보 구간(ADX < 20)과 강한 추세 구간(ADX ≥ 25)의 비중 및 일간 진폭 차이를 검증합니다."
+image: "/assets/img/posts/chart_theory_15_adx_dmi_kospi.png"
 ---
 
 이동평균선 교차나 돌파 매매 같은 추세 추종 기법이 실전에서 가장 자주 손실을 보는 구간은 '추세가 없는 박스권 횡보장'입니다. 반대로 오실레이터 역추세 기법이 크게 깨지는 구간은 '방향이 한쪽으로 강하게 쏠린 추세장'입니다. 결국 기술적 분석의 첫 번째 질문은 "오를까, 내릴까?"가 아니라 <strong>"지금 시장에 추세가 존재하는가?"</strong>여야 합니다.

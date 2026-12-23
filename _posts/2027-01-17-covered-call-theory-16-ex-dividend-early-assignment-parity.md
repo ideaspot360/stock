@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EVIX/"
   - "https://finance.yahoo.com/quote/%5EIRX/"
 description: "미국형 콜옵션의 배당락 전일 조기행사(Early Assignment) 수학적 조건을 풋-콜 패리티 부등식으로 도출하고, 최신 SPY 실측 주가·배당금·내재변동성·금리 모수를 대입해 행사가 및 만기별 조기행사 위험 구간을 정량 검증합니다."
+image: "/assets/img/posts/covered_call_theory_16_exdiv_mechanics_cards.png"
 ---
 
 국내 상장 코스피200 옵션이나 대부분의 주가지수 옵션은 만기일에만 행사할 수 있는 **유럽형 옵션** (European Option)이지만, 미국 개별 주식과 `SPY`·`QQQ` 등 미국 상장 ETF 옵션은 만기 전 언제든 행사할 수 있는 **미국형 옵션** (American Option)입니다. 따라서 해외 자산에 직접 커버드콜을 구축하거나 미국 옵션 구조를 이해할 때는 <strong>"만기 전인데도 갑자기 주식이 매도(조기 배정)될 수 있는가?"</strong>라는 질문을 반드시 짚고 넘어가야 합니다.

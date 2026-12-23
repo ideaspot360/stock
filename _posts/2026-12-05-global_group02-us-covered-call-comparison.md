@@ -10,6 +10,7 @@ slug: global_group02-us-covered-call-comparison
 verification_date: "2026-12-03"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공시 시스템 (sec.gov)", "Cboe Global Markets NDX 옵션 규격 (cboe.com)", "JPMorgan·NEOS·Goldman Sachs·Global X 공식 ETF 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-02 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 투자설명서)", "https://www.cboe.com (Cboe 나스닥 100 옵션 및 BuyWrite 지수 규격)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
+image: "/assets/img/posts/global_group02_nasdaq100_covered_call_comparison_ko_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>QQQI</code>, <code>GPIQ</code>, <code>QYLD</code>는 나스닥 100 지수를 기초로 하지만, <strong>JEPQ는 액티브 나스닥 100 선별 바스켓 + ELN</strong> 구조입니다. 따라서 <code>QQQ</code>를 공통 본주로 보되, <code>JEPQ</code>는 매니저의 종목 비중 조절 효과가 포함된 결과로 이해하시기 바랍니다.

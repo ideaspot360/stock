@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.soletf.co.kr (SOL 200커버드콜액티브 0262Y0 공시)"
   - "Naver Finance & Yahoo Finance Historical Close & Dividend Ledger (2026-11-10 ~ 2026-12-14)"
 description: "국내 코스피 200 액티브 커버드콜 4종(0219E0·0262B0·0210E0·0262Y0)의 공통 상장 기간 1:1 실측 총수익률, 월중·월말 분배 구조 및 재투자 성과를 비교 분석합니다."
+image: "/assets/img/posts/group09_kospi200_active_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

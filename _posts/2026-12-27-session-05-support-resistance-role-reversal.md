@@ -10,6 +10,7 @@ fact_check_sources:
   - "https://school.stockcharts.com/doku.php?id=chart_analysis:support_and_resistance (John J. Murphy Support, Resistance & Role Reversal)"
   - "https://finance.yahoo.com/quote/069500.KS/ (KODEX 200 Historical Close & Volume 2026-06-15 ~ 2026-12-15)"
 description: "지지선과 저항선이 형성되는 시장 참여자의 심리 역학(후회·본전 심리), 극성 전환(Role Reversal) 원리, 그리고 KODEX 200 실측 거래량 매물대(Volume Profile)를 분석합니다."
+image: "/assets/img/posts/chart_05_role_reversal_diagram.png"
 ---
 
 지난 4편에서 우리는 "거래량은 가격에 선행한다"는 기술적 분석의 대원칙을 살펴보았습니다. 그렇다면 그 거래량이 **특정 가격대에 집중적으로 쌓였을 때** 차트 위에는 어떤 흔적이 남을까요? 바로 기술적 분석의 가장 기초이자 실전 매매의 뼈대인 <strong>지지선(Support)</strong>과 <strong>저항선(Resistance)</strong>입니다.

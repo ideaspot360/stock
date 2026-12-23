@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.globalxetfs.com/funds/xyld/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "커버드콜 ETF의 옵션 매도 주기(데일리·위클리·먼슬리)와 행사가(ATM vs OTM)·매도비중 설계가 블랙-숄즈 세타/감마 물리학 및 실제 S&P 500 1년 성과(SPY, ISPY, SPYI, JEPI, XYLD)에 미치는 영향을 수학적으로 비교 분석합니다."
+image: "/assets/img/posts/cc_theory_08_tenor_payoff_math.png"
 ---
 
 같은 S&P 500 지수를 기초자산으로 삼는 커버드콜 ETF라 하더라도, 옵션 만기 주기(Tenor)와 행사가(Moneyness)·매도 비중(Overwrite Ratio)을 어떻게 설계하느냐에 따라 총수익(TR)과 주가(NAV) 방어력은 전혀 다른 궤적을 그립니다. 과거 전통적인 커버드콜 상품이 **월물** (30DTE) **등가격** (ATM) **100% 매도** 일변도였다면, 최근 시장은 **위클리** (7DTE), **데일리** (0DTE/1DTE), 그리고 **목표 프리미엄 기반 부분 매도 및 콜 스프레드** (Call Spread) 구조로 빠르게 다변화되었습니다 [출처: Global X / ProShares / NEOS].

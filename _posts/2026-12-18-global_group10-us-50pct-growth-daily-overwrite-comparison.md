@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.globalxetfs.com/funds/djia/"
   - "Yahoo Finance Historical Price & Dividend Data (2025-12-15 ~ 2026-12-11)"
 description: "미국 50% 성장참여형(QYLG·XYLG), 데일리 오버라이트(ISPY), 다우30 100% ATM(DJIA) 커버드콜 ETF 4종의 1년 실측 총수익률과 연말 분배금 배당락 구조를 비교합니다."
+image: "/assets/img/posts/global_group10_us_50pct_overwrite_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

@@ -24,6 +24,7 @@ fact_check_sources:
   - "https://finance.yahoo.com (Yahoo Finance - JEPQ, QQQI, GPIQ, QYLD, QQQ 2025.11~2026.11 251거래일 일별 수정주가)"
   - "https://www.cboe.com (Cboe - 나스닥 100 지수 옵션 거래 규격 및 Section 1256 계약 명세)"
   - "대한민국 소득세법 제118조의2 (국외자산 양도소득의 범위) 및 조세특례제한법 제91조의18"
+image: "/assets/img/posts/group02_us_nasdaq_covered_call_comparison.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>QQQI</code>, <code>GPIQ</code>, <code>QYLD</code>는 나스닥 100 지수를 기초로 하지만, <strong>JEPQ는 액티브 나스닥 100 선별 바스켓 + ELN</strong> 구조입니다. 따라서 <code>QQQ</code>를 공통 본주로 보되, <code>JEPQ</code>는 매니저의 종목 비중 조절 효과가 포함된 결과로 이해하시기 바랍니다.

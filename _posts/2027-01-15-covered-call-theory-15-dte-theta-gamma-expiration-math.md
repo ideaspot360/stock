@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EVIX/"
   - "https://finance.yahoo.com/quote/%5EIRX/"
 description: "블랙-숄즈 모형과 시간의 제곱근 법칙(√T)을 바탕으로 먼슬리(30DTE)·격주(14DTE)·위클리(7DTE)·초단기(1DTE) ATM 콜옵션의 세타 수확 속도와 감마 리스크 폭발을 정밀 비교하고, 최근 1년 SPY 수익률 돌파 빈도를 실측 검증합니다."
+image: "/assets/img/posts/covered_call_theory_15_dte_theta_gamma.png"
 ---
 
 커버드콜 ETF 시장은 전통적인 월간 만기(먼슬리, `30DTE`) 중심에서 주간 만기(위클리, `7DTE`)와 초단기(`1DTE`·`0DTE`) 옵션 매도 구조로 빠르게 진화했습니다. 투자자들이 초단기 만기 상품에 열광하는 이유는 단순합니다. <strong>"한 달에 한 번 파는 것보다 매주·매일 만기가 돌아오는 콜옵션을 팔면 시간가치(세타)를 훨씬 빨리 쓸어 담을 수 있지 않을까?"</strong>라는 직관 때문입니다.

@@ -9,6 +9,7 @@ tags: ["미국 커버드콜", "빅테크", "AI ETF", "FEPI", "AIPI", "YMAX", "YM
 slug: global_group05-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — FEPI, AIPI, YMAX, YMAG, QQQ 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — REX Shares 및 YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
+image: "/assets/img/posts/global_group05_ai_m7_comparison_ko_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(테마·재간접 혼합)]</strong> <code>FEPI</code>(FANG+ 동일가중), <code>AIPI</code>(AI 인프라), <code>YMAG</code>(M7 재간접), <code>YMAX</code>(60여 개 단일주식 ETF 재간접)는 <strong>포트폴리오 구성이 완전히 다릅니다.</strong> <code>QQQ</code>는 기술주 시장 대비 상대 성과를 참고하기 위한 <strong>참고 기준선</strong>이며, 각 상품의 고유한 분산/집중 리스크를 비교하는 데 목적이 있습니다.

@@ -23,6 +23,7 @@ fact_check_sources:
   - "https://www.fss.or.kr (금융감독원 - 초단기 데이트레이딩 위험 관리 및 자동감시주문 가이드라인)"
   - "John J. Murphy, 'Technical Analysis of the Financial Markets'"
   - "Steve Nison, 'Japanese Candlestick Charting Techniques'"
+image: "/assets/img/posts/chart_session02_decisive_candle_patterns.png"
 ---
 
 시중 주식 서적이나 기술적 분석 입문서를 읽은 초보 트레이더들이 실전 매매에서 가장 빈번하게 겪는 비극 중 하나는 "배운 대로 했는데 정반대의 결과가 나온다"는 좌절감입니다. 교과서에 적힌 대로 아래로 길게 꼬리를 달고 올라온 망치형(Hammer) 캔들을 확인한 뒤 "바닥에서 강력한 매수세가 유입되었다"고 확신하며 전 재산을 베팅했으나, 다음 날 장 시작과 동시에 주가가 거대한 갭하락으로 곤두박질치며 -10% 이상의 궤멸적인 손실을 입는 사례가 부지기수입니다. 반대로 가파르게 치솟던 종목에서 고점 십자도지(Doji)가 발생했음에도 "상승 추세의 에너지가 살아있다"며 포지션을 붙들고 있다가 하루아침에 수개월간의 누적 수익금을 전량 시장에 반납하기도 합니다.

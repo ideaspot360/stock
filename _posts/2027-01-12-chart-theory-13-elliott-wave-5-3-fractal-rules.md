@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005930.KS/"
   - "https://www.investopedia.com/terms/e/elliottwavetheory.asp"
 description: "랄프 넬슨 엘리엇의 5파 충격·3파 조정 프랙탈 구조와 절대 불가침 3원칙, 피보나치 비율 가이드라인을 정리하고, 최근 1년 코스피(^KS11) 및 삼성전자(005930.KS) 일봉 실측 스윙 피벗을 통해 정량 검증합니다."
+image: "/assets/img/posts/chart_theory_13_elliott_anatomy.png"
 ---
 
 앞선 편에서 다우이론과 와이코프 사이클을 통해 시장의 큰 계절과 거래량 확인 원리를 살펴보았다면, 이제 그 계절 내부에서 **군중 심리의 리듬이 어떤 기하학적 단계로 확장되고 되돌려지는지** 해부할 차례입니다. 1930년대 회계사 랄프 넬슨 엘리엇이 정립한 **엘리엇 파동이론** (Elliott Wave Theory)은 금융 시장의 가격 변동을 무작위 소음이 아닌, 낙관과 비관의 집단 심리가 반복되는 <strong>5파 충격(Impulse)과 3파 조정(Correction)의 8파동 프랙탈 사이클</strong>로 설명합니다.

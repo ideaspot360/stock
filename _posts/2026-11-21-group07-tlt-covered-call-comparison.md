@@ -26,6 +26,7 @@ fact_check_sources:
   - "https://home.treasury.gov (U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates)"
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe TLT 2% OTM BuyWrite Index 및 옵션 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
+image: "/assets/img/posts/group07_tlt_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치(환헤지 차이)]</strong> 본 분석의 4종 ETF(<code>476550</code>, <code>481060</code>, <code>473330</code>, <code>472830</code>)는 기초자산이 모두 미국 30년 장기국채로 동일합니다. 단, <code>476550</code>·<code>481060</code>은 <strong>환헤지(H)</strong> 상품이고 <code>473330</code>·<code>472830</code>은 <strong>환노출</strong> 상품이므로, 성과 차이는 옵션 전략뿐 아니라 원/달러 환율 변동 반영 여부가 크게 작용한다는 점을 유의하시기 바랍니다.

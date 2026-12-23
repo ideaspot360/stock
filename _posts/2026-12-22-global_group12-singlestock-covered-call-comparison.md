@@ -10,6 +10,7 @@ fact_check_sources:
   - "https://www.yieldmaxetfs.com (AMDY, GOOY, APLY, MSFO 공식 공시)"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "AMD(AMDY)·구글(GOOY)·애플(APLY)·마이크로소프트(MSFO) 기반 싱글스탁 합성 커버드콜 4종의 1년 실측 총수익률, 주간 분배 전환 영향 및 한국 투자자 환율·절세 전략을 분석합니다."
+image: "/assets/img/posts/global_group12_singlestock_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

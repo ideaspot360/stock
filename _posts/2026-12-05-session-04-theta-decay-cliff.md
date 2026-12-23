@@ -10,6 +10,7 @@ slug: session-04-theta-decay-cliff
 verification_date: "2026-12-02"
 sources: ["Cboe Global Markets Options Specifications & 0DTE Microstructure (cboe.com)", "Black-Scholes-Merton Option Pricing Model (Continuous-Time Greeks)", "알파인컴 랩 커버드콜 이론 마스터 커리큘럼 (Episode 04)"]
 fact_check_sources: ["https://www.cboe.com (Cboe Global Markets 옵션 만기 및 0DTE 시장 규격)", "https://data.krx.co.kr (한국거래소 파생상품시장 옵션 최종거래일 규격)"]
+image: "/assets/img/posts/theory_session04_theta_decay_cliff.png"
 ---
 
 커버드콜 ETF가 매달 높은 현금 분배금을 지급할 수 있는 핵심 원천은 무엇일까요? 주식을 단순히 보유할 때와 달리, 콜옵션을 매도(Short Call)한 포지션은 기초자산 가격이 제자리에 머물러도 **시간이 흐를수록 옵션 프리미엄이 녹아내리며 확정적인 이익이 발생**합니다. 이때 시간의 경과에 따른 옵션 가격의 하락 속도를 측정하는 그릭스(Greeks) 지표가 바로 **세타(Theta, $$\Theta$$)**입니다.

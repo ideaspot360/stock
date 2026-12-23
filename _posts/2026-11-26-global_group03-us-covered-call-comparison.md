@@ -23,6 +23,7 @@ fact_check_sources:
   - "https://www.ftportfolios.com (First Trust - KNG S&P 500 배당귀족 타깃 인컴 지수 규격 및 배당 공시)"
   - "https://www.ishares.com (BlackRock iShares - BALI 액티브 대형주 프리미엄 인컴 포트폴리오 및 분배 원장)"
   - "https://www.cboe.com (시카고옵션거래소 - Cboe BuyWrite 지수 산출 방법론 및 옵션 오버레이 연구)"
+image: "/assets/img/posts/group03_us_dividend_growth_covered_call_comparison.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(배당성장·액티브 라운드업)]</strong> 본 분석의 4종(<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>)은 배당귀족 집중형, 퀀트 대형주, 기술성장주 등 <strong>서로 다른 액티브/인덱스 바스켓</strong>을 보유합니다. 함께 제시된 <code>SPY</code>(또는 <code>SCHD</code>)는 4종의 스타일 위치를 가늠하기 위한 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.

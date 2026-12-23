@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.alphatrends.net/"
   - "Shannon, B. (2023), Maximum Trading Gains with Anchored VWAP"
 description: "거래량 가중 평균 가격(VWAP)과 앵커드 VWAP(AVWAP), 표준편차 밴드(±1σ·±2σ)의 수학적 정의를 해부하고 SPY 및 삼성전자(005930.KS) 일별 실측 데이터로 평균 회귀와 추세 지속 패턴을 교차 검증합니다."
+image: "/assets/img/posts/chart_theory_17_avwap_bands_spy_samsung.png"
 ---
 
 단순 이동평균선이 모든 거래일의 가격에 동일한 가중치를 부여한다면, <strong>VWAP (Volume-Weighted Average Price)</strong>는 실제 체결된 거래량을 가중치로 곱해 시장 참여자들의 누적 평균 단가를 계산합니다. 여기에 장중 리셋 대신 연초 시가, 주요 저점, 실적 발표일 같은 특정 이벤트 시점을 출발점으로 고정한 것이 <strong>앵커드 VWAP (Anchored VWAP, AVWAP)</strong>입니다.

@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.kiwoometf.com (KIWOOM 코스닥150커버드콜액티브 0198A0 공시)"
   - "Yahoo Finance & Naver Finance Historical Close & Dividend Ledger (2026-06-30 ~ 2026-12-14)"
 description: "반도체(0177R0·0190G0), 국제금(0022T0), 코스닥150(0198A0) 커버드콜 4종의 공통 상장 기간(114거래일) 단순 보유 및 전액 재투자 성과를 비교 분석합니다."
+image: "/assets/img/posts/group11_sector_niche_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

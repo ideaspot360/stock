@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/000660.KS/"
   - "https://kind.krx.co.kr"
 description: "웰스 와일더의 RSI(14)와 제럴드 아펠의 MACD(12,26,9) 수학적 구조, 강한 추세장에서 발생하는 과매수·과매도 함정, 그리고 일반·히든 다이버전스(Regular vs. Hidden Divergence) 판별 원리를 SK하이닉스(000660.KS) 1년 실측 데이터로 해부합니다."
+image: "/assets/img/posts/chart_theory_08_divergence_anatomy.png"
 ---
 
 이동평균선(3편)과 추세선(6편)이 가격의 **방향성**을 추적하는 추세 추종(Trend-Following) 지표라면, **모멘텀 오실레이터** (Momentum Oscillator)는 가격 변화의 **속도와 가속도**를 계량화하는 도구입니다. 그중 1978년 웰스 와일더(J. Welles Wilder)가 고안한 **RSI** (`14일`)와 제럴드 아펠(Gerald Appel)이 정립한 **MACD** (`12, 26, 9`)는 전 세계 기관과 개인 투자자가 가장 널리 참조하는 양대 표준 지표입니다 [출처: StockCharts Technical Analysis].

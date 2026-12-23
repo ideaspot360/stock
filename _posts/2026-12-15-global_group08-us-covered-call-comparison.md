@@ -9,6 +9,7 @@ tags: ["미국 커버드콜", "비트코인", "크립토 ETF", "BTCI", "MSTY", "
 slug: global_group08-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — BTCI, MSTY, CONY, YBIT, IBIT, MSTR, COIN, KRW=X 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — NEOS 및 YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
+image: "/assets/img/posts/global_group08_crypto_income_comparison_ko_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(크립토 테마 참고용)]</strong> 본 분석은 가상자산 관련 커버드콜 4종을 다룹니다. <code>BTCI</code>·<code>YBIT</code>는 현물 비트코인 ETF(<code>IBIT</code>), <code>MSTY</code>는 마이크로스트래티지(<code>MSTR</code>), <code>CONY</code>는 코인베이스(<code>COIN</code>)를 기초로 하며, 차트의 <code>IBIT</code>/<code>MSTR</code>은 크립토 시장 전반의 변동성을 가늠하기 위한 <strong>참고 기준선</strong>입니다.

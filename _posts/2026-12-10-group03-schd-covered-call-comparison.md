@@ -10,6 +10,7 @@ slug: group03-schd-covered-call-comparison
 verification_date: "2026-12-07"
 sources: ["한국거래소(KRX) 정보데이터시스템 ETF 종가·분배금 공시 (data.krx.co.kr)", "미래에셋자산운용 TIGER ETF 공식 상품설명서 (458760, 0008S0, 458730)", "삼성자산운용 KODEX ETF 공식 상품설명서 (483290)", "KB자산운용 RISE ETF 공식 상품설명서 (490600)", "Yahoo Finance KRX 일별 원천 종가 및 배당락 분배금 실측 (2025-12-05 ~ 2026-12-07)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 ETF 시세 및 분배 이력)", "https://www.tigeretf.com (미래에셋 TIGER ETF 공식 공시)", "https://www.samsungfund.com (삼성 KODEX ETF 공식 공시)"]
+image: "/assets/img/posts/group03_schd_covered_call_comparison_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(참고용)]</strong> 본 분석은 미국 배당성장 커버드콜 라이벌 4종(<code>458760</code>, <code>0008S0</code>, <code>483290</code>, <code>490600</code>)을 비교합니다. 앞선 3종은 미국배당다우존스(SCHD) 지수를 따르지만, <strong>490600은 KEDI 미국 배당100 지수</strong>를 추종합니다. 따라서 본주(SCHD) 라인은 4종의 시장 방향성을 가늠하는 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.

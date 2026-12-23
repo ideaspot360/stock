@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/NVDY/"
   - "https://finance.yahoo.com/quote/TSLY/"
 description: "현물 주식을 직접 보유하지 않고 롱 콜과 숏 풋, 미국 단기 국채 담보로 본주를 복제하는 합성 커버드콜(Synthetic Covered Call)의 풋-콜 패리티 수학과 NVDY·TSLY 1년 실측 손익, 그리고 코어-위성(Core-Satellite) 비중 설계 원칙을 해부합니다."
+image: "/assets/img/posts/cc_theory_10_synthetic_parity.png"
 ---
 
 전통적인 커버드콜 ETF(`JEPI`, `QYLD`, `XYLD`)가 기초자산 주식을 현물로 직접 보유한 뒤 콜옵션을 매도하는 구조라면, 최근 초고배당 단일종목 ETF(`NVDY`, `TSLY`, `MSTY`, `CONY`)의 주류를 이루는 상품들은 현물 주식을 단 1주도 사지 않고 옵션과 미국 단기 국채만으로 동일한 손익 구조를 복제하는 **합성 커버드콜** (Synthetic Covered Call) 방식을 채택하고 있습니다 [출처: YieldMax ETFs / Seeking Alpha].

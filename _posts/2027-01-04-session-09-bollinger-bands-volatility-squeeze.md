@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005380.KS/"
   - "https://kind.krx.co.kr"
 description: "존 볼린저(John Bollinger)의 20일 이동평균과 2표준편차 통계 채널, 밴드폭(BandWidth) 수축 기반 변동성 스퀴즈(Squeeze)와 헤드 페이크(Head Fake) 함정, 그리고 상단 밴드 워킹(Band Walk) 추세 추종 원리를 현대차(005380.KS) 1년 실측 데이터로 해부합니다."
+image: "/assets/img/posts/chart_theory_09_bollinger_squeeze_anatomy.png"
 ---
 
 일반적인 가격 채널(예: 엔벨로프)이 중심선 대비 고정 비율(`±5%`, `±10%`)을 더하고 빼는 정적 폭을 가진다면, 1980년대 초 존 볼린저(John Bollinger)가 고안한 **볼린저 밴드** (Bollinger Bands)는 시장의 **표준편차** ($\sigma$)에 비례해 밴드의 폭이 스스로 수축하고 팽창하는 동적(Dynamic) 변동성 채널입니다 [출처: BollingerBands.com / StockCharts].

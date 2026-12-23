@@ -23,6 +23,7 @@ fact_check_sources:
   - "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 국내 상장 커버드콜 집합투자기구 투자설명서)"
   - "John C. Hull, 'Options, Futures, and Other Derivatives'"
   - "Lawrence G. McMillan, 'Options as a Strategic Investment'"
+image: "/assets/img/posts/theory_session02_options_4quadrant_payoff.png"
 ---
 
 지난 1편에서 살펴본 선물(Futures) 계약의 핵심은 '쌍무적 의무(Bilateral Obligation)'에 있었습니다. 선물을 매수한 자는 만기에 기초자산 가격이 아무리 폭락하더라도 약정된 가격에 인수해야 하고, 선물을 매도한 자는 가격이 수직 상승하더라도 약정된 가격에 물건을 인도해야 합니다. 손익은 완벽한 1:1 대칭 선형(Linear) 구조이며, 단 한 푼의 오차도 없이 누군가의 이익은 상대방의 손실로 귀결되는 제로섬 게임이었습니다.

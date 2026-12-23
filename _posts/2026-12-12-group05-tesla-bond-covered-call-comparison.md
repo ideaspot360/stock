@@ -9,6 +9,7 @@ tags: ["커버드콜", "테슬라", "채권혼합", "475080", "0132K0", "0013R0"
 slug: group05-tesla-bond-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 475080.KS, 0132K0.KS, 0013R0.KS, TSLA, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
+image: "/assets/img/posts/group05_tesla_bond_covered_call_comparison_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(채권혼합형 참고 비교)]</strong> 본 분석의 3종 ETF(<code>475080</code>, <code>0132K0</code>, <code>0013R0</code>)는 테슬라 단일주식에 <strong>국채/채권 70~80%가 혼합</strong>된 구조이며, 상품마다 주식:채권 비중(20:80 vs 30:70)과 채권 만기가 다릅니다. 따라서 차트와 표에 함께 표시된 테슬라(TSLA)는 1:1 복제 대상이 아닌 <strong>기초주식 변동성 참고용</strong>으로 해석하시기 바랍니다.

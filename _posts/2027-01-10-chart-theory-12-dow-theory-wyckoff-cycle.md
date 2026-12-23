@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EKS11/"
   - "https://finance.yahoo.com/quote/%5EKQ11/"
 description: "찰스 다우의 6대 원칙(지수 상호 확인·추세 3국면·거래량 확인)과 리처드 와이코프의 4단계 사이클(매집·상승·분산·하락)을 통합 분석하고, 다우 산업·운송 지수 및 코스피·코스닥 1년 실측 데이터를 검증합니다."
+image: "/assets/img/posts/chart_theory_12_dow_wyckoff_cycle.png"
 ---
 
 개별 보조지표나 캔들 패턴을 해석하기 전에 시장 전체가 지금 어떤 거시적 계절을 지나고 있는지 판독하는 두 가지 고전적 나침반이 있습니다. 바로 19세기 말 찰스 다우가 정립한 **다우이론** (Dow Theory)과, 20세기 초 리처드 와이코프가 기관 수급의 발자취를 해부하기 위해 체계화한 **와이코프 사이클** (Wyckoff Market Cycle)입니다 [출처: OANDA / Charles Schwab]. 두 이론은 모두 "시장은 가격과 거래량의 상호작용을 통해 기관의 의도를 드러낸다"는 동일한 철학 위에 서 있습니다.

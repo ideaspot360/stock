@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://kraneshares.com/klip/ (KLIP ETF 공식 팩트시트)"
   - "Yahoo Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "금(GLDI)·은(SLVO)·원유(USOI) ETN과 중국 인터넷(KLIP) ETF 4종의 1년 실측 총수익률, 은 커버드콜의 역복리 손실(-12.29%p), ETN 신용위험 및 환율·절세 전략을 분석합니다."
+image: "/assets/img/posts/global_group11_commodities_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

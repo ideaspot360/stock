@@ -21,6 +21,7 @@ fact_check_sources:
   - "https://finance.yahoo.com (Yahoo Finance - JEPI, SPYI, GPIX, XYLD, SPY 2025.11~2026.11 251거래일 일별 수정주가)"
   - "https://www.cboe.com (Cboe - S&P 500 지수 옵션 거래량 및 섹션 1256 계약 규격)"
   - "대한민국 소득세법 제118조의2 (국외자산 양도소득의 범위) 및 조세특례제한법 제91조의18"
+image: "/assets/img/posts/group01_sp500_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>SPYI</code>, <code>GPIX</code>, <code>XYLD</code>는 S&amp;P 500 지수를 직접 추종하지만, <strong>JEPI는 액티브 저변동성 주식 바스켓에 ELN을 결합</strong>한 구조여서 <code>SPY</code>와 보유 종목 비중이 다릅니다. 본주 <code>SPY</code> 대비 분석 시 <code>JEPI</code>의 방어적 주식 선별 효과가 함께 반영되어 있음을 감안하시기 바랍니다.

@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5ENDX/"
   - "https://finance.yahoo.com/quote/%5EVXN/"
 description: "커버드콜 전략이 장기적으로 옵션 매도 프리미엄을 수취할 수 있는 수학적 근거인 변동성 위험 프리미엄(VRP)의 정의와, 최근 1년 S&P 500(VIX) 및 나스닥100(VXN)의 선행 21거래일 실현변동성(RV21) 실측 스프레드를 정량 검증합니다."
+image: "/assets/img/posts/covered_call_theory_14_vrp_sp500_real.png"
 ---
 
 커버드콜 ETF나 체계적 콜옵션 매도 전략을 처음 접하는 투자자가 가장 자주 던지는 질문은 다음과 같습니다. "옵션 시장에도 기관과 알고리즘이 넘쳐나는데, 콜옵션을 꾸준히 매도하는 것만으로 어떻게 반복적인 현금 흐름을 만들 수 있을까?" 만약 옵션 가격이 언제나 미래의 실제 주가 변동폭과 정확히 일치한다면, 옵션 매도자의 장기 기대수익(거래비용 제외)은 0에 수렴해야 합니다.

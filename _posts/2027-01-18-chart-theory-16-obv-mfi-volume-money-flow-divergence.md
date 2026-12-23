@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EKS11/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "조 그랜빌의 OBV(누적 거래량)와 진 퀑·애브럼 수댁의 MFI(14, 자금흐름지수) 공식을 해부하고, 최근 1년 삼성전자(005930.KS)·코스피(^KS11)·S&P 500(SPY) 실측 데이터를 통해 가격-거래량 확인 및 괴리(다이버전스)를 검증합니다."
+image: "/assets/img/posts/chart_theory_16_obv_mfi_samsung.png"
 ---
 
 가격 지표만으로는 주가 상승이 얇은 호가 위에서 일어난 일시적 반등인지, 아니면 대규모 거래량을 동반한 실질적 자금 유입인지 구분하기 어렵습니다. 기술적 분석의 고전 명제인 <strong>"거래량은 가격에 선행한다"</strong>를 정량화한 대표 지표가 바로 1963년 조 그랜빌(Joe Granville)의 **OBV** (On-Balance Volume)와, 거래량 가중 RSI로 불리는 **MFI** (Money Flow Index, 자금흐름지수)입니다.

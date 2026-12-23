@@ -10,6 +10,7 @@ slug: global_group03-us-covered-call-comparison
 verification_date: "2026-12-07"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공식 투자설명서 (sec.gov)", "First Trust · BlackRock iShares · Amplify ETFs 공식 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 공시)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
+image: "/assets/img/posts/global_group03_dividend_growth_comparison_ko_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(배당성장·액티브 라운드업)]</strong> 본 분석의 4종(<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>)은 배당귀족 집중형, 퀀트 대형주, 기술성장주 등 <strong>서로 다른 액티브/인덱스 바스켓</strong>을 보유합니다. 함께 제시된 <code>SPY</code>(또는 <code>SCHD</code>)는 4종의 스타일 위치를 가늠하기 위한 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.

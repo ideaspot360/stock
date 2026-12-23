@@ -10,6 +10,7 @@ slug: session-03-moving-averages-trend
 verification_date: "2026-12-02"
 sources: ["한국거래소(KRX) 시장 거래일 기준 및 지수 산출 규격 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 03)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 영업일 및 시계열 가격 기준)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 분기·반기 실적 주기 기준)"]
+image: "/assets/img/posts/chart_session03_ma_timeframe_psychology_matrix.png"
 ---
 
 차트를 처음 펼쳤을 때 캔들 사이를 가로지르는 알록달록한 선들이 바로 **이동평균선(Moving Average, MA)**입니다. 많은 시장 참여자가 이동평균선을 단순히 과거 주가의 평균치로만 여기거나, 반대로 두 선이 교차하는 골든크로스 신호만 보고 기계적으로 진입했다가 손실을 입곤 합니다. 그러나 이동평균선의 진짜 본질은 수학적 평균값 그 자체가 아니라, **특정 기간 동안 해당 종목을 매수한 시장 참여자들의 평균 매입 단가(손익분기점) 합의선**이라는 데 있습니다.

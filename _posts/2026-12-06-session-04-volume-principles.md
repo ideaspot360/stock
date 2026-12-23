@@ -10,6 +10,7 @@ slug: session-04-volume-principles
 verification_date: "2026-12-03"
 sources: ["한국거래소(KRX) 정보데이터시스템 월별 일평균 거래대금 통계 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "조셉 그랜빌(Joseph E. Granville), OBV(On-Balance Volume) 산출 규격", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 04)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 거래대금 및 거래량 통계)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 유동성 및 공시 기준)"]
+image: "/assets/img/posts/chart_session04_volume_4rules_matrix.png"
 ---
 
 지난 [제3강 이동평균선](https://stock.ideaspot360.com/category/chart/session-03-moving-averages-trend)에서 살펴본 이동평균선이 시장 참여자들의 '평균 매입 단가'를 보여준다면, **거래량(Volume)과 거래대금(Trading Value)**은 그 가격대에 실제로 얼마나 많은 자금이 투입되었는지를 증명하는 지표입니다. 한국거래소(KRX) 통계에 따르면 2026년 코스피 일평균 거래대금은 연중 고점 시기였던 3월(32조 2,340억 원)과 6월(약 50조 3,471억 원) 대비 11월에는 17조 7,784억 원 수준까지 축소되며 유동성 편차가 크게 나타났습니다. 이처럼 시장 전체 유동성이 얇아지는 환경일수록 캔들 모양만 보고 진입하기보다 실제 자금 유입 여부를 거래량과 거래대금으로 교차 검증하는 기준이 더욱 중요해집니다.

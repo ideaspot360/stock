@@ -22,6 +22,7 @@ fact_check_sources:
   - "https://www.spglobal.com/spdji (S&P Dow Jones Indices - Dow Jones U.S. Dividend 100 지수 산출 방법론)"
   - "https://www.cboe.com (Chicago Board Options Exchange - 0DTE 및 월간 옵션 만기 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
+image: "/assets/img/posts/group03_schd_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(참고용)]</strong> 본 분석은 미국 배당성장 커버드콜 라이벌 4종(<code>458760</code>, <code>0008S0</code>, <code>483290</code>, <code>490600</code>)을 비교합니다. 앞선 3종은 미국배당다우존스(SCHD) 지수를 따르지만, <strong>490600은 KEDI 미국 배당100 지수</strong>를 추종합니다. 따라서 본주(SCHD) 라인은 4종의 시장 방향성을 가늠하는 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.

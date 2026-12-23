@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/%5EKS11/"
   - "https://finance.yahoo.com/quote/SPY/"
 description: "콜옵션 매도 포지션의 만기 전 조기 롤오버(BTC+STO)와 Rolling Up & Out 순 크레딧·순 데빗 수식을 분해하고, 코스피(^KS11)와 SPY 1년 실측 데이터 기반 만기 보유 vs 5-DTE 롤오버 vs 델타 0.65 방어적 롤오버 성과를 비교합니다."
+image: "/assets/img/posts/cc_theory_12_rollover_mechanics.png"
 ---
 
 커버드콜 전략의 성과는 "최초에 어떤 콜옵션을 매도했는가"뿐만 아니라 <strong>"만기 전에 포지션을 어떻게 관리(Rollover)하는가"</strong>에 따라 극단적으로 갈립니다. 기초자산 주가가 매도한 행사가를 돌파해 깊은 내가격(ITM)에 진입했을 때 만기까지 아무런 대응 없이 방치하면, 상방 수익은 완전히 묶인 채 훗날 주가가 반락할 때 하방 손실만 고스란히 떠안게 됩니다. 반대로 외가격(OTM) 상태에서 시간가치가 이미 `80%~95%` 소진되었는데도 만기 직전까지 보유하면, 남은 푼돈의 프리미엄을 얻기 위해 만기 직전의 극심한 <strong>감마(Gamma) 폭발 리스크</strong>를 감수하는 비효율이 발생합니다 [출처: Fidelity / Charles Schwab].

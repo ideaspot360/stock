@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/XYLD/"
   - "https://finance.yahoo.com/quote/QYLD/"
 description: "콜옵션 매도 커버리지 비율(0%·20%·50%·100%)과 행사가(ATM·OTM·콜 스프레드) 설계에 따른 만기 손익 수학을 분해하고, SPY·SPYI·XYLG·XYLD 및 QQQ·QQQI·QYLG·QYLD 1년 실측 총수익률(TR)을 비교합니다."
+image: "/assets/img/posts/cc_theory_11_overwrite_payoff_map.png"
 ---
 
 커버드콜 전략의 기대수익과 상방 참여율을 결정짓는 가장 직접적인 설계 변수는 두 가지입니다. 첫째는 보유 기초자산 대비 몇 퍼센트 비중으로 콜옵션을 매도하는지 결정하는 **매도 커버리지 비율** ($w$), 둘째는 매도할 콜옵션의 **행사가 머니니스** (ATM vs OTM) 및 **콜 스프레드 결합 여부**입니다.

@@ -10,6 +10,7 @@ slug: group01-nasdaq100-covered-call-comparison
 verification_date: "2026-12-02"
 sources: ["한국거래소(KRX) 정보데이터시스템 (data.krx.co.kr)", "금융감독원 전자공시시스템(DART) (dart.fss.or.kr)", "미래에셋자산운용 TIGER ETF 공식 공시 (tigeretf.com)", "삼성자산운용 KODEX ETF 공식 공시 (samsungfund.com)", "Yahoo Finance KRX 일별 수정/원천 시세 및 분배금 실측 데이터 (2025-12-02 ~ 2026-12-02)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 통계 및 ETF 지수 규격)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 집합투자규약 및 보수 공시)", "https://www.samsungfund.com (삼성자산운용 KODEX 공식 ETF 공시)"]
+image: "/assets/img/posts/2026-12-02-group01-nasdaq100-covered-call-comparison_group01_nasdaq100_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> 본 분석의 4종 ETF(<code>486290</code>, <code>494300</code>, <code>491620</code>, <code>441680</code>)는 모두 미국 대형 기술주 100종목 계열(나스닥 100 등)을 기초로 합니다. 다만 <code>491620</code>은 미국테크100 지수 기반이며 <code>441680</code>은 합성형 구조를 취하고 있어, 세부 지수 구성 및 추적 오차에서 미세한 차이가 발생할 수 있음을 감안해 참고하시기 바랍니다.

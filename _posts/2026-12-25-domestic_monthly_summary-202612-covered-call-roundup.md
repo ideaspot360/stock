@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.plusetf.co.kr (PLUS 국내 커버드콜 공시)"
   - "Yahoo Finance & Naver Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "2026년 12월 국내 상장 커버드콜 11개 그룹 41종목을 총정리하여 그룹별 1위(Champion)의 단순 보유·전액 재투자 총수익률, 분배율, MDD 및 절세 계좌 전략을 결산합니다."
+image: "/assets/img/posts/domestic_monthly_summary_202612_returns.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

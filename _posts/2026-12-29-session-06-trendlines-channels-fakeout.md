@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005930.KS/"
   - "https://kind.krx.co.kr"
 description: "존 머피(John Murphy)의 3점 검증 원칙과 평행 가격 채널 작도법, 3% 침투 필터 및 거래량 확증을 통한 가짜 돌파(Fakeout) 판별 메커니즘을 KOSPI 및 삼성전자 1년 실측 데이터로 해부합니다."
+image: "/assets/img/posts/chart_theory_06_trendline_channel_anatomy.png"
 ---
 
 앞선 5편에서 살펴본 수평 지지선과 저항선이 특정 가격대에 형성된 정적(Static) 매물대의 벽이라면, **추세선** (Trendline)과 **가격 채널** (Price Channel)은 시간의 흐름에 따라 지지와 저항의 기준점이 이동하는 동적(Dynamic) 균형 궤적입니다. 다우 이론(Dow Theory)이 "추세는 명확한 반전 신호가 나타나기 전까지 지속된다"고 정의한 이래, 추세선은 시장 참여자들의 합의된 방향성과 기울기(Momentum)를 가장 직관적으로 계량화하는 도구로 활용되어 왔습니다.

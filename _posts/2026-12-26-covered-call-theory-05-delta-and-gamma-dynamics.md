@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://www.optionseducation.org (OCC Options Industry Council - Position Greeks & Covered Call Risk)"
   - "Black-Scholes Option Pricing Model Simulation (K=100, r=4%, sigma=25%)"
 description: "커버드콜 포트폴리오의 방향성 민감도인 델타(Delta)와 가속도 지표인 감마(Gamma)를 블랙-숄즈 모형으로 분해하고, 만기 단축(0DTE) 시 숏 감마 리스크가 급증하는 원리를 해설합니다."
+image: "/assets/img/posts/theory_05_delta_mechanics.png"
 ---
 
 지난 4편에서 우리는 옵션 매도자에게 유리하게 작용하는 시간가치 소멸(**세타, Theta**)의 비선형 절벽을 살펴보았습니다. 그러나 세타 프리미엄은 결코 공짜로 얻어지지 않습니다. 옵션 매도자가 세타를 수취하는 대가로 시장에 넘겨주는 반대급부가 바로 가격 변동에 따른 민감도인 **델타**와 그 변화의 가속도인 **감마**입니다.

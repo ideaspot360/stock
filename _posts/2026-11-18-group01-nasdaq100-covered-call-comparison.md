@@ -20,6 +20,7 @@ fact_check_sources:
   - "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 4종 커버드콜 ETF 투자설명서 및 운용보고서)"
   - "https://www.cboe.com (Chicago Board Options Exchange - 옵션 기초 규격 및 만기 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
+image: "/assets/img/posts/group01_nasdaq100_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> 본 분석의 4종 ETF(<code>486290</code>, <code>494300</code>, <code>491620</code>, <code>441680</code>)는 모두 미국 대형 기술주 100종목 계열(나스닥 100 등)을 기초로 합니다. 다만 <code>491620</code>은 미국테크100 지수 기반이며 <code>441680</code>은 합성형 구조를 취하고 있어, 세부 지수 구성 및 추적 오차에서 미세한 차이가 발생할 수 있음을 감안해 참고하시기 바랍니다.

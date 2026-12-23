@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://finance.yahoo.com/quote/005930.KS/"
   - "https://kind.krx.co.kr"
 description: "경매 시장 이론(Auction Market Theory)에 기반한 거래량 프로파일(Volume Profile)의 4대 핵심 요소(POC, 70% Value Area, HVN, LVN)와 매물대 진공 구간 가속 원리를 삼성전자(005930.KS) 1년 실측 데이터로 해부합니다."
+image: "/assets/img/posts/chart_theory_07_volume_profile_anatomy.png"
 ---
 
 일반적인 주식 차트 하단에 배치되는 수직 거래량 막대(Time-based Volume)는 <strong>"특정 시간(일·주·분) 동안 몇 주가 거래되었는가"</strong>를 보여줍니다. 반면, 차트의 수직 가격 축(Y축)을 따라 수평 히스토그램 형태로 그려지는 **거래량 프로파일** (Volume Profile)은 <strong>"특정 가격대에 누적 거래량이 얼마나 집중되었는가"</strong>를 정량화하는 지표입니다 [출처: CME Group / Auction Market Theory].

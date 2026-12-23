@@ -9,6 +9,7 @@ tags: ["미국 커버드콜", "0DTE", "주배당 ETF", "QDTE", "XDTE", "QQQY", "
 slug: global_group04-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — QDTE, XDTE, QQQY, WDTE, QQQ, SPY 일별 종가 및 주배당 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Roundhill 및 Defiance ETF 공식 투자설명서)"]
 verification_date: "2026-12-10"
+image: "/assets/img/posts/global_group04_0dte_comparison_ko_202612.png"
 ---
 
 > <strong>[비교 기준 안내 · 이중 본주 매칭(2:2)]</strong> 본 분석은 초단기 0DTE 옵션 ETF 4종을 비교하며, 기초지수가 2개 그룹으로 나뉩니다. <strong>QDTE·QQQY는 나스닥 100(QQQ)</strong>, <strong>XDTE·WDTE는 S&amp;P 500(SPY)</strong>을 추종하므로, 각각 대응되는 본주(<code>QQQ</code> 및 <code>SPY</code>)와 짝지어 성과를 해석하시기 바랍니다.

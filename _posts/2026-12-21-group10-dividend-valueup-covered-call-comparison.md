@@ -13,6 +13,7 @@ fact_check_sources:
   - "https://www.plusetf.co.kr (PLUS 고배당주위클리커버드콜 489030 공시)"
   - "Yahoo Finance & Naver Finance Historical Close & Dividend Ledger (2025-12-15 ~ 2026-12-14)"
 description: "국내 배당·밸류업·금융 커버드콜 4종(472150·498410·0094M0·489030)의 최근 1년(244거래일) 단순 보유 및 전액 재투자 총수익률과 고점 재투자 역복리 현상을 비교 분석합니다."
+image: "/assets/img/posts/group10_dividend_valueup_hold_202612.png"
 ---
 
 <div class="notice-box" style="background: rgba(56, 189, 248, 0.12); border-left: 4px solid #38BDF8; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">

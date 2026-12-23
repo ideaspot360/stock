@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.kbam.co.kr (KB자산운용 - RISE 200위클리커버드콜 투자설명서 및 운용현황)"
   - "https://www.shinhanfund.com (신한자산운용 - SOL 200타겟위클리커버드콜 지수 명세 및 분배금 공시)"
   - "https://www.tigeretf.com (미래에셋자산운용 - TIGER 200타겟위클리커버드콜 지수 규격서 및 분배금 내역)"
+image: "/assets/img/posts/group08_kospi200_covered_call_comparison.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>498400</code>, <code>475720</code>, <code>0167B0</code>, <code>0104N0</code>)는 모두 국내 코스피 200 지수를 기초자산으로 사용합니다. 동일 지수 위에서 <strong>위클리 옵션 매도 비중·행사가(ATM/OTM)·목표 분배율</strong>에 따른 성과 차이를 1:1로 비교하기 위한 분석입니다.

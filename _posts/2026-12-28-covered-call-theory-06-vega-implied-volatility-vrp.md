@@ -11,6 +11,7 @@ fact_check_sources:
   - "https://www.cboe.com (Cboe Options Institute - Volatility Risk Premium & VIX Mechanics)"
   - "Black-Scholes Option Pricing Model Simulation (K=100, r=4%, sigma=15%~45%)"
 description: "옵션 베가(Vega)의 수리적 구조, 내재변동성(IV) 급등기 콜옵션 프리미엄 팽창의 역설, 그리고 커버드콜의 핵심 수익 원천인 변동성 위험 프리미엄(VRP)을 해부합니다."
+image: "/assets/img/posts/theory_06_vega_curve.png"
 ---
 
 지난 4편과 5편에서 우리는 시간의 흐름(**세타**)과 방향성 가속도(**델타·감마**)를 살펴보았습니다. 그러나 옵션 시장에서 실제로 가격의 절반 이상을 결정짓는 또 하나의 거대한 축이 바로 <strong>변동성(Volatility)</strong>입니다. 커버드콜 ETF들이 시장 공포 지수(VIX)가 치솟는 시기에 오히려 더 높은 월 분배금을 지급하는 현상은 모두 <strong>베가(Vega)</strong>와 <strong>내재변동성(IV)</strong>의 역학에서 비롯됩니다.

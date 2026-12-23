@@ -10,6 +10,7 @@ slug: group02-sp500-covered-call-comparison
 verification_date: "2026-12-03"
 sources: ["한국거래소(KRX) 정보데이터시스템 (data.krx.co.kr)", "금융감독원 전자공시시스템(DART) (dart.fss.or.kr)", "미래에셋 TIGER·삼성 KODEX·KB RISE·한국투자 ACE 공식 ETF 공시", "Yahoo Finance KRX 일별 원천 종가 및 분배금 실측 데이터 (2025-12-23 ~ 2026-12-03)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 통계 및 ETF 지수 규격)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 집합투자규약 및 총보수 공시)", "https://www.samsungfund.com (삼성자산운용 KODEX 공식 공시)"]
+image: "/assets/img/posts/group02_sp500_covered_call_comparison_v2.png"
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>482730</code>, <code>0005A0</code>, <code>480030</code>, <code>0138T0</code>)는 모두 미국 S&amp;P 500(대형주 500종목) 지수를 기초자산으로 공유합니다. 따라서 본주(S&amp;P 500) 대비 수익률과 분배금 격차는 순수하게 <strong>목표 분배율·데일리 옵션 매도 방식·합성/실물 구조 차이</strong>에서 비롯된 결과로 해석하실 수 있습니다.

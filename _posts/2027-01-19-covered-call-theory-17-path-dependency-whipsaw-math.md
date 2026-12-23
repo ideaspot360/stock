@@ -12,6 +12,7 @@ fact_check_sources:
   - "https://www.cboe.com/tradable_products/vix/"
   - "Black, F., & Scholes, M. (1973), The Pricing of Options and Corporate Liabilities, Journal of Political Economy"
 description: "기초자산의 시작가와 최종가가 같아도 중간 경로에 따라 커버드콜 성과가 완전히 갈리는 경로 의존성(Path Dependency)의 수학적 원리를 3가지 통제 경로와 SPY·QQQ 실측 12개월 월간 롤오버 시뮬레이션으로 검증합니다."
+image: "/assets/img/posts/covered_call_theory_17_path_dependency_3paths.png"
 ---
 
 주식 단순 보유 전략은 마르코프 성질에 가까워, 중간에 어떤 출렁임을 겪었든 배당 재투자와 거래비용이 같다면 <strong>시작가 ($S_0$)</strong>와 <strong>종료가 ($S_T$)</strong>만으로 최종 누적 수익률이 결정됩니다. 반면 매월 콜옵션을 매도하고 만기마다 행사가를 새로 설정하는 커버드콜 전략은 <strong>경로 의존성 (Path Dependency)</strong>을 갖습니다. 같은 100으로 출발해 같은 100으로 돌아왔더라도, 중간에 V자 급락과 급등이 반복되면 계좌 원금이 계단식으로 훼손될 수 있습니다.

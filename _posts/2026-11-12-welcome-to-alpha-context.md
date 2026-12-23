@@ -19,7 +19,8 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BXM BuyWrite Index Methodology)"
   - "https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR - ETF 투자설명서)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
-description: "안녕하세요, 『알파인컴 랩』(Alpha Income Lab, Alpha Income Lab)입니다."
+description: "공개 시장 데이터, 정통 기술적 분석, 국내외 커버드콜 ETF 실측 백테스팅을 아우르는 독립 금융 리서치 포털 『알파인컴 랩』(Alpha Income Lab) 공식 안내입니다."
+image: "/assets/images/author.png"
 ---
 
 안녕하세요, <strong>『알파인컴 랩』 (Alpha Income Lab)</strong>입니다.

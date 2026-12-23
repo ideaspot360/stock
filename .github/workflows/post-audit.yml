@@ -1,0 +1,87 @@
+name: Post SEO & Rendering Audit
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '_posts/**'
+      - '_includes/**'
+      - '_layouts/**'
+  pull_request:
+    paths:
+      - '_posts/**'
+
+jobs:
+  audit-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run static AdSense/SEO/HTML nesting audit
+        run: |
+          python - <<'PY'
+          import re, sys
+          from pathlib import Path
+
+          posts = sorted(Path("_posts").glob("*.md"))
+          errors = []
+          tag_re = re.compile(r"<(/?)(strong|code|em)(?:\s[^>]*)?>", re.I)
+          legacy_markers = [
+              "⚠️ 투자 유의사항",
+              "Regulatory Compliance &amp; Legal Disclaimer",
+              "Regulatory Compliance & Legal Disclaimer",
+          ]
+          dead_patterns = [
+              r"youtube\.com/(?:@?Alpha\s*Income\s*Lab|AlphaIncomeLab)",
+              r'class=["\'][^"\']*video-embed-banner[^"\']*["\']',
+              r'class=["\'][^"\']*flywheel-cta-dock[^"\']*["\']',
+          ]
+
+          for p in posts:
+              txt = p.read_text(encoding="utf-8")
+              m = re.match(r"^---\s*\n([\s\S]*?)\n---\s*\n?", txt)
+              fm, body = (m.group(1), txt[m.end():]) if m else ("", txt)
+              if not re.search(r"^description\s*:", fm, re.M):
+                  errors.append(f"{p.name}: missing description")
+              if not re.search(r"^image\s*:", fm, re.M):
+                  errors.append(f"{p.name}: missing image")
+              img_m = re.search(r"^image\s*:\s*['\"]?(/assets/[^'\"\s]+)['\"]?", fm, re.M)
+              if img_m:
+                  asset = Path(img_m.group(1).lstrip("/"))
+                  if not asset.is_file() or asset.stat().st_size == 0:
+                      errors.append(f"{p.name}: image file missing ({img_m.group(1)})")
+              body_clean = re.sub(r"```[\s\S]*?```", "", body)
+              body_clean = re.sub(r"<!--[\s\S]*?-->", "", body_clean)
+              stack = []
+              for tm in tag_re.finditer(body_clean):
+                  closing, tag = tm.group(1), tm.group(2).lower()
+                  if not closing:
+                      stack.append(tag)
+                  else:
+                      if not stack or stack[-1] != tag:
+                          errors.append(f"{p.name}: HTML nesting mismatch </{tag}> stack={stack}")
+                          break
+                      stack.pop()
+              if stack:
+                  errors.append(f"{p.name}: unclosed HTML tag(s) {stack}")
+              disc_cnt = len(re.findall(r'<div\s+class="[^"]*post-disclaimer[^"]*"', body_clean, re.I))
+              if disc_cnt != 1:
+                  errors.append(f"{p.name}: expected 1 post-disclaimer, got {disc_cnt}")
+              for lm in legacy_markers:
+                  if lm in body_clean:
+                      errors.append(f"{p.name}: legacy disclaimer marker '{lm}'")
+              for dp in dead_patterns:
+                  if re.search(dp, body_clean, re.I):
+                      errors.append(f"{p.name}: dead placeholder matched {dp}")
+
+          print(f"Audited {len(posts)} posts; errors={len(errors)}")
+          for e in errors[:50]:
+              print("ERROR:", e)
+          sys.exit(1 if errors else 0)
+          PY

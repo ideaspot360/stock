@@ -21,6 +21,7 @@ fact_check_sources:
   - "https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR - ETF Registration Statements)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 description: "매월 중순 무렵 증권사 계좌로 입금되는 월배당 알림은 투자자에게 심리적 안정감을 제공합니다."
+image: "/assets/images/author.png"
 ---
 
 매달 중순 계좌로 들어오는 월배당 알림은 기분이 좋습니다. 하지만 몇 달 뒤 잔고를 열어 보면 지수는 오르는데 커버드콜 평가액은 제자리이거나 줄어 있는 장면을 자주 마주칩니다.

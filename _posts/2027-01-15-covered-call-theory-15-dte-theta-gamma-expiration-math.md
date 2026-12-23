@@ -93,6 +93,13 @@ $$C_{\text{ATM}} \propto S \cdot \sigma \cdot \sqrt{T}, \qquad \Gamma_{\text{ATM
 2. **하락 방어의 구조적 한계:** 만기를 아무리 짧게 줄여도 회당 수취 프리미엄(`1DTE` `0.37%`, `7DTE` `1.00%`)이 줄어든 상태에서 급락장을 맞으면, 기초자산 손실을 방어하는 쿠션은 해당 만기 프리미엄 한도 안에 머무릅니다.
 3. **만기 분산(Ladder)의 합리성:** 단일 만기에 모든 비중을 싣기보다 `30DTE`의 안정적 쿠션·낮은 회전율과 `7DTE`의 빠른 세타 회수 속도를 목적에 맞게 이해하고 구분해 접근하는 것이 바람직합니다.
 
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 14] 변동성 위험 프리미엄(VRP)과 내재변동성(IV) vs 실현변동성(RV)의 수학: 옵션 매도 기대수익의 원천](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/13/covered-call-theory-14-volatility-risk-premium-iv-rv.html)
+- [[커버드콜 이론 16] 배당락(Ex-Dividend)과 조기행사(Early Assignment) 위험: 풋-콜 패리티 경계와 수익 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/17/covered-call-theory-16-ex-dividend-early-assignment-parity.html)
+
+
 ## 참고 출처
 
 - Cboe Global Markets, *Cboe Volatility Index (VIX)* (`https://www.cboe.com/tradable_products/vix/`)

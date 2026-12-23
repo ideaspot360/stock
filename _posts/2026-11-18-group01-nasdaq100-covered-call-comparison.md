@@ -21,6 +21,7 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - 옵션 기초 규격 및 만기 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/group01_nasdaq100_covered_call_comparison_v2.png"
+description: "미국 나스닥 100 지수를 기초자산으로 삼으면서 연 12%에서 최대 19%에 달하는 초고배당을 지급하는 커버드콜 ETF들은 국내 개인 투자자들의 월배당 포트폴리오에서 가장 큰 비중(순자산 합산 약 4조 3천억 원)을 차지하고 있습니다. 하지만 데일리 타겟 15%..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> 본 분석의 4종 ETF(<code>486290</code>, <code>494300</code>, <code>491620</code>, <code>441680</code>)는 모두 미국 대형 기술주 100종목 계열(나스닥 100 등)을 기초로 합니다. 다만 <code>491620</code>은 미국테크100 지수 기반이며 <code>441680</code>은 합성형 구조를 취하고 있어, 세부 지수 구성 및 추적 오차에서 미세한 차이가 발생할 수 있음을 감안해 참고하시기 바랍니다.
@@ -175,6 +176,13 @@ RISE 미국테크100데일리고정커버드콜은 자산의 90%를 나스닥 10
 * 금융위원회·금융감독원: 자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률 관련 규정
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 실측] ACE 미국500데일리타겟커버드콜(합성) vs TIGER 미국S&P500 1년 실측 성과 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/16/480030-covered-call-backtest.html)
+- [[2026년 11월] 미국 배당다우존스(SCHD) 커버드콜 4대장 실측 비교: TIGER 타겟 7% vs TIGER 10% 데일리 vs KODEX vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/20/group03-schd-covered-call-comparison.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

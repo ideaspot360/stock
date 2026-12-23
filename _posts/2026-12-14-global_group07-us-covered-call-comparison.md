@@ -10,6 +10,7 @@ slug: global_group07-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — NVDY, TSLY, AMZY, FBY, NVDA, TSLA, AMZN, META 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Tidal Trust II / YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group07_single_stock_comparison_ko_202612.png"
+description: "미국 대형 기술주 단일 종목을 기초자산으로 합성 FLEX 옵션과 단기 콜옵션 매도를 결합해 기초가(2025-12-11) 기준 연 31% ~ 37%대 주배당을 지급하는 미국 단일주식 초고배당 커버드콜 4대장(NVDY, TSLY, AMZY, FBY)의 최근..."
 ---
 
 > <strong>[비교 기준 안내 · 개별 단일주식 기초자산(참고용)]</strong> 본 분석의 4종 ETF는 각각 <strong>엔비디아(NVDY), 테슬라(TSLY), 아마존(AMZY), 메타(FBY)</strong>라는 서로 다른 단일주식을 기초자산으로 합니다. 단일 본주와 1:1로 비교하는 그룹이 아니라, 초고배당 단일주식 합성 커버드콜 전략이 개별 변동성에 따라 어떻게 작동하는지 비교하는 참고 분석입니다.
@@ -79,6 +80,13 @@ image: "/assets/img/posts/global_group07_single_stock_comparison_ko_202612.png"
    이번 251거래일 동안 네 종목 모두 주가 수익률이 `-27.01% ~ -53.51%` 하락하며 본주 대비 큰 폭의 기준가(`NAV`) 잠식을 겪었습니다. 특히 `AMZN` (`+8.52%`)이 상승한 구간에서도 `AMZY`의 주가는 `-27.01%` 하락해 주간 분배금이 실질적으로 원금 반환 성격으로 지급되었음을 보여줍니다. 또한 `TSLY`처럼 주가가 장기간 하락 추세를 이어갈 경우 액면병합(Reverse Split) 이력이 발생하거나 호가 스프레드가 확대되는 유동성 리스크에도 노출될 수 있습니다. 향후 기초 주식이 급락 후 가파르게 반등할 경우에도 단기 OTM 콜옵션 매도 상방 캡에 막혀 본주의 V자 회복 속도를 따라가지 못할 수 있으므로, 단일주식 초고배당 ETF에 투자할 때는 표면 분배율 수치보다 총수익률(TR)과 기준가 방어력, 그리고 포트폴리오 전체의 위험 대비 수익 균형을 최우선으로 점검해야 하며, 급등락이 심한 단일 종목에 집중하기보다 지수형 인컴 자산이나 현금성 자산과 분산 조합하여 변동성 충격을 완충하는 전략이 바람직하며, 분배금 수령 후에도 무작정 동일 종목을 추가 매수하기보다 시장 국면을 점검해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/13/global_group06-us-covered-call-comparison.html)
+- [[2026년 12월] 서학개미가 열광한 크립토·비트코인 커버드콜 4대장 실측: BTCI vs MSTY vs CONY vs YBIT — 하락장 역복리와 원화 환산 리스크](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/15/global_group08-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

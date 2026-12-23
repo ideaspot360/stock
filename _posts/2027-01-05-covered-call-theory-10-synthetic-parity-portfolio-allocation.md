@@ -17,7 +17,7 @@ image: "/assets/img/posts/cc_theory_10_synthetic_parity.png"
 
 전통적인 커버드콜 ETF(`JEPI`, `QYLD`, `XYLD`)가 기초자산 주식을 현물로 직접 보유한 뒤 콜옵션을 매도하는 구조라면, 최근 초고배당 단일종목 ETF(`NVDY`, `TSLY`, `MSTY`, `CONY`)의 주류를 이루는 상품들은 현물 주식을 단 1주도 사지 않고 옵션과 미국 단기 국채만으로 동일한 손익 구조를 복제하는 **합성 커버드콜** (Synthetic Covered Call) 방식을 채택하고 있습니다 [출처: YieldMax ETFs / Seeking Alpha].
 
-본 글에서는 1~9편에 걸친 커버드콜 이론 시리즈의 완결편으로, 합성 커버드콜을 지탱하는 **풋-콜 패리티** (Put-Call Parity) 수학 공식과 **미국 국채 담보 + 단기 콜 매도** 메커니즘을 분해하고, 최근 1년간 `NVDA`, `NVDY`, `TSLA`, `TSLY`, `SPY`, `SHY` 실측 데이터를 바탕으로 **단일종목 합성 커버드콜의 하방 리스크와 코어-위성(Core-Satellite) 포트폴리오 비중 설계 원칙**을 검증합니다.
+현물 주식을 1주도 들고 있지 않은데 어떻게 매달 초고배당을 지급할 수 있을까요? 비밀은 <strong>풋-콜 패리티 (Put-Call Parity)</strong>와 <strong>미국 단기 국채 담보 + 단기 콜 매도</strong> 조합에 있습니다. 커버드콜 이론 기초 시리즈(1~9편)의 흐름을 이어받아, <code>NVDA</code>·<code>NVDY</code>·<code>TSLA</code>·<code>TSLY</code>와 <code>SPY</code>·<code>SHY</code>의 최근 1년 실측 격차를 통해 단일종목 합성 커버드콜의 하방 리스크와 코어-위성(Core-Satellite) 비중 원칙을 따져봅니다.
 
 ---
 
@@ -80,6 +80,13 @@ $$C - P = S - K e^{-rT}$$
 3. **세제·환율·절세계좌 병행**: 국내 투자자는 해외상장 분배금(`15.4%`)과 원/달러 환율 변동(9편), 국내상장 해외형 ETF의 ISA·연금계좌 과세이연 효과를 결합해 세후 실질 총수익을 기준으로 자산 배분을 완성해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 09] 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
+- [[커버드콜 이론 11] 콜옵션 매도 비중(20%·50%·100%)과 행사가(ATM·OTM) 설계에 따른 업사이드·프리미엄 트레이드오프](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/07/covered-call-theory-11-overwrite-ratio-strike-design.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

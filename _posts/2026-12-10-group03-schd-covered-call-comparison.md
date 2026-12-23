@@ -11,6 +11,7 @@ verification_date: "2026-12-07"
 sources: ["한국거래소(KRX) 정보데이터시스템 ETF 종가·분배금 공시 (data.krx.co.kr)", "미래에셋자산운용 TIGER ETF 공식 상품설명서 (458760, 0008S0, 458730)", "삼성자산운용 KODEX ETF 공식 상품설명서 (483290)", "KB자산운용 RISE ETF 공식 상품설명서 (490600)", "Yahoo Finance KRX 일별 원천 종가 및 배당락 분배금 실측 (2025-12-05 ~ 2026-12-07)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 ETF 시세 및 분배 이력)", "https://www.tigeretf.com (미래에셋 TIGER ETF 공식 공시)", "https://www.samsungfund.com (삼성 KODEX ETF 공식 공시)"]
 image: "/assets/img/posts/group03_schd_covered_call_comparison_202612.png"
+description: "2026년 12월 현재 국내 증시(KRX)에 상장된 배당성장형(SCHD 지수 추종) 국내 커버드콜 4대장인 TIGER 미국배당다우존스타겟커버드콜2호 (458760), TIGER 미국배당다우존스타겟데일리커버드콜 (0008S0), KODEX 미국배당다우존스타겟커버드콜..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(참고용)]</strong> 본 분석은 미국 배당성장 커버드콜 라이벌 4종(<code>458760</code>, <code>0008S0</code>, <code>483290</code>, <code>490600</code>)을 비교합니다. 앞선 3종은 미국배당다우존스(SCHD) 지수를 따르지만, <strong>490600은 KEDI 미국 배당100 지수</strong>를 추종합니다. 따라서 본주(SCHD) 라인은 4종의 시장 방향성을 가늠하는 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.
@@ -75,6 +76,13 @@ image: "/assets/img/posts/group03_schd_covered_call_comparison_202612.png"
    국내 상장 해외주식형 커버드콜 ETF의 분배금에는 매월 `15.4%` 배당소득세가 원천징수되므로, 일반 과세 계좌에서는 현금 분배 비중이 높은 상품일수록 재투자 실효 수익률이 세후 기준으로 달라질 수 있습니다. 또한 옵션 프리미엄 수취 비중이 높더라도 기초 배당주 지수가 급락할 경우 원금 손실이 동시에 발생할 수 있습니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] S&P 500 커버드콜 4대장 실측 비교: TIGER 타겟데일리 vs RISE 데일리고정 vs KODEX 데일리OTM vs ACE 데일리타겟](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/04/group02-sp500-covered-call-comparison.html)
+- [[2026년 12월] 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/11/group04-ai-tech-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) 정보데이터시스템 — ETF 시세 및 분배금 공시](https://data.krx.co.kr)

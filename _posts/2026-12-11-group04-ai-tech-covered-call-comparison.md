@@ -10,6 +10,7 @@ slug: group04-ai-tech-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 490590.KS, 483280.KS, 474220.KS, 480020.KS, 381170.KS 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-10"
 image: "/assets/img/posts/group04_ai_tech_covered_call_comparison_202612.png"
+description: "미국 빅테크와 인공지능(AI) 밸류체인에 집중 투자하면서 월배당 인컴을 추구하는 국내 상장 미국 빅테크·AI 커버드콜 4대장(RISE 미국AI밸류체인데일리고정커버드콜, KODEX 미국AI테크TOP10타겟커버드콜, TIGER 미국테크TOP10타겟커버드콜, ACE..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(테마 라운드업 참고용)]</strong> 본 분석의 4종 ETF(<code>490590</code>, <code>483280</code>, <code>474220</code>, <code>480020</code>)는 AI 밸류체인, AI테크TOP10, 미국테크TOP10, 빅테크7+ 등 <strong>서로 다른 기초지수와 구성 종목</strong>을 보유합니다. 함께 제시된 본주(<code>381170</code> 등)는 4종의 공통 1:1 본주가 아니라 빅테크 시장 흐름을 가늠하기 위한 <strong>참고 기준선</strong>이며, 각 상품의 섹터 집중도 차이를 함께 비교하는 데 목적이 있습니다.
@@ -76,6 +77,13 @@ image: "/assets/img/posts/group04_ai_tech_covered_call_comparison_202612.png"
    일반 과세 계좌에서는 매월 `15.4%` 배당소득세가 원천징수되므로 ISA·연금저축 등 과세이연 계좌를 우선 활용하는 것이 절세에 유리합니다. 이와 별개로, 하락 국면에서는 계좌 내 수령 분배금을 동일 ETF에 기계적으로 재투자하기보다 현금성 자산으로 관리해 음의 시퀀스 리스크를 줄이는 전략이 유리할 수 있습니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 배당다우존스(SCHD) 커버드콜 4대장 실측 비교: TIGER 타겟 7% vs TIGER 타겟데일리 vs KODEX 타겟 10% vs RISE 데일리고정](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/10/group03-schd-covered-call-comparison.html)
+- [[2026년 12월] 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/12/group05-tesla-bond-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) 정보데이터시스템 — ETF 시세 및 분배금 공시](https://data.krx.co.kr)

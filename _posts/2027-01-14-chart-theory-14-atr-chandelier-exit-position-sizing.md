@@ -94,6 +94,13 @@ $$\text{매수 수량} = \left\lfloor \frac{\text{총자산} \times \text{허용
 
 > 주의: 샹들리에 엑시트 및 1% 리스크 사이징은 실전 체결 시 슬리피지·거래세·수수료, 그리고 손절선을 뛰어넘어 개장하는 대형 시가 갭 하락에 따른 초과 손실 가능성을 완벽히 차단하지는 못합니다. 또한 본문 수치는 교육·분석 목적의 과거 OHLC 실측 검증 자료입니다.
 
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 엘리엇 파동이론(Elliott Wave) 5-3 프랙탈 구조와 절대 불가침 3원칙: 코스피·삼성전자 1년 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/12/chart-theory-13-elliott-wave-5-3-fractal-rules.html)
+- [[차트이론] ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
+
+
 ## 참고 출처
 
 - Investopedia, *Average True Range (ATR) Formula, What It Means, and How to Use It* (`https://www.investopedia.com/terms/a/atr.asp`)

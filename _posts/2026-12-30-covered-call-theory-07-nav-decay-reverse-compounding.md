@@ -17,7 +17,7 @@ image: "/assets/img/posts/cc_theory_07_nav_decay_math.png"
 
 월배당·주배당 커버드콜 ETF를 접하는 투자자들이 가장 빈번하게 마주하는 의문은 <strong>"연 20%~50%에 달하는 높은 분배율을 수령하고 있는데, 왜 계좌의 원금(순자산가치, NAV)은 시간이 갈수록 줄어드는가"</strong>입니다. 앞선 5편과 6편에서 살펴본 델타·감마의 상방 캡핑(Upside Capping)과 베가(Vega) 기반 변동성 매도 구조는, 기초자산이 상승 추세를 탈 때 수익을 제한하는 반면 하락 시에는 손실을 거의 그대로 흡수하는 비대칭 손익 구조를 만듭니다.
 
-이 비대칭성이 반복되는 시장 환경에서 발생하는 현상이 바로 **원금 잠식** (NAV Decay)과 **역복리** (Reverse Compounding)입니다. 본 글에서는 원금 회복의 비대칭 수학 공식을 도출하고, 미국 **SEC Rule 19a-1**에 따른 **자본반환** (Return of Capital, ROC) 분배금의 회계적·세법적 실체를 정리한 뒤, 최근 1년간 `QQQ`, `JEPI`, `QYLD`, `TSLY`의 실측 주가(NAV)와 총수익(TR) 괴리를 비교 검증합니다.
+이 비대칭 손익이 매달, 혹은 매주 누적될 때 계좌에 남는 흔적이 바로 <strong>원금 잠식 (NAV Decay)</strong>과 <strong>역복리 (Reverse Compounding)</strong>입니다. 높은 분배율 숫자만 보고 들어갔다가 원금이 서서히 낮아지는 이유를 이해하려면, 손실 회복률 공식과 미국 <strong>SEC Rule 19a-1</strong> 자본반환(Return of Capital, ROC) 회계 구조를 먼저 뜯어봐야 합니다. 실제 <code>QQQ</code>, <code>JEPI</code>, <code>QYLD</code>, <code>TSLY</code>의 최근 1년 주가(NAV)와 총수익(TR) 격차는 그 차이를 숫자로 그대로 보여줍니다.
 
 ---
 
@@ -78,6 +78,13 @@ $$\text{NAV Growth} \approx \text{TR}_{\text{annual}} - \text{Distribution Yield
 3. **세후·환율 기준 총수익 점검**: 국내 투자자의 경우 해외 상장 ETF의 배당소득세(`15.4%`) 및 원/달러 환율 변동, 혹은 국내 상장 해외 커버드콜 ETF의 과세 체계를 반영한 세후 총수익 기준으로 실질 자산가치 방어 여부를 판단해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 06] 베가(Vega)와 내재변동성(IV)의 역설: 변동성 매도와 VRP 수확의 본질](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/28/covered-call-theory-06-vega-implied-volatility-vrp.html)
+- [[커버드콜 이론 08] 데일리(0DTE)·위클리·먼슬리 오버라이트 비교와 목표 프리미엄(Target Yield) 구조의 수학](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/01/covered-call-theory-08-overwrite-frequency-target-yield.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

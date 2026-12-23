@@ -11,6 +11,7 @@ verification_date: "2026-12-03"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공시 시스템 (sec.gov)", "Cboe Global Markets NDX 옵션 규격 (cboe.com)", "JPMorgan·NEOS·Goldman Sachs·Global X 공식 ETF 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-02 ~ 2026-12-02)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 투자설명서)", "https://www.cboe.com (Cboe 나스닥 100 옵션 및 BuyWrite 지수 규격)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
 image: "/assets/img/posts/global_group02_nasdaq100_covered_call_comparison_ko_v2.png"
+description: "2026년 12월 현재 미국 증시에 상장된 나스닥 100 커버드콜 4대장(JEPQ, QQQI, GPIQ, QYLD)의 합산 순자산(AUM)은 약 700억 달러 규모에 달합니다. 네 상품 모두 기술주 중심의 높은 내재변동성(IV)을 활용해 매월 10~14% 수준의..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>QQQI</code>, <code>GPIQ</code>, <code>QYLD</code>는 나스닥 100 지수를 기초로 하지만, <strong>JEPQ는 액티브 나스닥 100 선별 바스켓 + ELN</strong> 구조입니다. 따라서 <code>QQQ</code>를 공통 본주로 보되, <code>JEPQ</code>는 매니저의 종목 비중 조절 효과가 포함된 결과로 이해하시기 바랍니다.
@@ -77,6 +78,13 @@ image: "/assets/img/posts/global_group02_nasdaq100_covered_call_comparison_ko_v2
 3. **국내 거주자 세제 변수**: 미국 직투 시 배당소득세 `15%`가 원천징수되며, 연간 금융소득 2,000만 원 초과 시 종합소득세 합산 과세 대상이 됩니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 S&P 500 커버드콜 4대장 실측 비교: GPIX vs SPYI vs XYLD vs JEPI — 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/04/global_group01-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 배당성장 커버드콜 4대장 실측 비교: KNG vs BALI vs DIVO vs QDVO — 배당귀족 vs 전술적 개별주 옵션](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/10/global_group03-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

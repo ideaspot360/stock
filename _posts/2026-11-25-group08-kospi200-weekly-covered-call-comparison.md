@@ -26,6 +26,7 @@ fact_check_sources:
   - "https://www.shinhanfund.com (신한자산운용 - SOL 200타겟위클리커버드콜 지수 명세 및 분배금 공시)"
   - "https://www.tigeretf.com (미래에셋자산운용 - TIGER 200타겟위클리커버드콜 지수 규격서 및 분배금 내역)"
 image: "/assets/img/posts/group08_kospi200_covered_call_comparison.png"
+description: "국내 상장 ETF 시장에서 단일 종목 순자산 5조 원을 돌파하며 선풍적인 인기를 끈 코스피 200 위클리 커버드콜 시장은, 2026년 들어 대형 운용사들의 격전지로 부상했습니다. 기존의 전통적인 월간 커버드콜이 지닌 극심한 상방 제한과 자본 잠식 문제를 극복하기..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>498400</code>, <code>475720</code>, <code>0167B0</code>, <code>0104N0</code>)는 모두 국내 코스피 200 지수를 기초자산으로 사용합니다. 동일 지수 위에서 <strong>위클리 옵션 매도 비중·행사가(ATM/OTM)·목표 분배율</strong>에 따른 성과 차이를 1:1로 비교하기 위한 분석입니다.
@@ -164,6 +165,13 @@ image: "/assets/img/posts/group08_kospi200_covered_call_comparison.png"
    * `RISE 200위클리`와 같은 ATM 커버드콜은 높은 표면 분배율에도 불구하고 반등장 상방 차단과 원금 훼손(-27.74%)이 심각하여, 장기 보유 시 토탈리턴이 훼손될 위험이 높다는 점을 명확히 인지할 필요가 있습니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 미국 30년 국채 커버드콜 4대장 실측 비교: TIGER vs KODEX vs SOL vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/21/group07-tlt-covered-call-comparison.html)
+- [[2026년 12월] 나스닥 100 커버드콜 4대장 실측 비교: RISE 데일리고정 vs TIGER 타겟 15% vs TIGER 합성 vs KODEX 1% OTM](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/03/group01-nasdaq100-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

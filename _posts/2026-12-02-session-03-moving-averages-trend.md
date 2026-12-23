@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["한국거래소(KRX) 시장 거래일 기준 및 지수 산출 규격 (data.krx.co.kr)", "존 머피(John J. Murphy), Technical Analysis of the Financial Markets", "알파인컴 랩 실전 차트 아카데미 마스터 커리큘럼 (Session 03)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 영업일 및 시계열 가격 기준)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 분기·반기 실적 주기 기준)"]
 image: "/assets/img/posts/chart_session03_ma_timeframe_psychology_matrix.png"
+description: "차트를 처음 펼쳤을 때 캔들 사이를 가로지르는 알록달록한 선들이 바로 이동평균선(Moving Average, MA)입니다. 많은 시장 참여자가 이동평균선을 단순히 과거 주가의 평균치로만 여기거나, 반대로 두 선이 교차하는 골든크로스 신호만 보고 기계적으로..."
 ---
 
 차트를 처음 펼쳤을 때 캔들 사이를 가로지르는 알록달록한 선들이 바로 **이동평균선(Moving Average, MA)**입니다. 많은 시장 참여자가 이동평균선을 단순히 과거 주가의 평균치로만 여기거나, 반대로 두 선이 교차하는 골든크로스 신호만 보고 기계적으로 진입했다가 손실을 입곤 합니다. 그러나 이동평균선의 진짜 본질은 수학적 평균값 그 자체가 아니라, **특정 기간 동안 해당 종목을 매수한 시장 참여자들의 평균 매입 단가(손익분기점) 합의선**이라는 데 있습니다.
@@ -84,6 +85,13 @@ $$\text{주가} < \text{5일선} < \text{10일선} < \text{20일선} < \text{60�
 3. **박스권 횡보장의 속임수(Whipsaw) 주의**: 추세가 없는 횡보장에서는 5일선과 20일선이 수시로 꼬이며 잦은 매수·매도 거짓 신호를 만들어냅니다. 따라서 이동평균선 분석은 반드시 60일선·120일선의 기울기가 살아 있는 추세 구간에서 거래량 지표(다음 제4강 주제)와 결합해 해석해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
+- [[차트이론] 거래량의 절대 법칙: Volume Precedes Price와 매집·돌파 거래량 식별법](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/06/session-04-volume-principles.html)
+
 
 ## 참고 문헌 및 공인 출처
 

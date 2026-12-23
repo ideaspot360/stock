@@ -10,6 +10,7 @@ slug: global_group06-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — TLTW, LQDW, BNDI, HYGW, TLT, HYG, LQD, AGG 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — BlackRock iShares 및 NEOS 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group06_bond_buywrite_comparison_ko_202612.png"
+description: "고금리 장기화와 채권 금리 변동성 속에서 장기 국채나 회사채에 콜옵션(또는 SPX 풋 스프레드)을 매도해 월간 현금흐름을 창출하는 미국 채권 BuyWrite 커버드콜 4대장(TLTW, LQDW, BNDI, HYGW)의 최근 1년(2025-12-11 ~..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(이종 채권 비교)]</strong> 본 분석의 4종은 <strong>장기국채(TLTW), 투자등급 회사채(LQDW), 종합채권+SPX풋(BNDI), 하이일드 채권(HYGW)</strong>으로 금리 듀레이션과 신용위험이 모두 다릅니다. 함께 표시된 <code>TLT</code>는 1:1 본주가 아닌 <strong>미국 장기국채 금리 흐름 참고 기준선</strong>으로 해석하시기 바랍니다.
@@ -84,6 +85,13 @@ image: "/assets/img/posts/global_group06_bond_buywrite_comparison_ko_202612.png"
    미국 국채 금리가 경기 침체 우려 등으로 가파르게 하락할 경우, 1개월 만기 콜옵션 매도 상방 캡(`TLTW` 2% OTM, `LQDW`·`HYGW` ATM)에 묶인 세 종목은 무옵션 본주(`TLT`·`LQD`·`HYG`)의 자본 차익 랠리를 온전히 따라가지 못합니다. 또한 `BNDI`의 `SPX` 풋 스프레드 구조는 주식·채권 동반 충격 시 채권의 안전자산 방어력을 일부 상쇄할 수 있습니다. 따라서 채권 BuyWrite ETF는 금리 급락에 베팅하는 듀레이션 레버리지 수단이 아니라, 금리 횡보 또는 완만한 변동성 구간에서 추가 인컴을 수취하는 현금흐름 보완 자산으로 접근하는 것이 합리적이며, 포트폴리오 전체의 채권 듀레이션과 환율 노출 비중을 반드시 주기적으로 점검해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

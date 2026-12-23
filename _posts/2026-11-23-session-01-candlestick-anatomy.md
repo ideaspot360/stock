@@ -24,6 +24,7 @@ fact_check_sources:
   - "Charles D. Kirkpatrick II, Julie R. Dahlquist, 'Technical Analysis: The Complete Resource for Financial Market Technicians'"
   - "Steve Nison, 'Japanese Candlestick Charting Techniques'"
 image: "/assets/img/posts/chart_session01_candlestick_anatomy.png"
+description: "장중 HTS나 MTS 화면에서 붉은색 장대양봉이 수직으로 치솟을 때, 수많은 개인 투자자들은 극심한 포모(FOMO, 고립공포감)에 사로잡혀 무의식적으로 시장가 매수 버튼에 손을 얹습니다. '지금 올라타지 않으면 오늘 상한가를 놓친다'는 심리적 압박감은 이성을..."
 ---
 
 장중 HTS나 MTS 화면에서 붉은색 장대양봉이 수직으로 치솟을 때, 수많은 개인 투자자들은 극심한 포모(FOMO, 고립공포감)에 사로잡혀 무의식적으로 시장가 매수 버튼에 손을 얹습니다. "지금 올라타지 않으면 오늘 상한가를 놓친다"는 심리적 압박감은 이성을 마비시키고 원칙 없는 추격 매수를 촉발합니다. 그러나 매수 체결 알림이 울리는 순간, 주가는 거짓말처럼 상승세를 멈추고 급격히 꺾여 내려앉으며 길게 늘어진 윗꼬리를 남기기 일쑤입니다. 장 마감 후 계좌를 열어보면 분명 붉은색 양봉으로 끝난 종목임에도 불구하고 당일 계좌에는 -5%에서 -8%에 달하는 치명적인 손실이 찍혀 있습니다.
@@ -200,6 +201,13 @@ image: "/assets/img/posts/chart_session01_candlestick_anatomy.png"
 트레이딩으로 창출한 알파 수익이 인컴 자산으로 전환되어 정기적인 현금흐름을 형성하기 시작하면, 트레이더를 압박하던 "매일 반드시 일정 수익을 내야 한다"는 심리적 조급증이 자연스럽게 완화됩니다. 조급증이 완화된 투자자만이 시장이 명확한 타점을 제시할 때까지 관망할 수 있는 인내심을 유지할 수 있으며, 이는 정밀한 캔들 타점 선별로 이어지는 선순환 구조를 완성합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 바닥과 상투를 가르는 4대 결정적 캔들 패턴: 장대양봉·망치형·교수형·십자도지 완전 분석](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/11/27/session-02-decisive-candle-patterns.html)
+- [[차트이론] 이동평균선의 본질: 5·10·20·60·120선 수급선과 추세 정배열의 힘](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/02/session-03-moving-averages-trend.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

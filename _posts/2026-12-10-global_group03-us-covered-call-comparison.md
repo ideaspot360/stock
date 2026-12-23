@@ -11,6 +11,7 @@ verification_date: "2026-12-07"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공식 투자설명서 (sec.gov)", "First Trust · BlackRock iShares · Amplify ETFs 공식 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-05 ~ 2026-12-04)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 공시)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
 image: "/assets/img/posts/global_group03_dividend_growth_comparison_ko_202612.png"
+description: "고배당(10% 이상) 일변도의 지수형 상품과 달리, 배당성장·대형주 인컴 전략을 대표하는 미국 커버드콜 4대장인 KNG(배당귀족 동일가중), BALI(대형주 블렌드), DIVO(전술적 배당성장주), QDVO(대형 성장주)는 월간 현금흐름과 원금 방어·상승 참여의..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(배당성장·액티브 라운드업)]</strong> 본 분석의 4종(<code>DIVO</code>, <code>KNG</code>, <code>BALI</code>, <code>QDVO</code>)은 배당귀족 집중형, 퀀트 대형주, 기술성장주 등 <strong>서로 다른 액티브/인덱스 바스켓</strong>을 보유합니다. 함께 제시된 <code>SPY</code>(또는 <code>SCHD</code>)는 4종의 스타일 위치를 가늠하기 위한 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.
@@ -78,6 +79,13 @@ image: "/assets/img/posts/global_group03_dividend_growth_comparison_ko_202612.pn
    미국 배당성장 커버드콜 ETF는 동일한 '고배당' 카테고리로 묶여 있더라도 기초 지수와 옵션 매도 비율에 따라 하락장 방어력과 상승장 참여율이 크게 갈립니다. 따라서 단일 종목에 집중 투자하기보다는, 가치주·배당귀족 기반의 `KNG`나 지수 옵션 오버레이형 `BALI`를 중심 코어로 두고, 시장 변동성 확대 국면에서 현금 흐름 비중을 조절하는 분산 배분 전략이 장기 복리 안정성을 높이는 데 유리합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 나스닥 100 커버드콜 4대장 실측 비교: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/05/global_group02-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/11/global_group04-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

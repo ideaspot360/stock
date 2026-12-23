@@ -27,6 +27,7 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe TLT 2% OTM BuyWrite Index 및 옵션 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/group07_tlt_covered_call_comparison_v2.png"
+description: "미국 연방준비제도(Fed)의 기준금리 인하 속도 조절과 고금리 장기화(Higher for Longer) 기조가 이어지면서, 미국 30년 장기국채(TLT 기초자산)를 기반으로 삼는 월배당 커버드콜 ETF들로 투자자들의 자금 유입이 집중되었습니다."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치(환헤지 차이)]</strong> 본 분석의 4종 ETF(<code>476550</code>, <code>481060</code>, <code>473330</code>, <code>472830</code>)는 기초자산이 모두 미국 30년 장기국채로 동일합니다. 단, <code>476550</code>·<code>481060</code>은 <strong>환헤지(H)</strong> 상품이고 <code>473330</code>·<code>472830</code>은 <strong>환노출</strong> 상품이므로, 성과 차이는 옵션 전략뿐 아니라 원/달러 환율 변동 반영 여부가 크게 작용한다는 점을 유의하시기 바랍니다.
@@ -200,6 +201,13 @@ $$\frac{\Delta P}{P} \approx -D_{\text{mod}} \times \Delta y$$
 * 금융위원회·금융감독원: 자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률 관련 규정
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 미국 배당다우존스(SCHD) 커버드콜 4대장 실측 비교: TIGER 타겟 7% vs TIGER 10% 데일리 vs KODEX vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/20/group03-schd-covered-call-comparison.html)
+- [[2026년 11월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

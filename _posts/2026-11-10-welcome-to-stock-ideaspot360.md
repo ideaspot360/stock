@@ -17,6 +17,7 @@ fact_check_sources:
   - "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 집합투자규약 및 투자설명서)"
   - "https://www.cboe.com (Chicago Board Options Exchange - Cboe BXM BuyWrite Index Methodology)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
+description: "수많은 개인 투자자들이 매일 쏟아지는 자극적인 뉴스, 출처 불명의 소문, 그리고 급등주의 화려한 상승세에 휩쓸려 충동적인 매매를 반복합니다. 장이 열리면 조급함에 쫓겨 추격 매수를 감행하고, 주가가 조정을 받으면 공포를 이기지 못해 손실을 확정 짓는 악순환은 결국..."
 ---
 
 ## 🏛️ 들어가며: 감정이 아닌 객관적 데이터로 시장을 읽는다

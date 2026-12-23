@@ -17,7 +17,7 @@ image: "/assets/img/posts/chart_theory_09_bollinger_squeeze_anatomy.png"
 
 일반적인 가격 채널(예: 엔벨로프)이 중심선 대비 고정 비율(`±5%`, `±10%`)을 더하고 빼는 정적 폭을 가진다면, 1980년대 초 존 볼린저(John Bollinger)가 고안한 **볼린저 밴드** (Bollinger Bands)는 시장의 **표준편차** ($\sigma$)에 비례해 밴드의 폭이 스스로 수축하고 팽창하는 동적(Dynamic) 변동성 채널입니다 [출처: BollingerBands.com / StockCharts].
 
-그러나 실전에서 많은 투자자들은 앞선 8편의 `RSI 70` 과매수 함정과 똑같은 실수를 반복합니다. 즉, <strong>"상단 밴드(+2σ)에 닿으면 무조건 매도하고 하단 밴드(-2σ)에 닿으면 무조건 매수한다"</strong>는 고정관념에 빠져, 강한 추세가 시작되는 **밴드 워킹** (Band Walk) 구간에서 조기 매도하거나 변동성 스퀴즈 직후의 **헤드 페이크** (Head Fake)에 휘둘리는 것입니다. 본 글에서는 볼린저 밴드(`20, 2`)와 파생 지표(`BandWidth`, `%B`)의 통계적 구조를 정리하고, 현대차(`005380.KS`) 1년 실측 데이터로 변동성 수축과 팽창 주기를 검증합니다.
+그러나 실전에서는 앞선 8편의 <code>RSI 70</code> 과매수 함정과 똑같은 장면이 반복됩니다. <strong>"상단 밴드(+2σ)에 닿으면 무조건 매도, 하단 밴드(-2σ)면 무조건 매수"</strong>라고 단정했다가 강한 추세의 <strong>밴드 워킹 (Band Walk)</strong>을 통째로 놓치거나, 수축 직후의 <strong>헤드 페이크 (Head Fake)</strong>에 손절부터 당하기 십상입니다. 볼린저 밴드(<code>20, 2</code>)를 제대로 쓰려면 <code>BandWidth</code>와 <code>%B</code>가 말하는 변동성 수축·팽창의 리듬부터 읽어야 합니다. 현대차(<code>005380.KS</code>) 1년 차트로 그 실제 궤적을 대조했습니다.
 
 ---
 
@@ -74,6 +74,13 @@ $$\text{BandWidth (\%)} = \frac{\text{Upper} - \text{Lower}}{\text{SMA}_{20}} \t
 3. **중심선(`SMA 20`)을 추세 유지선으로 활용**: 상단 밴드 워킹이 진행되는 강세장에서는 20일 중심선이 동적 지지선 역할을 하며, 중심선을 종가상 이탈할 때 추세 약화 신호로 해석하는 것이 일관된 리스크 관리 기준입니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 모멘텀 오실레이터(RSI·MACD)와 다이버전스(Divergence)의 해부: 과매수·과매도 함정과 추세 반전 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/02/session-08-rsi-macd-divergence.html)
+- [[차트이론] 일목균형표(Ichimoku Cloud)의 해부: 전환선·기준선과 구름대(Kumo) 균형 역학의 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/06/chart-theory-10-ichimoku-kinko-hyo-cloud-equilibrium.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

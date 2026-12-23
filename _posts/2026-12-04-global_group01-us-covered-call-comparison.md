@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["미국 증권거래위원회(SEC) EDGAR 공시 시스템 (sec.gov)", "Cboe Global Markets 옵션 규격 (cboe.com)", "Goldman Sachs·NEOS·JPMorgan·Global X 공식 ETF 공시", "Yahoo Finance 일별 원천 종가 및 분배금 실측 데이터 (2025-12-01 ~ 2026-12-01)"]
 fact_check_sources: ["https://www.sec.gov/edgar (미국 증권거래위원회 EDGAR 공식 투자설명서)", "https://www.cboe.com (Cboe S&P 500 옵션 및 BuyWrite 지수 규격)", "https://finance.yahoo.com (미국 상장 ETF 시세 및 분배금 이력)"]
 image: "/assets/img/posts/global_group01_sp500_covered_call_comparison_ko_v2.png"
+description: "2026년 12월 현재 미국 증시에 상장된 대표 S&P 500 커버드콜 ETF 4대장(JEPI, SPYI, GPIX, XYLD)의 합산 순자산(AUM)은 약 680억 달러(원화 약 90조 원 이상)를 넘어섰습니다. 국내 투자자들의 미국 직투 및 연금 계좌에서도..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>SPYI</code>, <code>GPIX</code>, <code>XYLD</code>는 S&amp;P 500 지수를 직접 추종하지만, <strong>JEPI는 액티브 저변동성 주식 바스켓에 ELN을 결합</strong>한 구조여서 <code>SPY</code>와 보유 종목 비중이 다릅니다. 본주 <code>SPY</code> 대비 분석 시 <code>JEPI</code>의 방어적 주식 선별 효과가 함께 반영되어 있음을 감안하시기 바랍니다.
@@ -103,6 +104,13 @@ image: "/assets/img/posts/global_group01_sp500_covered_call_comparison_ko_v2.png
 특히 월배당 커버드콜은 총수익의 상당 부분이 정기 분배금 형태로 지급되므로, **은퇴자나 고소득 직장인이 일반 직투 계좌로 대규모 자금을 운용할 경우 연간 2,000만 원 금융소득종합과세 기준에 빠르게 도달**할 수 있습니다. 반면 해외 직투 계좌는 `GPIX`나 `SPYI`처럼 국내에 아직 동일 구조로 출시되지 않은 전략 상품에 직접 접근하고 외화(USD) 자산을 직접 보유할 수 있다는 장점이 있으므로, 투자 금액 규모와 세율 구간, 달러 현금흐름 필요 여부에 따라 직투 계좌와 국내 절세 계좌(ISA·연금저축·IRP)를 병행해 배치하는 전략이 합리적입니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 나스닥 100 커버드콜 4대장 실측 비교: QYLD vs GPIQ vs QQQI vs JEPQ — 100% ATM vs 동적 옵션 vs ELN](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/05/global_group02-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

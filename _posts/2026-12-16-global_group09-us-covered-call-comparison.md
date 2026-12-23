@@ -10,6 +10,7 @@ slug: global_group09-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — RYLD, IWMI, RDTE, IWMY, IWM, KRW=X 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Global X, NEOS, Roundhill, Defiance 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group09_russell_income_comparison_ko_202612.png"
+description: "미국 대형 기술주(나스닥 100·S&P 500)에 편중된 서학개미의 인컴 포트폴리오를 중소형주 영역으로 확장해 주는 러셀 2000 소형주 커버드콜 4대장(RYLD, IWMI, RDTE, IWMY)의 최근 1년(2025-12-11 ~ 2026-12-10..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>RYLD</code>, <code>IWMI</code>, <code>RDTE</code>, <code>IWMY</code>)는 모두 미국 중소형주 대표 지수인 <strong>러셀 2000(Russell 2000)</strong>을 기초자산으로 삼습니다. 따라서 본주 <code>IWM</code> 대비 성과 차이는 순수하게 옵션 만기(월간 vs 0DTE/위클리)와 매도 전략 차이에서 비롯된 결과로 해석하실 수 있습니다.
@@ -73,6 +74,13 @@ image: "/assets/img/posts/global_group09_russell_income_comparison_ko_202612.png
    만약 향후 연준의 금리 인하 사이클이 본격화되어 러셀 2000 소형주가 가파른 추세적 상승장에 진입한다면, `100%` ATM 콜매도 구조의 `RYLD`는 상방이 즉시 막혀 자본 차익에서 소외될 위험이 큽니다. 반면 일부 상방 참여 여력을 남겨두는 Section 1256 콜 스프레드 구조의 `IWMI` (`-8.32%` 주가 방어)나 OTM 데일리 콜매도를 활용하는 `RDTE`는 상승 추세에서 상대적으로 유리한 구조를 가집니다. 따라서 한국 투자자는 횡보·박스권 국면과 추세 상승 국면을 구분해 소형주 인컴 ETF의 전략 비중을 탄력적으로 조절하는 것이 바람직하며, 원화 환산 수익률과 세후 현금흐름을 함께 점검하는 습관이 필수적이며, 단기 고분배율에 현혹되지 않고 기초지수 추세와 변동성 비용을 균형 있게 따져보는 전략적 접근이 요구됩니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 서학개미가 열광한 크립토·비트코인 커버드콜 4대장 실측: BTCI vs MSTY vs CONY vs YBIT — 하락장 역복리와 원화 환산 리스크](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/15/global_group08-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 50% 성장참여 · 데일리 커버드콜 4파전: ISPY vs QYLG vs XYLG vs DJIA 실측 비교 (연말 배당락과 세후 현금흐름)](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/18/global_group10-us-50pct-growth-daily-overwrite-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

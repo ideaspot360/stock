@@ -10,6 +10,7 @@ slug: global_group08-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — BTCI, MSTY, CONY, YBIT, IBIT, MSTR, COIN, KRW=X 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — NEOS 및 YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group08_crypto_income_comparison_ko_202612.png"
+description: "국내 서학개미 사이에서 연 19% ~ 42%에 달하는 파격적인 주배당·월배당으로 큰 인기를 끈 크립토·비트코인 초고배당 커버드콜 4대장(BTCI, MSTY, CONY, YBIT)이 지난 1년간(2025-12-11 ~ 2026-12-10, 251거래일) 실제..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(크립토 테마 참고용)]</strong> 본 분석은 가상자산 관련 커버드콜 4종을 다룹니다. <code>BTCI</code>·<code>YBIT</code>는 현물 비트코인 ETF(<code>IBIT</code>), <code>MSTY</code>는 마이크로스트래티지(<code>MSTR</code>), <code>CONY</code>는 코인베이스(<code>COIN</code>)를 기초로 하며, 차트의 <code>IBIT</code>/<code>MSTR</code>은 크립토 시장 전반의 변동성을 가늠하기 위한 <strong>참고 기준선</strong>입니다.
@@ -79,6 +80,13 @@ image: "/assets/img/posts/global_group08_crypto_income_comparison_ko_202612.png"
    네 종목 모두 지난 1년간 주가 자체가 `-60.03% ~ -82.23%` 하락했기 때문에, 향후 비트코인과 크립토 관련주가 강하게 반등하더라도 단기 콜옵션 매도 상방 캡에 막혀 본주(`IBIT`·`MSTR`·`COIN`)의 회복 속도를 따라가지 못하는 구조적 한계를 안고 있습니다. 특히 `BTCI`는 월간 커버드콜 및 Section 1256 콜 스프레드 구조를 통해 주가 하락폭을 `-60.03%`로 억제하고 역복리 드래그도 `-7.14%p`로 가장 낮췄으나, 여전히 원금 변동성이 매우 크므로 초고배당 수치만 보고 레버리지 대용으로 접근하는 것은 피해야 하며 포트폴리오 내 위성 비중으로만 제한 운용하는 원칙이 필요하며, 시장 급락 시 현금 흐름과 원금 변동성의 균형을 항상 점검해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 단일주식 초고배당 커버드콜 4대장 실측 비교: NVDY vs TSLY vs AMZY vs FBY — 현금 디리스킹과 역복리 수학](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/14/global_group07-us-covered-call-comparison.html)
+- [[2026년 12월] 러셀 2000 소형주 커버드콜 4대장 실측 비교: RYLD vs IWMI vs RDTE vs IWMY — 한국 투자자 관점의 환율·세후 수익 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/16/global_group09-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

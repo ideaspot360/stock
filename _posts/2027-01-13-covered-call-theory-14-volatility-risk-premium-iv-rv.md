@@ -78,6 +78,13 @@ Cboe `^VIX`는 향후 30달력일의 기대 변동성을 나타내므로, 정확
 - **풋옵션 편향(Skew) 효과:** `VIX`와 `VXN`은 지수 전체 외가격(OTM) 콜·풋옵션 가격을 가중 평균한 지수이므로, 실제 커버드콜이 매도하는 특정 행사가의 **단일 콜옵션 내재변동성**과는 차이가 있습니다. 특히 하락 방어 수요가 집중되는 OTM 풋옵션의 변동성이 콜옵션보다 높아(변동성 스큐), 순수 콜옵션 매도가 실제로 수취하는 VRP는 지수 `VIX` 기반 VRP보다 작을 수 있습니다.
 - **기초자산 방향성 위험:** VRP는 옵션 가격의 공정가치 대비 괴리(변동성 요소)만 설명합니다. 기초자산 가격이 크게 하락하면 콜옵션 프리미엄(VRP)으로 상쇄할 수 있는 범위 이상으로 원금 손실이 발생하며, 반대로 급등장에서는 행사가 이상의 상승 수익을 포기하는 기회비용(델타·감마 리스크)이 발생합니다.
 
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 13] 커버드콜 vs 현금확보 풋매도의 수학적 등가성과 은퇴 인출(SORR) 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/11/covered-call-theory-13-cash-secured-put-equivalence-sorr.html)
+- [[커버드콜 이론 15] 만기 구조의 수학: 먼슬리(30DTE)·위클리(7DTE)·초단기(1DTE) 옵션의 세타 수확과 감마 리스크 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/15/covered-call-theory-15-dte-theta-gamma-expiration-math.html)
+
+
 ## 참고 출처
 
 - Cboe Global Markets, *Cboe Volatility Index (VIX) Methodology* (`https://www.cboe.com/tradable_products/vix/`)

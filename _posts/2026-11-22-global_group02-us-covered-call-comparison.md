@@ -25,6 +25,7 @@ fact_check_sources:
   - "https://www.cboe.com (Cboe - 나스닥 100 지수 옵션 거래 규격 및 Section 1256 계약 명세)"
   - "대한민국 소득세법 제118조의2 (국외자산 양도소득의 범위) 및 조세특례제한법 제91조의18"
 image: "/assets/img/posts/group02_us_nasdaq_covered_call_comparison.png"
+description: "미국 빅테크 M7 기업들을 중심으로 글로벌 증시의 상승세를 이끌어온 나스닥 100 지수는 장기 자본 차익을 추구하는 서학개미 투자자들에게 필수적인 투자 자산으로 자리 잡았습니다. 그러나 인플레이션 장기화와 고금리 기조 속에서 정기적인 현금흐름을 확보하려는 수요가..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>QQQI</code>, <code>GPIQ</code>, <code>QYLD</code>는 나스닥 100 지수를 기초로 하지만, <strong>JEPQ는 액티브 나스닥 100 선별 바스켓 + ELN</strong> 구조입니다. 따라서 <code>QQQ</code>를 공통 본주로 보되, <code>JEPQ</code>는 매니저의 종목 비중 조절 효과가 포함된 결과로 이해하시기 바랍니다.
@@ -171,6 +172,13 @@ image: "/assets/img/posts/group02_us_nasdaq_covered_call_comparison.png"
 
 **한국 세금 및 계좌별 절세 비교 (해외 직투 vs 국내 상장 ISA·연금계좌)**:
 해외 직투 계좌에서 매월 수령하는 분배금에는 미국 현지 배당소득세 `15%`가 원천징수(한국 `15.4%` 세율 기준)되며, 연간 이자·배당 금융소득 합계액이 `2,000만 원`을 초과하면 금융소득종합과세 및 건강보험료 피부양자 탈락 리스크에 노출됩니다. 매매 차익에 대해서도 연간 `250만 원` 기본공제 후 초과분에 `22%`(지방소득세 포함)의 양도소득세가 별도로 부과됩니다. 반면 국내 증시에 상장된 미국 지수 커버드콜 ETF를 개인종합자산관리계좌(ISA)나 연금저축·IRP 등 절세 계좌에서 운용하면, 계좌 내부에서 발생하는 분배금과 매매 차익에 대해 즉시 과세하지 않고 과세이연 효과를 누릴 수 있습니다. 특히 중개형 ISA는 만기 해지 시 일반형 `200만 원`(서민형 `400만 원`)까지 비과세 한도가 적용되고 초과분도 `9.9%` 분리과세로 종결되므로, 장기 분배금 재투자 복리 효율에서 유리한 구조를 제공합니다.
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] S&P 500 커버드콜 4대장 실측 맞대결: JEPI vs SPYI vs GPIX vs XYLD — 동적 오버라이트는 시장을 이겼는가?](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/19/sp500-covered-call-showdown-jepi-spyi-gpix-xyld.html)
+- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

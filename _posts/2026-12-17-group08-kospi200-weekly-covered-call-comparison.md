@@ -17,6 +17,7 @@ fact_check_sources:
   - "https://www.soletf.com"
   - "https://www.tigeretf.com"
 verification_date: "2026-12-14"
+description: "국내 상장 커버드콜 시장에서 단일 상품 기준 최대 순자산 규모를 형성하고 있는 전장은 단연 코스피 200 위클리 커버드콜 섹터입니다. 매월 한 번 만기가 도래하는 전통 월간 옵션 대신 매주 두 차례 돌아오는 위클리(주간) 옵션을 매도해 프리미엄 수취 빈도를..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 완전 일치]</strong> 본 분석의 4종 ETF(<code>498400</code>, <code>475720</code>, <code>0167B0</code>, <code>0104N0</code>)는 모두 국내 코스피 200 지수를 기초자산으로 사용합니다. 동일 지수 위에서 <strong>위클리 옵션 매도 비중·행사가(ATM/OTM)·목표 분배율</strong>에 따른 성과 차이를 1:1로 비교하기 위한 분석입니다.
@@ -110,6 +111,13 @@ verification_date: "2026-12-14"
 - **코스피 200 반등장 참여와 완만한 인컴의 균형을 원하는 투자자**: 옵션 매도 비중을 낮추고 총보수(`0.25%`)를 낮춘 **TIGER 200타겟위클리커버드콜** (`0104N0`)이 주가 방어력과 역복리 드래그 억제 측면에서 유리한 구조를 보였습니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
+- [[2026년 12월] 코스피 200 액티브 커버드콜 4종 비교: KODEX·TIGER·PLUS·SOL 0.5% 보수 실측 성적표](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/19/group09-kospi200-active-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) ETF 정보 데이터 시스템](https://www.krx.co.kr)

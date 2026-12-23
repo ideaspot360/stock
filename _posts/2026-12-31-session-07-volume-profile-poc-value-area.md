@@ -16,7 +16,7 @@ image: "/assets/img/posts/chart_theory_07_volume_profile_anatomy.png"
 
 일반적인 주식 차트 하단에 배치되는 수직 거래량 막대(Time-based Volume)는 <strong>"특정 시간(일·주·분) 동안 몇 주가 거래되었는가"</strong>를 보여줍니다. 반면, 차트의 수직 가격 축(Y축)을 따라 수평 히스토그램 형태로 그려지는 **거래량 프로파일** (Volume Profile)은 <strong>"특정 가격대에 누적 거래량이 얼마나 집중되었는가"</strong>를 정량화하는 지표입니다 [출처: CME Group / Auction Market Theory].
 
-이 도구의 이론적 토대는 시카고상품거래소(CBOT)의 피터 스타이들마이어(Peter Steidlmayer)가 정립한 **경매 시장 이론** (Auction Market Theory, AMT)에 있습니다. 시장은 매수자와 매도자가 적정 가치(Fair Value)를 탐색하며 거래를 성사시키는 연속적인 경매장이며, 가격은 **균형** (Balance, 횡보)과 **불균형** (Imbalance, 추세 탐색) 상태를 교대로 순환합니다. 본 글에서는 거래량 프로파일의 4대 핵심 개념인 **POC**, **밸류에어리어(VA 70%)**, **HVN**, **LVN**의 원리를 정리하고, 삼성전자(`005930.KS`) 1년 실측 데이터로 매물대 집중과 가격 회귀 현상을 검증합니다.
+이 도구의 이론적 토대는 시카고상품거래소(CBOT)의 피터 스타이들마이어(Peter Steidlmayer)가 정립한 <strong>경매 시장 이론 (Auction Market Theory, AMT)</strong>입니다. 시장은 매수자와 매도자가 적정 가치(Fair Value)를 탐색하며 거래를 성사시키는 연속 경매장이고, 가격은 <strong>균형 (Balance, 횡보)</strong>과 <strong>불균형 (Imbalance, 추세 탐색)</strong>을 번갈아 오갑니다. 막연한 지지·저항 대신 거래가 실제로 몰린 가격대를 보려면 <strong>POC</strong>, <strong>밸류에어리어 (VA 70%)</strong>, <strong>HVN</strong>, <strong>LVN</strong> 네 지표를 함께 읽어야 합니다. 삼성전자(<code>005930.KS</code>) 1년 데이터로 그 가격 회귀력을 직접 확인했습니다.
 
 ---
 
@@ -71,6 +71,13 @@ $$\sum_{p \in [\text{VAL},\, \text{VAH}]} V(p) \ge 0.70 \times \sum_{p} V(p)$$
 3. **LVN 구간 리스크 관리**: 두터운 HVN을 뚫고 LVN 구간으로 진입할 때는 가격 변동 속도가 급격히 빨라지므로, 추격 진입이나 손절 지연 시 슬리피지(Slippage) 폭이 평소보다 커질 수 있음을 사전에 감안해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 추세선과 가격 채널의 해부: 유효 추세선 3점 검증과 가짜 돌파(Fakeout) 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/29/session-06-trendlines-channels-fakeout.html)
+- [[차트이론] 모멘텀 오실레이터(RSI·MACD)와 다이버전스(Divergence)의 해부: 과매수·과매도 함정과 추세 반전 판별 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/02/session-08-rsi-macd-divergence.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

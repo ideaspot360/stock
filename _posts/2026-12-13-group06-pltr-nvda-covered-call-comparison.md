@@ -10,6 +10,7 @@ slug: group06-pltr-nvda-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 0040Y0.KS, 0040X0.KS, 0000D0.KS, PLTR, NVDA, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group06_pltr_nvda_covered_call_comparison_202612.png"
+description: "AI 소프트웨어와 반도체 대표 주도주인 팔란티어(Palantir, PLTR) 및 엔비디아(NVIDIA, NVDA) 단일 종목에 약 30% 비중으로 투자하고 나머지 70%를 채권으로 채운 팔란티어·엔비디아 채권혼합 커버드콜 3파전(SOL..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(이종 종목 혼합 참고용)]</strong> 본 분석은 AI 주도주 채권혼합 상품인 <strong>팔란티어 기반 2종(0040Y0, 0040X0)과 엔비디아 기반 1종(0000D0)</strong>을 한데 묶어 비교합니다. 기초 단일종목과 채권 비중이 서로 다르므로, 절대 수익률의 단순 우열보다 <strong>AI 대표 단일주 채권혼합 상품 간 방어력 및 인컴 구조 차이</strong>를 살피는 참고용 분석으로 보시기 바랍니다.
@@ -74,6 +75,13 @@ AI 소프트웨어와 반도체 대표 주도주인 <strong>팔란티어(Palanti
    본주 `PLTR` (`σ 64.22%`, MDD `-44.75%`)과 `NVDA` (`σ 54.58%`, MDD `-47.53%`) 대비 세 채권혼합형은 연환산 변동성을 `15.10% ~ 19.67%`로 3분의 1 수준까지 압축했습니다. 다만 일반 과세 계좌에서는 매월 `15.4%` 배당소득세가 원천징수되므로, 연 `11% ~ 20%`대 분배금을 수취하는 구조에서는 퇴직연금(DC/IRP)이나 ISA·연금저축 등 과세이연 계좌를 활용하는 것이 세후 복리 관리에 유리합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 테슬라 채권혼합 커버드콜 3파전 실측 비교: KODEX vs PLUS vs RISE — 채권 듀레이션과 환노출이 가른 12%p 격차](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/12/group05-tesla-bond-covered-call-comparison.html)
+- [[2026년 12월] 미국 30년 장기국채 커버드콜 4대장 실측 비교: TIGER vs KODEX(환헤지) vs SOL vs RISE(환노출)](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/14/group07-tlt-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) 정보데이터시스템 — ETF 시세 및 분배금 공시](https://data.krx.co.kr)

@@ -22,6 +22,7 @@ fact_check_sources:
   - "https://www.cboe.com (Cboe - S&P 500 지수 옵션 거래량 및 섹션 1256 계약 규격)"
   - "대한민국 소득세법 제118조의2 (국외자산 양도소득의 범위) 및 조세특례제한법 제91조의18"
 image: "/assets/img/posts/group01_sp500_covered_call_comparison_v2.png"
+description: "월스트리트의 파생 결합형 인컴 ETF 시장은 최근 3년간 가파른 양적 성장을 기록했습니다. 미국 ETF 생태계 내에서 S&P 500 지수를 기반으로 콜옵션을 매도하는 커버드콜 전략의 총 순자산(AUM) 규모만 이미 680억 달러(한화 약 95조 원)를..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> <code>SPYI</code>, <code>GPIX</code>, <code>XYLD</code>는 S&amp;P 500 지수를 직접 추종하지만, <strong>JEPI는 액티브 저변동성 주식 바스켓에 ELN을 결합</strong>한 구조여서 <code>SPY</code>와 보유 종목 비중이 다릅니다. 본주 <code>SPY</code> 대비 분석 시 <code>JEPI</code>의 방어적 주식 선별 효과가 함께 반영되어 있음을 감안하시기 바랍니다.
@@ -202,6 +203,13 @@ JEPI는 단순한 S&P 500 커버드콜이 아닙니다. 기초자산이 약 100~
 * [국세청·기획재정부](https://www.nts.go.kr): 대한민국 소득세법 제118조의2(국외자산 양도소득세 22%) 및 조세특례제한법 제91조의18(중개형 ISA 비과세·분리과세 규정)
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 미국 나스닥 100 커버드콜 4대장 실측 비교: JEPQ vs QQQI vs GPIQ vs QYLD](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/22/global_group02-us-covered-call-comparison.html)
+- [[2026년 11월] 미국 배당성장 커버드콜 4대장 실측 비교: DIVO vs KNG vs BALI vs QDVO — 자본 방어력 vs 최대 현금흐름](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/11/26/global_group03-us-covered-call-comparison.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

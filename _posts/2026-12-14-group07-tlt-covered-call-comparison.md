@@ -10,6 +10,7 @@ slug: group07-tlt-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 476550.KS, 481060.KS, 473330.KS, 472830.KS, TLT, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group07_tlt_covered_call_comparison_202612.png"
+description: "미국 20년 이상 장기국채(TLT)를 기초자산으로 매월 0.7% ~ 1% 수준의 분배금을 지급하는 미국 30년 장기국채 커버드콜 4대장(TIGER 미국30년국채커버드콜액티브(H), KODEX 미국30년국채타겟커버드콜(합성 H), SOL..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치(환헤지 차이)]</strong> 본 분석의 4종 ETF(<code>476550</code>, <code>481060</code>, <code>473330</code>, <code>472830</code>)는 기초자산이 모두 미국 30년 장기국채로 동일합니다. 단, <code>476550</code>·<code>481060</code>은 <strong>환헤지(H)</strong> 상품이고 <code>473330</code>·<code>472830</code>은 <strong>환노출</strong> 상품이므로, 성과 차이는 옵션 전략뿐 아니라 원/달러 환율 변동 반영 여부가 크게 작용한다는 점을 유의하시기 바랍니다.
@@ -76,6 +77,13 @@ image: "/assets/img/posts/group07_tlt_covered_call_comparison_202612.png"
    세율 `0.0%` 조건의 `[세트 2]`에서도 4개 ETF 모두 분배금 전액 재투자 시 단순 보유보다 성과가 하락(`-0.15%p ~ -0.76%p`)하고 MDD가 확대되었습니다. 이는 장기국채 가격 및 환율 하락 국면에서 수령한 월 분배금을 동일 ETF에 기계적으로 재투입하면서 손실 노출 좌수가 늘어났기 때문입니다. 따라서 일반 계좌의 `15.4%` 배당소득세 부담을 피하기 위해 연금저축·IRP·ISA 등 과세이연 계좌를 우선 활용하되, 금리·환율 약세 구간에서는 수령한 분배금을 동일 상품에 자동 재투자하기보다 현금성 자산이나 타 자산으로 분산 배분하고 환율 레벨에 따라 환헤지 비중을 조절하는 전략이 합리적입니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/13/group06-pltr-nvda-covered-call-comparison.html)
+- [[2026년 12월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/17/group08-kospi200-weekly-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) 정보데이터시스템 — ETF 시세 및 분배금 공시](https://data.krx.co.kr)

@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["한국거래소(KRX) 정보데이터시스템 (data.krx.co.kr)", "금융감독원 전자공시시스템(DART) (dart.fss.or.kr)", "미래에셋자산운용 TIGER ETF 공식 공시 (tigeretf.com)", "삼성자산운용 KODEX ETF 공식 공시 (samsungfund.com)", "Yahoo Finance KRX 일별 수정/원천 시세 및 분배금 실측 데이터 (2025-12-02 ~ 2026-12-02)"]
 fact_check_sources: ["https://data.krx.co.kr (한국거래소 정보데이터시스템 - 시장 통계 및 ETF 지수 규격)", "https://dart.fss.or.kr (금융감독원 전자공시시스템 - 집합투자규약 및 보수 공시)", "https://www.samsungfund.com (삼성자산운용 KODEX 공식 ETF 공시)"]
 image: "/assets/img/posts/2026-12-02-group01-nasdaq100-covered-call-comparison_group01_nasdaq100_covered_call_comparison_v2.png"
+description: "2026년 12월 현재 국내 상장 미국 나스닥 100 커버드콜 시장은 순자산총액(AUM) 합산 4조 원을 상회하는 최대 격전지입니다. 연 12%에서 높게는 20% 안팎의 현금 분배율을 내세우며 월배당 수요를 흡수하고 있지만, 같은 나스닥 100 지수를 추종하더라도..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 조건부 일치]</strong> 본 분석의 4종 ETF(<code>486290</code>, <code>494300</code>, <code>491620</code>, <code>441680</code>)는 모두 미국 대형 기술주 100종목 계열(나스닥 100 등)을 기초로 합니다. 다만 <code>491620</code>은 미국테크100 지수 기반이며 <code>441680</code>은 합성형 구조를 취하고 있어, 세부 지수 구성 및 추적 오차에서 미세한 차이가 발생할 수 있음을 감안해 참고하시기 바랍니다.
@@ -105,6 +106,13 @@ image: "/assets/img/posts/2026-12-02-group01-nasdaq100-covered-call-comparison_g
 3. **세후 실질 수익률 변수**: 본 백테스팅은 세전 기준입니다. 국내 상장 해외 커버드콜 ETF의 분배금은 일반 계좌에서 `15.4%` 배당소득세가 원천징수되므로, 절세계좌(ISA·연금저축·IRP) 여부에 따라 실제 체감 현금흐름은 달라집니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 코스피 200 위클리 커버드콜 4대장 실측 비교: KODEX vs RISE vs SOL vs TIGER](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/25/group08-kospi200-weekly-covered-call-comparison.html)
+- [[2026년 12월] S&P 500 커버드콜 4대장 실측 비교: TIGER 타겟데일리 vs RISE 데일리고정 vs KODEX 데일리OTM vs ACE 데일리타겟](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/04/group02-sp500-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

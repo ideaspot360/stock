@@ -17,7 +17,7 @@ image: "/assets/img/posts/covered_call_theory_17_path_dependency_3paths.png"
 
 주식 단순 보유 전략은 마르코프 성질에 가까워, 중간에 어떤 출렁임을 겪었든 배당 재투자와 거래비용이 같다면 <strong>시작가 ($S_0$)</strong>와 <strong>종료가 ($S_T$)</strong>만으로 최종 누적 수익률이 결정됩니다. 반면 매월 콜옵션을 매도하고 만기마다 행사가를 새로 설정하는 커버드콜 전략은 <strong>경로 의존성 (Path Dependency)</strong>을 갖습니다. 같은 100으로 출발해 같은 100으로 돌아왔더라도, 중간에 V자 급락과 급등이 반복되면 계좌 원금이 계단식으로 훼손될 수 있습니다.
 
-본 글에서는 ① 만기 페이오프 비대칭과 복리 훼손 수식을 도출하고, ② 최종가가 모두 100.00으로 동일한 3가지 통제 경로의 6개월 누적 결과를 비교한 뒤, ③ Yahoo Finance에서 수집한 `SPY`·`QQQ`·`^VIX`·`^VXN`·`^IRX` 실측 데이터를 적용한 최근 12개월 월간 롤오버 시뮬레이션 결과를 검증합니다.
+똑같이 100에서 출발해 100으로 끝난 주가라도 중간에 V자 급락과 급등을 몇 번 거쳤느냐에 따라 커버드콜 계좌는 크게 깎일 수 있습니다. 먼저 그 비대칭 복리 훼손이 왜 생기는지 수식과 3가지 통제 경로(6개월)로 확인해 보고, 이어서 실제 <code>SPY</code>·<code>QQQ</code>·<code>^VIX</code>·<code>^VXN</code>·<code>^IRX</code> 12개월 월간 롤오버 시뮬레이션에서는 어떤 결과가 나왔는지 따져봅니다.
 
 ---
 
@@ -148,6 +148,13 @@ $$
 따라서 커버드콜을 분석할 때는 연 환산 분배율 한 줄이 아니라, ① 대상 자산의 급락 후 V자 반등 빈도, ② 옵션 행사가 여유폭($m$), ③ 롤오버 주기(일간·주간·월간)를 함께 점검해야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 16] 배당락(Ex-Dividend)과 조기행사(Early Assignment) 위험: 풋-콜 패리티 경계와 수익 방어 원리](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/17/covered-call-theory-16-ex-dividend-early-assignment-parity.html)
+- [[커버드콜 이론 15] 만기 구조의 수학: 먼슬리(30DTE)·위클리(7DTE)·초단기(1DTE) 옵션의 세타 수확과 감마 리스크 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/15/covered-call-theory-15-dte-theta-gamma-expiration-math.html)
+
 
 ## 참고 출처
 

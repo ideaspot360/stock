@@ -23,6 +23,7 @@ fact_check_sources:
   - "https://www.cboe.com (Chicago Board Options Exchange - 0DTE 및 월간 옵션 만기 결제 체계)"
   - "자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률"
 image: "/assets/img/posts/group03_schd_covered_call_comparison_v2.png"
+description: "미국 대표 배당성장 지수인 Dow Jones U.S. Dividend 100(SCHD)을 기초자산으로 삼으며 연 7%에서 15% 수준의 월분배금을 지급하는 커버드콜 ETF들은 은퇴 준비자와 연금 생활자의 월배당 포트폴리오에서 핵심 축(합산 순자산 약 1조 4천억..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(참고용)]</strong> 본 분석은 미국 배당성장 커버드콜 라이벌 4종(<code>458760</code>, <code>0008S0</code>, <code>483290</code>, <code>490600</code>)을 비교합니다. 앞선 3종은 미국배당다우존스(SCHD) 지수를 따르지만, <strong>490600은 KEDI 미국 배당100 지수</strong>를 추종합니다. 따라서 본주(SCHD) 라인은 4종의 시장 방향성을 가늠하는 <strong>참고 기준선</strong>으로 이해하시기 바랍니다.
@@ -175,6 +176,13 @@ KB자산운용의 **RISE 미국배당100데일리고정커버드콜(490600)**은
 * 금융위원회·금융감독원: 자본시장과 금융투자업에 관한 법률 및 금융소비자 보호에 관한 법률 관련 규정
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 11월] 나스닥 100 커버드콜 4대장 실측 비교: TIGER 타겟 15% vs KODEX 1% OTM vs RISE vs TIGER 합성](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/18/group01-nasdaq100-covered-call-comparison.html)
+- [[2026년 11월] 미국 30년 국채 커버드콜 4대장 실측 비교: TIGER vs KODEX vs SOL vs RISE](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/11/21/group07-tlt-covered-call-comparison.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

@@ -11,6 +11,7 @@ verification_date: "2026-12-02"
 sources: ["Cboe Global Markets Options Specifications & 0DTE Microstructure (cboe.com)", "Black-Scholes-Merton Option Pricing Model (Continuous-Time Greeks)", "알파인컴 랩 커버드콜 이론 마스터 커리큘럼 (Episode 04)"]
 fact_check_sources: ["https://www.cboe.com (Cboe Global Markets 옵션 만기 및 0DTE 시장 규격)", "https://data.krx.co.kr (한국거래소 파생상품시장 옵션 최종거래일 규격)"]
 image: "/assets/img/posts/theory_session04_theta_decay_cliff.png"
+description: "커버드콜 ETF가 매달 높은 현금 분배금을 지급할 수 있는 핵심 원천은 무엇일까요? 주식을 단순히 보유할 때와 달리, 콜옵션을 매도(Short Call)한 포지션은 기초자산 가격이 제자리에 머물러도 시간이 흐를수록 옵션 프리미엄이 녹아내리며 확정적인 이익이..."
 ---
 
 커버드콜 ETF가 매달 높은 현금 분배금을 지급할 수 있는 핵심 원천은 무엇일까요? 주식을 단순히 보유할 때와 달리, 콜옵션을 매도(Short Call)한 포지션은 기초자산 가격이 제자리에 머물러도 **시간이 흐를수록 옵션 프리미엄이 녹아내리며 확정적인 이익이 발생**합니다. 이때 시간의 경과에 따른 옵션 가격의 하락 속도를 측정하는 그릭스(Greeks) 지표가 바로 **세타(Theta, $$\Theta$$)**입니다.
@@ -90,6 +91,13 @@ $$TV \propto \sqrt{T} \implies \Theta \propto -\frac{1}{2\sqrt{T}}$$
 3. **0DTE 장중 모델 괴리**: 만기 당일(0DTE)에는 연속 시간 가정에 기반한 블랙-숄즈 공식의 세타·감마가 발산하므로, 실제 Cboe 등 기관 운용 데스크에서는 시간 단위 이산 차분 모델과 호가 스프레드 비용을 함께 반영해 헤지 비율을 산출합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 03] 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
+- [[커버드콜 이론 05] 델타(Delta)와 감마(Gamma)의 역학: 상방 캡핑 메커니즘과 0DTE 숏 감마 리스크](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/26/covered-call-theory-05-delta-and-gamma-dynamics.html)
+
 
 ## 참고 문헌 및 공인 출처
 

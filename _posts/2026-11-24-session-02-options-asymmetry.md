@@ -24,6 +24,7 @@ fact_check_sources:
   - "John C. Hull, 'Options, Futures, and Other Derivatives'"
   - "Lawrence G. McMillan, 'Options as a Strategic Investment'"
 image: "/assets/img/posts/theory_session02_options_4quadrant_payoff.png"
+description: "지난 1편에서 살펴본 선물(Futures) 계약의 핵심은 '쌍무적 의무(Bilateral Obligation)'에 있었습니다. 선물을 매수한 자는 만기에 기초자산 가격이 아무리 폭락하더라도 약정된 가격에 인수해야 하고, 선물을 매도한 자는 가격이 수직 상승하더라도..."
 ---
 
 지난 1편에서 살펴본 선물(Futures) 계약의 핵심은 '쌍무적 의무(Bilateral Obligation)'에 있었습니다. 선물을 매수한 자는 만기에 기초자산 가격이 아무리 폭락하더라도 약정된 가격에 인수해야 하고, 선물을 매도한 자는 가격이 수직 상승하더라도 약정된 가격에 물건을 인도해야 합니다. 손익은 완벽한 1:1 대칭 선형(Linear) 구조이며, 단 한 푼의 오차도 없이 누군가의 이익은 상대방의 손실로 귀결되는 제로섬 게임이었습니다.
@@ -256,6 +257,13 @@ $$\Pi_{\text{Covered Call}}(S_T) = \underbrace{(S_T - S_0)}_{\text{본주 매수
 조급증이 사라진 트레이더만이 원하는 타점이 올 때까지 며칠이고 뇌동매매를 멈추고 기다릴 수 있는 진정한 '스나이퍼'로 거듭나게 됩니다. 단타의 알파를 옵션의 비대칭 인컴으로 잠그는 선순환 플라이휠이야말로 트레이더의 계좌를 영구히 지키는 가장 견고한 방패입니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [고배당 커버드콜 ETF의 구조와 콜옵션 매도의 본질: 상방 제한과 하방 노출 메커니즘 객관적 분석](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/15/covered-call-theory-part1-mechanics.html)
+- [[커버드콜 이론 03] 옵션 가격의 수학적 분해: 내재가치와 시간가치, 그리고 머니니스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/11/28/session-03-pricing-math-intrinsic-time.html)
+
 
 ## 참고 문헌 및 공인 실측 출처
 

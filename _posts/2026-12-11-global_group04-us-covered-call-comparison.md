@@ -10,6 +10,7 @@ slug: global_group04-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — QDTE, XDTE, QQQY, WDTE, QQQ, SPY 일별 종가 및 주배당 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — Roundhill 및 Defiance ETF 공식 투자설명서)"]
 verification_date: "2026-12-10"
 image: "/assets/img/posts/global_group04_0dte_comparison_ko_202612.png"
+description: "미국 옵션 시장의 패러다임을 바꾼 당일 만기(0DTE: Zero Days to Expiration) 초단기 옵션을 활용해 매주(연 52회) 분배금을 지급하는 미국 0DTE 초고배당 커버드콜 4대장(QDTE, XDTE, QQQY, WDTE)의 최근..."
 ---
 
 > <strong>[비교 기준 안내 · 이중 본주 매칭(2:2)]</strong> 본 분석은 초단기 0DTE 옵션 ETF 4종을 비교하며, 기초지수가 2개 그룹으로 나뉩니다. <strong>QDTE·QQQY는 나스닥 100(QQQ)</strong>, <strong>XDTE·WDTE는 S&amp;P 500(SPY)</strong>을 추종하므로, 각각 대응되는 본주(<code>QQQ</code> 및 <code>SPY</code>)와 짝지어 성과를 해석하시기 바랍니다.
@@ -79,6 +80,13 @@ image: "/assets/img/posts/global_group04_0dte_comparison_ko_202612.png"
    초단기 0DTE 옵션은 만기가 하루뿐이라 시간가치 감소(세타) 수익이 극대화되지만, 장중 급락이 발생할 경우 감마(Gamma) 리스크로 인해 옵션 손실이 빠르게 확대됩니다. 또한 장 마감 후 다음 날 개장 시 발생하는 야간 갭하락에는 당일 만기 옵션이 방어막 역할을 하지 못하므로, 높은 주배당 수치만 보고 레버리지성 상품처럼 비중을 과도하게 키우기보다 포트폴리오 전체의 현금흐름 보조 수단으로 적정 비중을 유지하는 원칙이 중요합니다. 특히 합성 롱 포지션이나 콜 스프레드 구조를 사용하는 특성상 기초지수 급락 후 급반등하는 V자 장세에서는 당일 상방 제한이 누적되어 원금 회복 속도가 본주 대비 지연될 수 있음을 반드시 염두에 두어야 합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 배당성장 커버드콜 4대장 실측 비교: KNG vs BALI vs DIVO vs QDVO — 배당귀족 vs 전술적 개별주 옵션](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/10/global_group03-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 빅테크·AI 테마 커버드콜 4대장 실측 비교: FEPI vs AIPI vs YMAX vs YMAG — 실물 보유와 합성 FoF의 성과 및 비용 구조](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/12/global_group05-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

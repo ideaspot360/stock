@@ -10,6 +10,7 @@ slug: group05-tesla-bond-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — 475080.KS, 0132K0.KS, 0013R0.KS, TSLA, KRW=X 일별 종가 및 분배금 실측)", "https://data.krx.co.kr (한국거래소 정보데이터시스템 — ETF 상장 현황 및 공시)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/group05_tesla_bond_covered_call_comparison_202612.png"
+description: "개별 종목 중 가장 높은 변동성을 보이는 테슬라(Tesla, TSLA)의 옵션 프리미엄을 수취하면서, 전체 포트폴리오의 약 70%를 채권으로 채워 하방 위험을 완충하는 테슬라 채권혼합 커버드콜 3파전(KODEX 테슬라커버드콜채권혼합액티브, PLUS..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 부분 불일치(채권혼합형 참고 비교)]</strong> 본 분석의 3종 ETF(<code>475080</code>, <code>0132K0</code>, <code>0013R0</code>)는 테슬라 단일주식에 <strong>국채/채권 70~80%가 혼합</strong>된 구조이며, 상품마다 주식:채권 비중(20:80 vs 30:70)과 채권 만기가 다릅니다. 따라서 차트와 표에 함께 표시된 테슬라(TSLA)는 1:1 복제 대상이 아닌 <strong>기초주식 변동성 참고용</strong>으로 해석하시기 바랍니다.
@@ -71,6 +72,13 @@ image: "/assets/img/posts/group05_tesla_bond_covered_call_comparison_202612.png"
    7월 말 급락 후 8~11월 반등 구간에서 세 상품이 본주(`TSLA`)의 단기 반등 탄력을 따라가지 못한 1차적 원인은 **테슬라 비중이 `30%`에 불과하고 `70%`가 채권으로 고정된 저베타 자산배분 구조**에 있으며, 여기에 콜옵션 매도의 상방 캡이 더해집니다. 또한 국내 상장 해외자산·파생 혼합형 ETF의 분배금에는 일반 계좌 기준 `15.4%` 배당소득세가 원천징수되므로(일반 계좌에서 `20%`대 분배금에 과세 후 재투자 시 세후 수익률 추가 하락), 퇴직연금(DC/IRP)이나 연금저축·ISA 등 과세이연 계좌를 활용해 세후 현금흐름을 관리하는 전략이 유리합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 빅테크·AI 커버드콜 4대장 실측 비교: RISE AI밸류체인 vs KODEX AI테크TOP10 vs TIGER 테크TOP10 vs ACE 빅테크7+](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/11/group04-ai-tech-covered-call-comparison.html)
+- [[2026년 12월] 팔란티어 vs 엔비디아 채권혼합 커버드콜 3파전 실측 비교: SOL 팔란티어 OTM·미국채 vs TIGER 엔비디아 밸런스](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EB%B6%84%EC%84%9D/2026/12/13/group06-pltr-nvda-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [한국거래소(KRX) 정보데이터시스템 — ETF 시세 및 분배금 공시](https://data.krx.co.kr)

@@ -91,6 +91,13 @@ $$D > P(K, T) + K\left(1 - e^{-rT}\right)$$
 2. **롤오버를 통한 시간가치 재확충:** 조기 배정을 피하고 배당금과 주식을 유지하고 싶다면, 배당락 전일 장 마감 전에 기존 단기 ITM 콜옵션을 청산하고 만기를 늘리거나(Rolling Out) 행사가를 높이는 **롤오버**로 대응 풋가치와 이자비용을 배당금 이상으로 끌어올릴 수 있습니다.
 3. **실전 마찰 요인 및 이론적 한계:** 본문의 임계 계산은 거래 수수료·매수/매도 호가 스프레드·배당소득세·양도소득세 및 대차(Borrow) 비용을 제외한 이론적 무차익 기준입니다. 실제 시장에서는 매수자 측의 세후 배당 가치 차이와 결제 시차 때문에 이론상 손익분기보다 약간 더 깊은 ITM에서 조기행사가 발생하거나, 반대로 개인 투자자의 비최적 조기행사가 나타나기도 합니다.
 
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 15] 만기 구조의 수학: 먼슬리(30DTE)·위클리(7DTE)·초단기(1DTE) 옵션의 세타 수확과 감마 리스크 비교](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/15/covered-call-theory-15-dte-theta-gamma-expiration-math.html)
+- [[커버드콜 이론] 상방 캡과 경로 의존성의 수학: 횡보장·V자 반등장·실측 SPY·QQQ 롤오버 분석](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/19/covered-call-theory-17-path-dependency-whipsaw-math.html)
+
+
 ## 참고 출처
 
 - Options Industry Council (OIC), *Options Exercise and Assignment FAQ* (`https://www.optionseducation.org/referencelibrary/faq/options-exercise-assignment`)

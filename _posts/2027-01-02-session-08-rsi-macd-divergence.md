@@ -17,7 +17,7 @@ image: "/assets/img/posts/chart_theory_08_divergence_anatomy.png"
 
 이동평균선(3편)과 추세선(6편)이 가격의 **방향성**을 추적하는 추세 추종(Trend-Following) 지표라면, **모멘텀 오실레이터** (Momentum Oscillator)는 가격 변화의 **속도와 가속도**를 계량화하는 도구입니다. 그중 1978년 웰스 와일더(J. Welles Wilder)가 고안한 **RSI** (`14일`)와 제럴드 아펠(Gerald Appel)이 정립한 **MACD** (`12, 26, 9`)는 전 세계 기관과 개인 투자자가 가장 널리 참조하는 양대 표준 지표입니다 [출처: StockCharts Technical Analysis].
 
-그러나 교과서적 기준인 **`RSI 70` 이상 과매수 = 매도, `RSI 30` 이하 과매도 = 매수**라는 기계적 공식을 실제 시장에 그대로 대입하면, 강한 주도주 상승장에서 너무 일찍 하차하거나 하락장에서 떨어지는 칼날을 잡는 **과매수·과매도 함정** (Overbought/Oversold Trap)에 빠지기 쉽습니다. 본 글에서는 `RSI`와 `MACD`의 수학적 구조를 분해하고, 추세의 지속과 반전을 가르는 **4대 다이버전스** (Regular vs. Hidden Divergence) 원리를 SK하이닉스(`000660.KS`) 1년 실측 데이터로 검증합니다.
+그러나 교과서적 기준인 <strong><code>RSI 70</code> 이상 과매수 = 매도, <code>RSI 30</code> 이하 과매도 = 매수</strong>를 강한 추세장에 그대로 대입하면, 주도주 상승 초반에 일찍 내리거나 하락장에서 성급히 매수하는 <strong>과매수·과매도 함정 (Overbought/Oversold Trap)</strong>을 피하기 어렵습니다. 실제 차트에서 오실레이터가 제 역할을 하려면 <code>RSI</code>와 <code>MACD</code>의 산출 구조 차이를 이해하고, 추세 지속과 반전을 가르는 <strong>4대 다이버전스 (Regular vs. Hidden Divergence)</strong>를 SK하이닉스(<code>000660.KS</code>) 같은 변동성 대형주 실측 구간에 맞춰 읽어야 합니다.
 
 ---
 
@@ -77,6 +77,13 @@ $$\text{MACD} = \text{EMA}_{12}(P) - \text{EMA}_{26}(P), \qquad \text{Histogram}
 3. **추세장에서는 히든 다이버전스 우선**: 주도주 눌림목 구간에서는 가격이 직전 저점을 높이는(`HL`) 가운데 `RSI`만 식는 **히든 상승 다이버전스**가 추세 재개 여부를 가늠하는 데 유효한 참고 지표로 활용됩니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] 거래량 프로파일(Volume Profile)의 해부: POC·밸류에어리어(VA)와 매물대 진공(LVN) 구간 돌파 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2026/12/31/session-07-volume-profile-poc-value-area.html)
+- [[차트이론] 볼린저 밴드(Bollinger Bands)와 변동성 스퀴즈(Squeeze): 2표준편차 통계학 및 추세 추종(Band Walk) 원리](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/04/session-09-bollinger-bands-volatility-squeeze.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

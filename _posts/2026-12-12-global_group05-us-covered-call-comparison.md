@@ -10,6 +10,7 @@ slug: global_group05-us-covered-call-comparison
 fact_check_sources: ["https://finance.yahoo.com (Yahoo Finance — FEPI, AIPI, YMAX, YMAG, QQQ 일별 종가 및 분배금 이력)", "https://www.sec.gov/edgar (SEC EDGAR — REX Shares 및 YieldMax 공식 투자설명서)"]
 verification_date: "2026-12-11"
 image: "/assets/img/posts/global_group05_ai_m7_comparison_ko_202612.png"
+description: "미국 빅테크와 인공지능(AI) 테마에 투자하면서 연 22% ~ 35%대의 고배당을 추구하는 미국 빅테크·AI 테마 커버드콜 4대장(FEPI, AIPI, YMAX, YMAG)의 최근 1년(2025-12-11 ~ 2026-12-09, 250거래일) 실측 성과를 비교..."
 ---
 
 > <strong>[비교 기준 안내 · 기초자산 불일치(테마·재간접 혼합)]</strong> <code>FEPI</code>(FANG+ 동일가중), <code>AIPI</code>(AI 인프라), <code>YMAG</code>(M7 재간접), <code>YMAX</code>(60여 개 단일주식 ETF 재간접)는 <strong>포트폴리오 구성이 완전히 다릅니다.</strong> <code>QQQ</code>는 기술주 시장 대비 상대 성과를 참고하기 위한 <strong>참고 기준선</strong>이며, 각 상품의 고유한 분산/집중 리스크를 비교하는 데 목적이 있습니다.
@@ -74,6 +75,13 @@ image: "/assets/img/posts/global_group05_ai_m7_comparison_ko_202612.png"
    미국 상장 빅테크·AI 커버드콜 ETF(`FEPI`, `AIPI`, `YMAX`, `YMAG`)는 달러 표시 자산이므로 국내 투자자의 원화 환산 수익률에는 **원/달러 환율 변동**이 직접 반영됩니다. 원화 강세(환율 하락) 국면에서는 달러 기준 총수익률이 소폭 마이너스(`-1% ~ -7%`)일 때 원화 기준 손실 폭이 환차손만큼 더욱 확대될 수 있으며, 반대로 원화 약세(환율 상승) 시기에는 환차익이 방어막 역할을 합니다. 세제 측면에서 해외 직투 계좌로 분배금을 수령하면 미국 현지 배당소득세 `15%`가 매회 원천징수되며, 연간 이자·배당 금융소득 합계액이 `2,000만 원`을 초과하면 종합소득세 합산 과세 및 건강보험료 피부양자 자격 상실 리스크가 발생합니다. 또한 매도 차익에는 연간 `250만 원` 기본공제 후 초과분에 `22%`(지방소득세 포함)의 양도소득세가 부과됩니다. 반면 국내 증시에 상장된 미국 빅테크·AI 커버드콜 ETF를 개인종합자산관리계좌(ISA)나 연금저축·IRP 등 절세 계좌에서 운용하면 계좌 내 분배금과 매매 차익에 대해 즉시 과세하지 않고 **과세이연**이 적용되며, 중개형 ISA 만기 시 일반형 `200만 원`(서민형 `400만 원`)까지 **비과세** 및 초과분 `9.9%` 분리과세 혜택을 누릴 수 있습니다. 따라서 높은 분배금 현금흐름이 필요하더라도 세후 실효 수익률과 총보수·원금 변동성을 고려해 해외 직투와 국내 절세 계좌 상품을 균형 있게 배분하는 것이 바람직합니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[2026년 12월] 미국 0DTE 초고배당 커버드콜 4대장 실측 비교: QDTE vs XDTE vs QQQY vs WDTE — 주배당 30% 수익률의 구조와 주가 잠식 실측](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/11/global_group04-us-covered-call-comparison.html)
+- [[2026년 12월] 미국 국채·회사채 BuyWrite 4대장 실측 비교: TLTW vs LQDW vs BNDI vs HYGW — 듀레이션과 순수 옵션 알파 분리 분석](/%EB%AF%B8%EA%B5%AD%20%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C/2026/12/13/global_group06-us-covered-call-comparison.html)
+
 
 ## 참고 문헌 및 공인 출처
 - [미국 증권거래위원회(SEC) EDGAR 공식 공시 시스템](https://www.sec.gov/edgar)

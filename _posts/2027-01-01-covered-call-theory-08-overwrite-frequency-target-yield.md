@@ -17,7 +17,7 @@ image: "/assets/img/posts/cc_theory_08_tenor_payoff_math.png"
 
 같은 S&P 500 지수를 기초자산으로 삼는 커버드콜 ETF라 하더라도, 옵션 만기 주기(Tenor)와 행사가(Moneyness)·매도 비중(Overwrite Ratio)을 어떻게 설계하느냐에 따라 총수익(TR)과 주가(NAV) 방어력은 전혀 다른 궤적을 그립니다. 과거 전통적인 커버드콜 상품이 **월물** (30DTE) **등가격** (ATM) **100% 매도** 일변도였다면, 최근 시장은 **위클리** (7DTE), **데일리** (0DTE/1DTE), 그리고 **목표 프리미엄 기반 부분 매도 및 콜 스프레드** (Call Spread) 구조로 빠르게 다변화되었습니다 [출처: Global X / ProShares / NEOS].
 
-본 글에서는 블랙-숄즈 모형의 $1/\sqrt{T}$ 스케일링 법칙을 통해 옵션 매도 주기별 **세타(Theta) 수확 효율과 숏 감마(Gamma) 리스크**의 트레이드오프를 수식으로 규명하고, 최근 1년간 `SPY`, `ISPY`, `SPYI`, `JEPI`, `XYLD`의 실측 데이터를 비교해 각 구조가 장세별로 어떤 성과를 냈는지 점검합니다.
+만기를 줄이면 하루당 시간가치 소멸(세타)은 확실히 빨라지지만, 블랙-숄즈 모형의 $1/\sqrt{T}$ 법칙은 <strong>숏 감마(Gamma) 리스크도 정확히 같은 배율로 키운다</strong>는 사실을 경고합니다. 높은 분배율만 쫓아 초단기 상품을 고르기 전에, 최근 1년간 <code>SPY</code>, <code>ISPY</code>, <code>SPYI</code>, <code>JEPI</code>, <code>XYLD</code>가 장세별로 어떤 성적표를 냈는지 세타·감마 구조와 나란히 대조해 볼 필요가 있습니다.
 
 ---
 
@@ -79,6 +79,13 @@ $$|\Theta_{\text{ATM}}| \approx \frac{S \cdot \sigma}{2\sqrt{2\pi T}}, \qquad \G
 3. **분배금 재투자 여부 점검**: 5종 중 본주(`SPY +2.45%`)를 제외한 4개 커버드콜 ETF는 모두 순수 주가 수익률이 `-4.84% ~ -7.61%` 범위였습니다. 즉, 현금흐름을 소비하는 목적과 자산 증식 목적을 명확히 구분해 재투자 비율을 설정해야 장기 실질 자산이 유지됩니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[커버드콜 이론 07] 원금 잠식(NAV Decay)과 역복리(Reverse Compounding)의 수학: ROC 분배금 착시와 총수익(TR) 보존 조건](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2026/12/30/covered-call-theory-07-nav-decay-reverse-compounding.html)
+- [[커버드콜 이론 09] 커버드콜 ETF의 과세 구조와 환헤지(H)·환노출(UH)의 수학: 국내상장·해외상장 세후 복리와 환율 전이](/%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%20%EC%9D%B4%EB%A1%A0/2027/01/03/covered-call-theory-09-tax-currency-hedge-mechanics.html)
+
 
 <div class="post-disclaimer">
   <strong>법적 고지 및 데이터 이용 안내</strong><br>

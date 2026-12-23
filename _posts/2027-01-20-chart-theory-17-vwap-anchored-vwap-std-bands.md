@@ -17,7 +17,7 @@ image: "/assets/img/posts/chart_theory_17_avwap_bands_spy_samsung.png"
 
 단순 이동평균선이 모든 거래일의 가격에 동일한 가중치를 부여한다면, <strong>VWAP (Volume-Weighted Average Price)</strong>는 실제 체결된 거래량을 가중치로 곱해 시장 참여자들의 누적 평균 단가를 계산합니다. 여기에 장중 리셋 대신 연초 시가, 주요 저점, 실적 발표일 같은 특정 이벤트 시점을 출발점으로 고정한 것이 <strong>앵커드 VWAP (Anchored VWAP, AVWAP)</strong>입니다.
 
-본 글에서는 ① VWAP와 거래량 가중 표준편차 밴드의 정확한 산출 공식을 도출하고, ② 기관 실행 알고리즘 관점에서 AVWAP이 지지·저항으로 작동하는 원리를 정리한 뒤, ③ Yahoo Finance에서 수집한 <code>SPY</code>와 <code>삼성전자 (005930.KS)</code> 2026년 일별 실측 데이터로 AVWAP 상회·하회 구간과 Z-스코어 밴드별 선행 수익률을 검증합니다.
+실제로 차트에 연초 시점부터 앵커드 VWAP을 그어 보면 지수 ETF와 개별 대형주의 반응이 사뭇 다릅니다. <code>SPY</code>는 평균 단가 아래로 이탈했을 때 되돌아오는 힘이 강했고, <code>삼성전자 (005930.KS)</code>는 오히려 단가 위에서의 추세 지속력이 돋보였습니다. 두 종목의 2026년 일별 데이터에 표준편차 밴드(±1σ·±2σ)와 Z-스코어를 직접 얹어 그 차이를 확인해 보겠습니다.
 
 ---
 
@@ -107,6 +107,13 @@ Yahoo Finance의 수정 전 일별 고가·저가·종가·거래량(거래량 0
 - <strong>비용·배당·세금 미반영:</strong> 모든 수익률 수치는 수정 전 원시 종가 기준으로, 배당금 재투자, 수수료, 슬리피지 및 세금을 포함하지 않았습니다.
 
 ---
+
+
+## 연계 리서치 (내부 참고 글)
+
+- [[차트이론] OBV와 MFI(자금흐름지수)의 해부: 거래량 가중 수급 확인과 가격-거래량 괴리 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/18/chart-theory-16-obv-mfi-volume-money-flow-divergence.html)
+- [[차트이론] ADX·DMI(방향성 지수)의 해부: 추세 강도와 방향(+DI·-DI)의 분리 및 코스피·삼성전자·SPY 실측 검증](/%EC%B0%A8%ED%8A%B8%EC%9D%B4%EB%A1%A0/2027/01/16/chart-theory-15-adx-dmi-trend-strength-direction.html)
+
 
 ## 참고 출처
 

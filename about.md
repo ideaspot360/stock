@@ -57,7 +57,7 @@ permalink: /about.html
   <h3>📩 문의·오류 정정 및 운영 정책</h3>
   <p>
     데이터 오류 정정 요청, 산출 기준 문의 및 저작권 관련 사항은
-    <a href="{{ '/contact.html' | relative_url }}" style="color: var(--link-color);">문의 및 편집 원칙</a> 페이지 또는 공식 이메일(<a href="mailto:{{ site.email }}" style="color: var(--link-color);">{{ site.email }}</a>)을 확인해 주십시오.
+    <a href="{{ '/contact.html' | relative_url }}" style="color: var(--link-color);">방명록 · 문의 및 편집 원칙</a> 페이지를 통해 로그인 없이 남겨 주십시오.
   </p>
   <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
     <a href="{{ '/terms.html' | relative_url }}" style="color: var(--link-color);">이용약관</a> &bull;

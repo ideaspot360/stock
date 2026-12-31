@@ -21,5 +21,5 @@ permalink: /privacy.html
   <p>향후 Google 등 제3자 광고 사업자가 본 사이트에 광고를 게재할 수 있으며, 이용자의 과거 웹사이트 방문 기록에 기반하여 맞춤형 광고를 제공하기 위해 쿠키를 사용할 수 있습니다.</p>
 
   <h3>4. 개인정보 보호책임자 및 문의</h3>
-  <p>문의사항이 있으신 경우 <a href="mailto:{{ site.email }}">{{ site.email }}</a>로 연락해 주시기 바랍니다.</p>
+  <p>문의사항이 있으신 경우 <a href="{{ '/contact.html' | relative_url }}">방명록 · 문의 페이지</a>(비로그인 Google Forms 접수)를 이용해 주시기 바랍니다.</p>
 </article>

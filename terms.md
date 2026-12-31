@@ -26,5 +26,5 @@ permalink: /terms.html
   </p>
 
   <h2>4. 문의처</h2>
-  <p>약관 및 저작권 관련 문의: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p>약관 및 저작권 관련 문의: <a href="{{ '/contact.html' | relative_url }}">방명록 · 문의 페이지</a>(비로그인 Google Forms 접수)</p>
 </article>

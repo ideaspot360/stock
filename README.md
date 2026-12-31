@@ -8,7 +8,7 @@
 
 - **공식 유튜브 채널**: 『알파인컴 랩』 (영문: `Alpha Income Lab`)
 - **공식 블로그 도메인**: [https://stock.ideaspot360.com](https://stock.ideaspot360.com)
-- **리서치 팀**: 알파인컴 랩 리서치팀 (`everhashk@gmail.com`)
+- **리서치 팀**: 알파인컴 랩 리서치팀 ([방명록 · 문의](/contact.html))
 - **배포 환경**: GitHub Pages (Jekyll 기반)
 - **자동 빌드 스케줄러**: GitHub Actions 안티봇 랜덤 지터(Anti-Bot Jitter) 스케줄러 적용
 

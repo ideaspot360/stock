@@ -27,3 +27,7 @@ main_menu:
         slug: "chart-theory"
         url: "/category/chart-theory/"
         badge: "교과서"
+  - id: contact
+    title: "방명록 · 문의"
+    icon: "📩"
+    url: "/contact.html"
